@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1e40af" />
+  <title>EderZota — Hệ thống làm bài trắc nghiệm trực tuyến</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" id="brandHomeBtn" aria-label="Về trang chủ EderZota">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 4.5C5 3.67157 5.67157 3 6.5 3H14.5L19 7.5V19.5C19 20.3284 18.3284 21 17.5 21H6.5C5.67157 21 5 20.3284 5 19.5V4.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M8.5 13L11 15.5L15.8 10.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Eder<strong>Zota</strong></span>
+          <span class="brand-sub">Trắc nghiệm thông minh</span>
+        </span>
+      </button>
+
+      <!-- Active Exam Center Status (Visible during exam / review) -->
+      <div class="topbar-exam-status hidden" id="topbarExamStatus">
+        <div class="topbar-exam-title" id="topbarExamTitle">Đề Trắc Nghiệm Vẽ Kỹ Thuật</div>
+        <div class="topbar-pills">
+          <span class="status-pill timer-pill" id="topbarTimerPill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="13" r="8" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 9V13L14.5 14.5M9.5 3H14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span id="topbarTimerText">20:00</span>
+          </span>
+          <span class="status-pill progress-pill" id="topbarProgressPill">0/15</span>
+        </div>
+      </div>
+
+      <!-- Right Actions -->
+      <div class="topbar-actions" id="topbarActions">
+        <button type="button" class="btn btn-ghost btn-sm" id="openCreateExamBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <span>Tạo đề</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm hidden" id="topbarSubmitBtn">Nộp bài</button>
+        <button type="button" class="btn btn-ghost btn-sm hidden" id="topbarBackHomeBtn">Trang chủ</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main App Container -->
+  <main class="app-main">
+    <!-- VIEW 1: HOME / EXAM LOBBY -->
+    <section class="view-section" id="lobbyView">
+      <div class="lobby-grid">
+        <!-- Main Featured Exam Card -->
+        <div class="card featured-card">
+          <div class="featured-header">
+            <div class="badge-row">
+              <span class="badge badge-blue" id="lobbyExamCode">Mã đề 135</span>
+              <span class="badge badge-soft" id="lobbyExamSubject">Vẽ Kỹ Thuật</span>
+              <span class="badge badge-green">Có lời giải chi tiết</span>
+            </div>
+            <h1 class="featured-title" id="lobbyExamTitle">Đề Trắc Nghiệm Vẽ Kỹ Thuật</h1>
+            <p class="featured-desc" id="lobbyExamDesc">
+              Bộ câu hỏi trắc nghiệm tiêu chuẩn TCVN (khổ giấy, đường nét, tỉ lệ, ghi kích thước) gồm 15 câu hỏi đã được số hóa chuẩn form Azota kèm đáp án &amp; giải thích chi tiết.
+            </p>
+          </div>
+
+          <div class="meta-strip">
+            <div class="meta-item">
+              <span class="meta-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div>
+                <div class="meta-label">Số câu hỏi</div>
+                <div class="meta-value" id="lobbyQuestionCount">15 câu</div>
+              </div>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.9"/>
+                  <path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div>
+                <div class="meta-label">Thời gian</div>
+                <div class="meta-value" id="lobbyDuration">20 phút</div>
+              </div>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 15l-3.5 2 .7-4-2.9-2.8 4-.6L12 6l1.7 3.6 4 .6-2.9 2.8.7 4L12 15z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div>
+                <div class="meta-label">Thang điểm</div>
+                <div class="meta-value">10 điểm</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Student Info Form (Azota Style) -->
+          <form class="student-form" id="startExamForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="studentNameInput">Họ và tên thí sinh</label>
+                <input
+                  type="text"
+                  id="studentNameInput"
+                  placeholder="Ví dụ: Nguyễn Văn A (không bắt buộc)"
+                  autocomplete="name"
+                />
+              </div>
+              <div class="form-group">
+                <label for="studentClassInput">Lớp / MSSV</label>
+                <input
+                  type="text"
+                  id="studentClassInput"
+                  placeholder="Ví dụ: K21-MT01"
+                />
+              </div>
+            </div>
+
+            <div class="form-options">
+              <label class="checkbox-label">
+                <input type="checkbox" id="shuffleQuestionsCheck" />
+                <span>Đảo thứ tự câu hỏi</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" id="instantCheckMode" />
+                <span>Hiện đáp án ngay khi chọn (Chế độ luyện tập)</span>
+              </label>
+            </div>
+
+            <div class="cta-row">
+              <button type="submit" class="btn btn-primary btn-lg" id="startExamBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M8 5.5V18.5L18.5 12L8 5.5Z" fill="currentColor"/>
+                </svg>
+                <span>Bắt đầu làm bài</span>
+              </button>
+              <button type="button" class="btn btn-outline btn-lg" id="viewSolutionDirectBtn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Xem đáp án &amp; Giải chi tiết</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Side Panel: Exam List & History -->
+        <aside class="lobby-side">
+          <div class="card side-card">
+            <div class="side-card-head">
+              <h2>Danh sách đề thi</h2>
+              <button type="button" class="link-btn" id="sideCreateExamBtn">+ Thêm đề</button>
+            </div>
+            <div class="exam-list" id="examListContainer"></div>
+          </div>
+
+          <div class="card side-card">
+            <div class="side-card-head">
+              <h2>Lịch sử làm bài</h2>
+              <button type="button" class="link-btn muted hidden" id="clearHistoryBtn">Xóa</button>
+            </div>
+            <div class="history-list" id="historyListContainer">
+              <p class="empty-hint">Chưa có lượt làm bài nào. Hãy chọn đề và bắt đầu nhé!</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VIEW 2: EXAM TAKING / REVIEW / SOLUTIONS -->
+    <section class="view-section hidden" id="examView">
+      <!-- Result Summary Banner (shown after submitting or in Solution mode) -->
+      <div class="card result-banner hidden" id="resultBanner">
+        <div class="result-banner-main">
+          <div class="score-ring-wrap" id="scoreRingWrap">
+            <div class="score-value" id="resultScoreText">10.0</div>
+            <div class="score-sub" id="resultScoreLabel">Điểm hệ 10</div>
+          </div>
+          <div class="result-info">
+            <div class="badge-row">
+              <span class="badge badge-blue" id="resultModeBadge">Kết quả bài làm</span>
+              <span class="badge badge-soft" id="resultStudentBadge">Thí sinh tự do</span>
+            </div>
+            <h2 class="result-heading" id="resultHeading">Hoàn thành xuất sắc!</h2>
+            <div class="result-stats" id="resultStats">
+              <span class="stat-chip stat-correct"><strong id="statCorrect">0</strong> Đúng</span>
+              <span class="stat-chip stat-wrong"><strong id="statWrong">0</strong> Sai</span>
+              <span class="stat-chip stat-empty"><strong id="statEmpty">0</strong> Chưa làm</span>
+              <span class="stat-chip stat-time"><strong id="statTime">00:00</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="result-actions">
+          <button type="button" class="btn btn-primary" id="retryExamBtn">Làm lại đề</button>
+          <button type="button" class="btn btn-outline" id="printExamBtn">In / Lưu PDF</button>
+          <button type="button" class="btn btn-ghost" id="resultBackHomeBtn">Chọn đề khác</button>
+        </div>
+      </div>
+
+      <!-- Filter Bar for Result / Solution Review -->
+      <div class="review-toolbar hidden" id="reviewToolbar">
+        <div class="filter-pills" id="reviewFilterPills" role="tablist">
+          <button type="button" class="filter-pill active" data-filter="all">Tất cả</button>
+          <button type="button" class="filter-pill" data-filter="correct">Làm đúng</button>
+          <button type="button" class="filter-pill" data-filter="wrong">Làm sai</button>
+          <button type="button" class="filter-pill" data-filter="unanswered">Chưa làm</button>
+        </div>
+        <label class="checkbox-label compact-toggle">
+          <input type="checkbox" id="toggleAllExplanations" checked />
+          <span>Hiện lời giải chi tiết</span>
+        </label>
+      </div>
+
+      <!-- Azota 2-Column Layout -->
+      <div class="exam-workspace">
+        <!-- Left: Question Sheet -->
+        <div class="exam-sheet">
+          <div class="card sheet-header-card">
+            <div class="sheet-header-top">
+              <div>
+                <h1 class="sheet-title" id="sheetTitle">ĐỀ TRẮC NGHIỆM VẼ KỸ THUẬT</h1>
+                <p class="sheet-subtitle" id="sheetSubtitle">Chọn 01 đáp án đúng nhất cho mỗi câu hỏi dưới đây.</p>
+              </div>
+              <div class="sheet-code-box" id="sheetCodeBox">Mã đề 135</div>
+            </div>
+          </div>
+
+          <div class="questions-container" id="questionsContainer"></div>
+        </div>
+
+        <!-- Right: Sticky Sidebar (PC) / Drawer (Mobile) -->
+        <aside class="exam-sidebar" id="examSidebar" aria-label="Phiếu trả lời">
+          <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+          <div class="card sidebar-panel">
+            <div class="sidebar-mobile-handle">
+              <span>Phiếu trả lời</span>
+              <button type="button" class="icon-close-btn" id="closePaletteBtn" aria-label="Đóng phiếu trả lời">✕</button>
+            </div>
+
+            <div class="sidebar-timer-box" id="sidebarTimerBox">
+              <div class="timer-label">Thời gian còn lại</div>
+              <div class="timer-display" id="sidebarTimerDisplay">20:00</div>
+              <div class="progress-track">
+                <div class="progress-fill" id="sidebarProgressFill" style="width: 0%"></div>
+              </div>
+              <div class="progress-meta">
+                <span>Đã trả lời: <strong id="sidebarAnsweredCount">0/15</strong></span>
+                <span id="sidebarFlaggedCount">Đánh dấu: 0</span>
+              </div>
+            </div>
+
+            <div class="sidebar-student-line" id="sidebarStudentLine">
+              <span>Thí sinh:</span>
+              <strong id="sidebarStudentName">Thí sinh tự do</strong>
+            </div>
+
+            <div class="palette-section">
+              <div class="palette-title">Danh sách câu hỏi</div>
+              <div class="palette-grid" id="paletteGrid"></div>
+              <div class="palette-legend">
+                <span><i class="dot dot-idle"></i>Chưa làm</span>
+                <span><i class="dot dot-done"></i>Đã làm</span>
+                <span><i class="dot dot-flag"></i>Xem lại</span>
+              </div>
+            </div>
+
+            <div class="sidebar-footer" id="sidebarFooter">
+              <button type="button" class="btn btn-primary btn-block" id="sidebarSubmitBtn">Nộp bài thi</button>
+              <button type="button" class="btn btn-outline btn-block hidden" id="sidebarSwitchToExamBtn">Chuyển sang làm bài</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Sticky Mobile Bottom Bar -->
+      <div class="mobile-bottom-bar" id="mobileBottomBar">
+        <button type="button" class="btn btn-outline mobile-palette-btn" id="openPaletteBtn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
+            <rect x="14" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
+            <rect x="3" y="14" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
+            <rect x="14" y="14" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          <span>Phiếu câu (<strong id="mobileProgressText">0/15</strong>)</span>
+        </button>
+        <button type="button" class="btn btn-primary mobile-submit-btn" id="mobileSubmitBtn">Nộp bài</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL: CONFIRM SUBMIT -->
+  <div class="modal-overlay hidden" id="confirmSubmitModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
+    <div class="modal-card">
+      <h3 class="modal-title" id="confirmModalTitle">Xác nhận nộp bài?</h3>
+      <p class="modal-body" id="confirmModalBody">Bạn đã hoàn thành 15/15 câu hỏi.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="cancelSubmitBtn">Kiểm tra lại</button>
+        <button type="button" class="btn btn-primary" id="confirmSubmitBtn">Nộp bài ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: CREATE / IMPORT EXAM -->
+  <div class="modal-overlay hidden" id="createExamModal" role="dialog" aria-modal="true" aria-labelledby="createModalTitle">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <h3 class="modal-title" id="createModalTitle">Tạo đề thi mới (Dán văn bản nhanh)</h3>
+        <button type="button" class="icon-close-btn" id="closeCreateModalBtn" aria-label="Đóng">✕</button>
+      </div>
+      <form id="createExamForm" class="create-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="newExamTitle">Tên đề thi *</label>
+            <input type="text" id="newExamTitle" required placeholder="VD: Đề kiểm tra 15 phút Vẽ Kỹ Thuật" />
+          </div>
+          <div class="form-group">
+            <label for="newExamCode">Mã đề</label>
+            <input type="text" id="newExamCode" placeholder="VD: 101" value="101" />
+          </div>
+          <div class="form-group">
+            <label for="newExamDuration">Thời gian (phút)</label>
+            <input type="number" id="newExamDuration" min="1" max="180" value="15" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="newExamRaw">Nội dung câu hỏi (dùng dấu <code>*</code> trước đáp án đúng)</label>
+          <textarea
+            id="newExamRaw"
+            rows="9"
+            required
+            placeholder="Câu 1: Kích thước khổ giấy A4 là?&#10;*A. 210 x 297 mm&#10;B. 297 x 420 mm&#10;C. 420 x 594 mm&#10;D. 594 x 841 mm&#10;Giải thích: Theo tiêu chuẩn ISO 216, khổ A4 có kích thước 210 x 297 mm."
+          ></textarea>
+          <small class="form-hint">Hỗ trợ dán nhanh nhiều câu liên tiếp dạng <code>Câu 1: ...</code>, đáp án <code>A. B. C. D.</code> (đánh dấu <code>*</code> trước đáp án đúng) và dòng <code>Giải thích: ...</code> (tùy chọn).</small>
+        </div>
+        <div class="form-error hidden" id="createExamError"></div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="cancelCreateExamBtn">Hủy</button>
+          <button type="submit" class="btn btn-primary">Lưu &amp; Mở đề</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
