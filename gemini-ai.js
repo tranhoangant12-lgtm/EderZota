@@ -13,6 +13,10 @@
       label: 'Gemini 2.5 Flash (Khuyên dùng — Nhanh & Chính xác)'
     },
     {
+      id: 'gemini-2.5-flash-lite',
+      label: 'Gemini 2.5 Flash-Lite (Siêu nhanh, tiết kiệm hạn mức)'
+    },
+    {
       id: 'gemini-2.5-pro',
       label: 'Gemini 2.5 Pro (Chuyên sâu — Toán/Lý/Kỹ thuật khó)'
     },
@@ -49,6 +53,28 @@
 
   function isConfigured() {
     return getApiKey().length >= 10;
+  }
+
+  /**
+   * Auto-activate Gemini API Key from URL hash (#apikey=... or #key=...)
+   * Hash fragment is never sent to GitHub/servers and is immediately stripped from URL.
+   */
+  function bootstrapKeyFromHash() {
+    try {
+      const hash = (window.location.hash || '').replace(/^#/, '');
+      if (!hash) return false;
+      const params = new URLSearchParams(hash);
+      const incoming = (params.get('apikey') || params.get('key') || '').trim();
+      if (incoming && incoming.length >= 10) {
+        setApiKey(incoming);
+        const cleanUrl = window.location.pathname + window.location.search;
+        window.history.replaceState(null, '', cleanUrl);
+        return true;
+      }
+    } catch (_) {
+      return false;
+    }
+    return false;
   }
 
   function extractJsonPayload(rawText) {
@@ -120,6 +146,11 @@
       const apiMsg = data?.error?.message || `HTTP ${response.status}`;
       if (response.status === 400 && /API key/i.test(apiMsg)) {
         throw new Error('Gemini API Key không hợp lệ. Vui lòng kiểm tra lại khóa API.');
+      }
+      if (response.status === 403 && /free tier|billing/i.test(apiMsg)) {
+        throw new Error(
+          'Project của khóa API này chưa bật gói miễn phí (Free Tier) hoặc cần bật Billing trên Google AI Studio. Hãy tạo API Key mới tại https://aistudio.google.com/apikey.'
+        );
       }
       if (response.status === 429) {
         throw new Error('Vượt giới hạn tốc độ (Rate Limit / Quota) của Gemini API. Vui lòng thử lại sau ít phút hoặc đổi model.');
@@ -297,6 +328,7 @@
     getModel,
     setModel,
     isConfigured,
+    bootstrapKeyFromHash,
     testConnection,
     solveQuestions,
     solveSingleQuestion

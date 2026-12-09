@@ -2060,10 +2060,14 @@
   // Bootstrap
   // =========================================================================
   function init() {
+    const activatedFromHash = window.EderZotaAI.bootstrapKeyFromHash();
     loadStorage();
     bindEvents();
     updateAiStatusIndicators();
     switchView('lobby');
+    if (activatedFromHash) {
+      showToast('Đã tự động kích hoạt Gemini API Key trên trình duyệt này!', 'fa-solid fa-wand-magic-sparkles');
+    }
   }
 
   document.addEventListener('DOMContentLoaded', init);
