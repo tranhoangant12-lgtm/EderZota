@@ -1,17 +1,65 @@
 # EderZota
 
-Hệ thống làm bài trắc nghiệm trực tuyến phong cách **Azota** — giao diện đơn giản, gọn đẹp, hỗ trợ tối ưu cho cả **điện thoại** và **PC**.
+Hệ thống tạo đề thi trực tuyến, quản trị ngân hàng đề từ tệp **Microsoft Word (`.docx`)**, chấm điểm tự động và tích hợp **Google Gemini AI** tự động giải bài — thiết kế theo cấu trúc và trải nghiệm **Azota**.
 
-## Tính năng chính
-- **Tích hợp sẵn Đề Trắc Nghiệm Vẽ Kỹ Thuật — Mã đề 135** (15 câu) kèm đáp án chuẩn TCVN và lời giải chi tiết.
-- **2 chế độ sử dụng**:
-  - **Làm bài thi**: đồng hồ đếm ngược, phiếu trả lời trực quan (sidebar cố định trên PC, ngăn kéo trượt trên điện thoại), đánh dấu xem lại, chế độ luyện tập hiện đáp án ngay, tự động chấm điểm hệ 10.
-  - **Xem đáp án & Giải chi tiết**: tra cứu nhanh toàn bộ đáp án chuẩn kèm căn cứ tiêu chuẩn TCVN và hỗ trợ In / Lưu PDF.
-- **Tạo đề nhanh**: dán văn bản câu hỏi dạng `Câu 1: ...`, `*A. ...` để tạo đề mới lưu trên trình duyệt.
+Toàn bộ giao diện sử dụng biểu tượng **Font Awesome 6** và bộ logo/icon đồ họa thiết kế riêng (không dùng emoji). Ứng dụng chạy hoàn toàn phía trình duyệt (static HTML/CSS/JS), sẵn sàng đẩy lên **GitHub** và bật **GitHub Pages** không cần máy chủ backend.
 
-## Chạy cục bộ
-Mở trực tiếp file `index.html` trên trình duyệt hoặc chạy:
+## Tính năng nổi bật
+
+- **Cấu trúc giống Azota**:
+  - Thanh điều hướng bên trái (sidebar cố định trên PC, ngăn kéo trượt trên di động) phân tách rõ khu vực **Học sinh** và **Giáo viên / Quản trị Admin**.
+  - **Kho đề thi**: tìm kiếm, lọc theo môn học, nhập mã đề nhanh (`135`, `202`), hiển thị trạng thái đề đã đủ đáp án hay cần AI giải.
+  - **Phòng thi 2 cột**: đề thi bên trái, đồng hồ đếm ngược + phiếu trả lời trắc nghiệm (chuyển câu nhanh, đánh dấu xem lại) cố định bên phải, tự động chấm điểm hệ 10, chế độ luyện tập hiện đáp án ngay, lọc câu đúng/sai và hỗ trợ In / Lưu PDF.
+- **Khu vực Quản trị Admin** (mã PIN mặc định: `1234`, có thể đổi trong Cài đặt):
+  - **Nhập đề từ file Word (`.docx`)**: đọc trực tiếp tệp Word ngay trên trình duyệt (kết hợp JSZip OOXML & Mammoth.js), tự động nhận diện đáp án gạch chân, tô đỏ, tô sáng (highlight), đánh dấu `*A.`, dòng `Đáp án:` hoặc bảng đáp án cuối trang.
+  - **Tải file Word mẫu (`.docx`)**: tạo trực tiếp 2 tệp Word chuẩn Microsoft Word để kiểm thử (mẫu có sẵn đáp án gạch chân và mẫu chưa có đáp án để test Gemini AI).
+  - **Trình chỉnh sửa câu hỏi trực quan**: thêm/sửa/xóa câu hỏi, chọn đáp án đúng, nhập căn cứ tiêu chuẩn và lời giải chi tiết.
+  - **Bảng điểm & Xuất CSV**: thống kê lượt nộp bài theo từng đề và xuất file `.csv` chuẩn UTF-8 mở tốt trên Excel.
+  - **Sao lưu & Phục hồi JSON**: xuất/nhập toàn bộ đề thi dưới dạng tệp `.json`.
+- **Tích hợp Google Gemini AI tự động giải đề**:
+  - Tự động phát hiện các câu hỏi trong file Word chưa có đáp án hoặc chưa có lời giải.
+  - Bấm 1 nút để Gemini AI (`gemini-2.5-flash`, `gemini-2.5-pro`, `gemini-2.0-flash`) giải hàng loạt hoặc giải riêng từng câu hỏi, tự điền đáp án đúng và viết lời giải chi tiết bằng tiếng Việt.
+  - Khóa API được lưu cục bộ trong `localStorage` của trình duyệt người dùng, **không bao giờ lưu vào mã nguồn GitHub**.
+
+## Cấu trúc thư mục
+
+```text
+EderZota/
+├── index.html                   # Giao diện chính (Azota layout + Admin Portal)
+├── styles.css                   # Stylesheet responsive & hỗ trợ in PDF
+├── data.js                      # Dữ liệu đề mẫu tích hợp sẵn (Mã 135 & Mã 202)
+├── docx-parser.js               # Bộ đọc file Word (.docx) & tạo file Word mẫu
+├── gemini-ai.js                 # Tích hợp Google Gemini REST API tự giải bài
+├── app.js                       # Logic điều khiển ứng dụng, phòng thi & Admin
+├── assets/
+│   ├── logo-ederzota.png        # Logo ứng dụng EderZota
+│   ├── favicon.png              # Favicon trình duyệt
+│   ├── icon-word-ai.png         # Biểu tượng Word + Gemini AI
+│   └── icon-exam-portal.png     # Biểu tượng phòng thi trực tuyến
+└── .github/workflows/pages.yml  # Tự động triển khai lên GitHub Pages
+```
+
+## Chạy thử cục bộ
+
+Mở trực tiếp `index.html` hoặc chạy máy chủ tĩnh bằng Python:
 
 ```bash
 python3 -m http.server 8765
 ```
+
+Sau đó truy cập `http://localhost:8765`.
+
+## Hướng dẫn cấu hình Gemini AI
+
+1. Lấy khóa API miễn phí tại [Google AI Studio](https://aistudio.google.com/apikey).
+2. Vào mục **Cài đặt Gemini AI** trong khu vực **Admin** (mã PIN mặc định: `1234`).
+3. Dán khóa API, chọn model (khuyên dùng `gemini-2.5-flash`) và bấm **Kiểm tra kết nối API**.
+4. Vào mục **Thêm đề Word / AI**, tải lên tệp `.docx` chưa có đáp án (hoặc tải file mẫu ngay trên trang) để Gemini AI tự động giải.
+
+## Triển khai lên GitHub Pages
+
+```bash
+git push origin main
+```
+
+Trên GitHub repository, vào **Settings -> Pages -> Build and deployment**, chọn **Source: GitHub Actions** (đã tích hợp sẵn workflow `.github/workflows/pages.yml`) hoặc **Deploy from a branch** (`main` / `root`).

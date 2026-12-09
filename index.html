@@ -4,365 +4,886 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#1e40af" />
-  <title>EderZota — Hệ thống làm bài trắc nghiệm trực tuyến</title>
+  <title>EderZota — Nền tảng tạo đề thi, chấm điểm &amp; giải đề AI</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Top Navigation Bar -->
-  <header class="topbar" id="topbar">
-    <div class="topbar-inner">
-      <button type="button" class="brand" id="brandHomeBtn" aria-label="Về trang chủ EderZota">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-            <path d="M5 4.5C5 3.67157 5.67157 3 6.5 3H14.5L19 7.5V19.5C19 20.3284 18.3284 21 17.5 21H6.5C5.67157 21 5 20.3284 5 19.5V4.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-            <path d="M8.5 13L11 15.5L15.8 10.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">Eder<strong>Zota</strong></span>
-          <span class="brand-sub">Trắc nghiệm thông minh</span>
-        </span>
-      </button>
+  <div class="app-shell" id="appShell">
+    <!-- Left Navigation Sidebar (Azota Style) -->
+    <aside class="app-sidebar" id="appSidebar" aria-label="Điều hướng chính">
+      <div class="sidebar-overlay" id="navOverlay"></div>
+      <div class="sidebar-drawer">
+        <div class="sidebar-brand-row">
+          <button type="button" class="brand" id="brandHomeBtn" aria-label="Về trang chủ EderZota">
+            <img src="assets/logo-ederzota.png" alt="Logo EderZota" class="brand-logo-img" />
+            <span class="brand-text">
+              <span class="brand-name">Eder<strong>Zota</strong></span>
+              <span class="brand-sub">Hệ thống thi &amp; AI</span>
+            </span>
+          </button>
+          <button type="button" class="icon-btn mobile-only" id="closeNavBtn" aria-label="Đóng menu">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
 
-      <!-- Active Exam Center Status (Visible during exam / review) -->
-      <div class="topbar-exam-status hidden" id="topbarExamStatus">
-        <div class="topbar-exam-title" id="topbarExamTitle">Đề Trắc Nghiệm Vẽ Kỹ Thuật</div>
-        <div class="topbar-pills">
-          <span class="status-pill timer-pill" id="topbarTimerPill">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <circle cx="12" cy="13" r="8" stroke="currentColor" stroke-width="2"/>
-              <path d="M12 9V13L14.5 14.5M9.5 3H14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-            <span id="topbarTimerText">20:00</span>
-          </span>
-          <span class="status-pill progress-pill" id="topbarProgressPill">0/15</span>
+        <nav class="nav-menu">
+          <div class="nav-group-label">Học sinh &amp; Thí sinh</div>
+          <button type="button" class="nav-item active" data-nav="lobby">
+            <i class="fa-solid fa-house"></i>
+            <span>Kho đề thi</span>
+          </button>
+          <button type="button" class="nav-item" data-nav="history">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            <span>Lịch sử làm bài</span>
+            <span class="nav-badge hidden" id="navHistoryCount">0</span>
+          </button>
+
+          <div class="nav-group-label">Giáo viên &amp; Quản trị</div>
+          <button type="button" class="nav-item" data-nav="admin" data-admin-tab="exams">
+            <i class="fa-solid fa-folder-open"></i>
+            <span>Quản lý đề thi</span>
+          </button>
+          <button type="button" class="nav-item" data-nav="admin" data-admin-tab="editor">
+            <i class="fa-solid fa-file-word"></i>
+            <span>Thêm đề Word / AI</span>
+          </button>
+          <button type="button" class="nav-item" data-nav="admin" data-admin-tab="results">
+            <i class="fa-solid fa-chart-column"></i>
+            <span>Bảng điểm thí sinh</span>
+          </button>
+          <button type="button" class="nav-item" data-nav="admin" data-admin-tab="settings">
+            <i class="fa-solid fa-microchip"></i>
+            <span>Cài đặt Gemini AI</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-bottom-card">
+          <div class="ai-mini-status" id="sidebarAiStatus">
+            <i class="fa-solid fa-circle-dot"></i>
+            <span id="sidebarAiStatusText">Gemini AI: Chưa cài khóa</span>
+          </div>
+          <p class="sidebar-bottom-desc">
+            Tải đề từ file Word <code>.docx</code> và để Gemini AI tự động giải câu hỏi chưa có đáp án.
+          </p>
+          <button type="button" class="btn btn-primary btn-sm btn-block" id="sidebarQuickUploadBtn">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <span>Tạo đề từ file Word</span>
+          </button>
         </div>
       </div>
+    </aside>
 
-      <!-- Right Actions -->
-      <div class="topbar-actions" id="topbarActions">
-        <button type="button" class="btn btn-ghost btn-sm" id="openCreateExamBtn">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-          </svg>
-          <span>Tạo đề</span>
-        </button>
-        <button type="button" class="btn btn-primary btn-sm hidden" id="topbarSubmitBtn">Nộp bài</button>
-        <button type="button" class="btn btn-ghost btn-sm hidden" id="topbarBackHomeBtn">Trang chủ</button>
-      </div>
+    <!-- Main Workspace Column -->
+    <div class="app-content-col">
+      <!-- Top Header Bar -->
+      <header class="topbar" id="topbar">
+        <div class="topbar-inner">
+          <div class="topbar-left">
+            <button type="button" class="icon-btn mobile-only" id="openNavBtn" aria-label="Mở menu điều hướng">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="page-crumb" id="pageCrumb">
+              <span class="crumb-title" id="crumbTitle">Kho đề thi trực tuyến</span>
+              <span class="crumb-sub" id="crumbSub">Chọn đề để thi thử hoặc xem lời giải chi tiết</span>
+            </div>
+          </div>
+
+          <!-- Active Exam Center Status (Visible during exam / review) -->
+          <div class="topbar-exam-status hidden" id="topbarExamStatus">
+            <div class="topbar-exam-title" id="topbarExamTitle">Đề thi</div>
+            <div class="topbar-pills">
+              <span class="status-pill timer-pill" id="topbarTimerPill">
+                <i class="fa-regular fa-clock"></i>
+                <span id="topbarTimerText">20:00</span>
+              </span>
+              <span class="status-pill progress-pill" id="topbarProgressPill">0/15</span>
+            </div>
+          </div>
+
+          <!-- Topbar Right Actions -->
+          <div class="topbar-actions" id="topbarActions">
+            <button type="button" class="status-chip-btn" id="topbarAiBadge" title="Cấu hình Gemini AI">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <span id="topbarAiBadgeText">Gemini AI</span>
+            </button>
+            <button type="button" class="btn btn-outline btn-sm" id="topbarAdminBtn">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>Admin</span>
+            </button>
+            <button type="button" class="btn btn-primary btn-sm hidden" id="topbarSubmitBtn">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Nộp bài</span>
+            </button>
+            <button type="button" class="btn btn-ghost btn-sm hidden" id="topbarBackHomeBtn">
+              <i class="fa-solid fa-arrow-left"></i>
+              <span>Thoát phòng thi</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Scroll Area -->
+      <main class="app-main">
+        <!-- =========================================================
+             VIEW 1: KHO ĐỀ THI (LOBBY / HOME)
+        ========================================================== -->
+        <section class="view-section" id="lobbyView">
+          <!-- Azota-style Hero Banner -->
+          <div class="hero-banner">
+            <div class="hero-left">
+              <div class="hero-kicker">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Nền tảng kiểm tra trực tuyến chuẩn Azota tích hợp Gemini AI</span>
+              </div>
+              <h1 class="hero-title">Tạo đề từ Word, thi trực tuyến &amp; giải chi tiết tự động</h1>
+              <p class="hero-desc">
+                Hỗ trợ nhập đề từ tệp Microsoft Word (<code>.docx</code>), tự động nhận diện đáp án gạch chân/tô đỏ hoặc dùng <strong>Google Gemini AI</strong> tự giải các câu hỏi chưa có đáp án.
+              </p>
+
+              <form class="join-code-form" id="joinCodeForm">
+                <div class="join-input-wrap">
+                  <i class="fa-solid fa-hashtag"></i>
+                  <input
+                    type="text"
+                    id="quickExamCodeInput"
+                    placeholder="Nhập mã đề thi nhanh (VD: 135 hoặc 202)..."
+                    autocomplete="off"
+                  />
+                </div>
+                <button type="submit" class="btn btn-white">
+                  <i class="fa-solid fa-right-to-bracket"></i>
+                  <span>Vào đề ngay</span>
+                </button>
+                <button type="button" class="btn btn-hero-outline" id="heroGoAdminWordBtn">
+                  <i class="fa-solid fa-file-word"></i>
+                  <span>Admin tải đề Word</span>
+                </button>
+              </form>
+            </div>
+
+            <div class="hero-visuals">
+              <div class="hero-icon-card">
+                <img src="assets/icon-exam-portal.png" alt="Biểu tượng đề thi trực tuyến" class="hero-custom-icon" />
+                <div>
+                  <strong id="heroExamCount">2</strong>
+                  <span>Đề thi sẵn sàng</span>
+                </div>
+              </div>
+              <div class="hero-icon-card">
+                <img src="assets/icon-word-ai.png" alt="Biểu tượng Word và Gemini AI" class="hero-custom-icon" />
+                <div>
+                  <strong id="heroQuestionCount">20</strong>
+                  <span>Câu hỏi số hóa</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Filter & Search Bar -->
+          <div class="toolbar-row">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="examSearchInput" placeholder="Tìm theo tên đề thi, mã đề hoặc môn học..." />
+            </div>
+            <div class="subject-pills" id="subjectFilterPills"></div>
+          </div>
+
+          <!-- Exam Cards Grid -->
+          <div class="exam-grid" id="examGridContainer"></div>
+        </section>
+
+        <!-- =========================================================
+             VIEW 2: LỊCH SỬ LÀM BÀI (HISTORY)
+        ========================================================== -->
+        <section class="view-section hidden" id="historyView">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Lịch sử làm bài của bạn</h2>
+              <p class="section-sub">Toàn bộ kết quả thi thử được lưu cục bộ trên trình duyệt này.</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="clearHistoryBtn">
+              <i class="fa-regular fa-trash-can"></i>
+              <span>Xóa lịch sử</span>
+            </button>
+          </div>
+
+          <div class="kpi-grid" id="historyKpiGrid">
+            <div class="kpi-card">
+              <span class="kpi-icon blue"><i class="fa-solid fa-file-pen"></i></span>
+              <div>
+                <div class="kpi-val" id="histTotalCount">0</div>
+                <div class="kpi-label">Lượt làm bài</div>
+              </div>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-icon green"><i class="fa-solid fa-award"></i></span>
+              <div>
+                <div class="kpi-val" id="histAvgScore">0.0</div>
+                <div class="kpi-label">Điểm trung bình</div>
+              </div>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-icon amber"><i class="fa-solid fa-trophy"></i></span>
+              <div>
+                <div class="kpi-val" id="histBestScore">0.0</div>
+                <div class="kpi-label">Điểm cao nhất</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card table-card">
+            <div id="historyTableWrap"></div>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             VIEW 3: PHÒNG THI / XEM ĐÁP ÁN & LỜI GIẢI (AZOTA 2-COLUMN)
+        ========================================================== -->
+        <section class="view-section hidden" id="examView">
+          <!-- Result Summary Banner -->
+          <div class="card result-banner hidden" id="resultBanner">
+            <div class="result-banner-main">
+              <div class="score-ring-wrap" id="scoreRingWrap">
+                <div class="score-value" id="resultScoreText">10.0</div>
+                <div class="score-sub" id="resultScoreLabel">Điểm hệ 10</div>
+              </div>
+              <div class="result-info">
+                <div class="badge-row">
+                  <span class="badge badge-blue" id="resultModeBadge">Kết quả bài làm</span>
+                  <span class="badge badge-soft" id="resultStudentBadge">Thí sinh tự do</span>
+                </div>
+                <h2 class="result-heading" id="resultHeading">Hoàn thành xuất sắc!</h2>
+                <div class="result-stats" id="resultStats">
+                  <span class="stat-chip stat-correct"><i class="fa-solid fa-check"></i> <strong id="statCorrect">0</strong> Đúng</span>
+                  <span class="stat-chip stat-wrong"><i class="fa-solid fa-xmark"></i> <strong id="statWrong">0</strong> Sai</span>
+                  <span class="stat-chip stat-empty"><i class="fa-regular fa-circle"></i> <strong id="statEmpty">0</strong> Chưa làm</span>
+                  <span class="stat-chip stat-time"><i class="fa-regular fa-clock"></i> <strong id="statTime">00:00</strong></span>
+                </div>
+              </div>
+            </div>
+            <div class="result-actions">
+              <button type="button" class="btn btn-ai hidden" id="resultSolveMissingAiBtn">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <span>Gemini AI giải các câu thiếu đáp án</span>
+              </button>
+              <button type="button" class="btn btn-primary" id="retryExamBtn">
+                <i class="fa-solid fa-rotate-right"></i>
+                <span>Làm lại đề</span>
+              </button>
+              <button type="button" class="btn btn-outline" id="printExamBtn">
+                <i class="fa-solid fa-print"></i>
+                <span>In / Lưu PDF</span>
+              </button>
+              <button type="button" class="btn btn-ghost" id="resultBackHomeBtn">
+                <i class="fa-solid fa-house"></i>
+                <span>Kho đề thi</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Review / Solution Filter Toolbar -->
+          <div class="review-toolbar hidden" id="reviewToolbar">
+            <div class="filter-pills" id="reviewFilterPills" role="tablist">
+              <button type="button" class="filter-pill active" data-filter="all">Tất cả</button>
+              <button type="button" class="filter-pill" data-filter="correct">Làm đúng</button>
+              <button type="button" class="filter-pill" data-filter="wrong">Làm sai</button>
+              <button type="button" class="filter-pill" data-filter="unanswered">Chưa làm</button>
+            </div>
+            <label class="checkbox-label compact-toggle">
+              <input type="checkbox" id="toggleAllExplanations" checked />
+              <span>Hiện lời giải chi tiết</span>
+            </label>
+          </div>
+
+          <!-- Azota 2-Column Exam Workspace -->
+          <div class="exam-workspace">
+            <div class="exam-sheet">
+              <div class="card sheet-header-card">
+                <div class="sheet-header-top">
+                  <div>
+                    <h1 class="sheet-title" id="sheetTitle">ĐỀ THI TRẮC NGHIỆM</h1>
+                    <p class="sheet-subtitle" id="sheetSubtitle">Chọn 01 đáp án đúng nhất cho mỗi câu hỏi dưới đây.</p>
+                  </div>
+                  <div class="sheet-code-box" id="sheetCodeBox">Mã đề 135</div>
+                </div>
+              </div>
+              <div class="questions-container" id="questionsContainer"></div>
+            </div>
+
+            <aside class="exam-sidebar" id="examSidebar" aria-label="Phiếu trả lời">
+              <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+              <div class="card sidebar-panel">
+                <div class="sidebar-mobile-handle">
+                  <span><i class="fa-solid fa-table-cells"></i> Phiếu trả lời</span>
+                  <button type="button" class="icon-btn" id="closePaletteBtn" aria-label="Đóng phiếu trả lời">
+                    <i class="fa-solid fa-xmark"></i>
+                  </button>
+                </div>
+
+                <div class="sidebar-timer-box" id="sidebarTimerBox">
+                  <div class="timer-label"><i class="fa-regular fa-hourglass-half"></i> Thời gian còn lại</div>
+                  <div class="timer-display" id="sidebarTimerDisplay">20:00</div>
+                  <div class="progress-track">
+                    <div class="progress-fill" id="sidebarProgressFill" style="width: 0%"></div>
+                  </div>
+                  <div class="progress-meta">
+                    <span>Đã trả lời: <strong id="sidebarAnsweredCount">0/15</strong></span>
+                    <span id="sidebarFlaggedCount">Xem lại: 0</span>
+                  </div>
+                </div>
+
+                <div class="sidebar-student-line" id="sidebarStudentLine">
+                  <span><i class="fa-regular fa-user"></i> Thí sinh:</span>
+                  <strong id="sidebarStudentName">Thí sinh tự do</strong>
+                </div>
+
+                <div class="palette-section">
+                  <div class="palette-title">Danh sách câu hỏi</div>
+                  <div class="palette-grid" id="paletteGrid"></div>
+                  <div class="palette-legend">
+                    <span><i class="dot dot-idle"></i>Chưa làm</span>
+                    <span><i class="dot dot-done"></i>Đã làm</span>
+                    <span><i class="dot dot-flag"></i>Xem lại</span>
+                  </div>
+                </div>
+
+                <div class="sidebar-footer" id="sidebarFooter">
+                  <button type="button" class="btn btn-primary btn-block" id="sidebarSubmitBtn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>Nộp bài thi</span>
+                  </button>
+                  <button type="button" class="btn btn-outline btn-block hidden" id="sidebarSwitchToExamBtn">
+                    <i class="fa-solid fa-play"></i>
+                    <span>Chuyển sang làm bài</span>
+                  </button>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Sticky Mobile Bottom Bar -->
+          <div class="mobile-bottom-bar" id="mobileBottomBar">
+            <button type="button" class="btn btn-outline mobile-palette-btn" id="openPaletteBtn">
+              <i class="fa-solid fa-table-cells"></i>
+              <span>Phiếu câu (<strong id="mobileProgressText">0/15</strong>)</span>
+            </button>
+            <button type="button" class="btn btn-primary mobile-submit-btn" id="mobileSubmitBtn">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Nộp bài</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- =========================================================
+             VIEW 4: QUẢN TRỊ ADMIN (ADMIN PORTAL)
+        ========================================================== -->
+        <section class="view-section hidden" id="adminView">
+          <!-- Admin PIN Gate -->
+          <div class="admin-gate-wrap hidden" id="adminGateView">
+            <div class="card admin-gate-card">
+              <img src="assets/logo-ederzota.png" alt="Logo EderZota" class="gate-logo" />
+              <h2>Đăng nhập Khu vực Quản trị (Admin)</h2>
+              <p class="gate-desc">
+                Nhập mã PIN quản trị để thêm đề thi từ file Word, dùng Gemini AI giải đề và xem bảng điểm học sinh.
+              </p>
+              <form id="adminLoginForm" class="gate-form">
+                <div class="form-group">
+                  <label for="adminPinInput">Mã PIN quản trị</label>
+                  <input
+                    type="password"
+                    id="adminPinInput"
+                    placeholder="Nhập mã PIN (mặc định: 1234)"
+                    autocomplete="current-password"
+                    required
+                  />
+                </div>
+                <div class="form-error hidden" id="adminLoginError"></div>
+                <button type="submit" class="btn btn-primary btn-block btn-lg">
+                  <i class="fa-solid fa-lock-open"></i>
+                  <span>Mở khóa Admin</span>
+                </button>
+              </form>
+              <div class="gate-hint">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>Mã PIN mặc định cho bản cài mới là <code>1234</code>. Bạn có thể đổi mã PIN trong phần Cài đặt.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Unlocked Admin Workspace -->
+          <div id="adminWorkspace" class="hidden">
+            <div class="admin-header-bar">
+              <div class="admin-tabs" id="adminTabs" role="tablist">
+                <button type="button" class="admin-tab active" data-tab="exams">
+                  <i class="fa-solid fa-folder-open"></i>
+                  <span>Quản lý đề thi</span>
+                </button>
+                <button type="button" class="admin-tab" data-tab="editor">
+                  <i class="fa-solid fa-file-word"></i>
+                  <span>Thêm / Sửa đề Word &amp; AI</span>
+                </button>
+                <button type="button" class="admin-tab" data-tab="results">
+                  <i class="fa-solid fa-chart-column"></i>
+                  <span>Bảng điểm thí sinh</span>
+                </button>
+                <button type="button" class="admin-tab" data-tab="settings">
+                  <i class="fa-solid fa-sliders"></i>
+                  <span>Cài đặt Gemini AI</span>
+                </button>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" id="lockAdminBtn">
+                <i class="fa-solid fa-lock"></i>
+                <span>Khóa Admin</span>
+              </button>
+            </div>
+
+            <!-- ADMIN TAB 1: EXAMS MANAGEMENT -->
+            <div class="admin-panel" id="adminTabExams">
+              <div class="kpi-grid">
+                <div class="kpi-card">
+                  <span class="kpi-icon blue"><i class="fa-solid fa-book"></i></span>
+                  <div>
+                    <div class="kpi-val" id="adminStatExams">0</div>
+                    <div class="kpi-label">Tổng số đề thi</div>
+                  </div>
+                </div>
+                <div class="kpi-card">
+                  <span class="kpi-icon indigo"><i class="fa-solid fa-list-check"></i></span>
+                  <div>
+                    <div class="kpi-val" id="adminStatQuestions">0</div>
+                    <div class="kpi-label">Tổng câu hỏi</div>
+                  </div>
+                </div>
+                <div class="kpi-card">
+                  <span class="kpi-icon amber"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                  <div>
+                    <div class="kpi-val" id="adminStatMissing">0</div>
+                    <div class="kpi-label">Câu chưa có đáp án</div>
+                  </div>
+                </div>
+                <div class="kpi-card">
+                  <span class="kpi-icon green"><i class="fa-solid fa-users"></i></span>
+                  <div>
+                    <div class="kpi-val" id="adminStatSubmissions">0</div>
+                    <div class="kpi-label">Lượt nộp bài</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card admin-section-card">
+                <div class="card-head-row">
+                  <div>
+                    <h3>Danh sách đề thi trong hệ thống</h3>
+                    <p class="card-sub">Chỉnh sửa, nhập từ Word, giải đáp án tự động bằng Gemini AI hoặc sao lưu JSON.</p>
+                  </div>
+                  <div class="action-group">
+                    <button type="button" class="btn btn-primary btn-sm" id="adminNewExamBtn">
+                      <i class="fa-solid fa-plus"></i>
+                      <span>Tạo đề mới từ Word</span>
+                    </button>
+                    <label class="btn btn-outline btn-sm file-btn-label">
+                      <i class="fa-solid fa-file-import"></i>
+                      <span>Nhập JSON</span>
+                      <input type="file" id="importJsonInput" accept=".json" hidden />
+                    </label>
+                    <button type="button" class="btn btn-ghost btn-sm" id="restoreDefaultExamsBtn">
+                      <i class="fa-solid fa-rotate-left"></i>
+                      <span>Khôi phục đề mẫu</span>
+                    </button>
+                  </div>
+                </div>
+                <div id="adminExamsTableWrap"></div>
+              </div>
+            </div>
+
+            <!-- ADMIN TAB 2: WORD UPLOAD + GEMINI AI + QUESTION EDITOR -->
+            <div class="admin-panel hidden" id="adminTabEditor">
+              <div class="card admin-section-card">
+                <div class="card-head-row">
+                  <div>
+                    <h3 id="editorHeading">Tạo đề thi mới từ File Word (.docx) &amp; Gemini AI</h3>
+                    <p class="card-sub">
+                      Hệ thống tự nhận diện câu hỏi, đáp án gạch chân/tô đỏ/dấu sao <code>*</code>. Nếu file chưa có đáp án, nhấn giải bằng Gemini AI.
+                    </p>
+                  </div>
+                  <div class="action-group">
+                    <button type="button" class="btn btn-ghost btn-sm" id="editorResetBtn">
+                      <i class="fa-solid fa-eraser"></i>
+                      <span>Làm mới biểu mẫu</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Step 1: Metadata -->
+                <div class="editor-block">
+                  <div class="editor-block-title">
+                    <span class="step-num">1</span>
+                    <span>Thông tin chung của đề thi</span>
+                  </div>
+                  <div class="form-grid-4">
+                    <div class="form-group span-2">
+                      <label for="edExamTitle">Tên đề thi *</label>
+                      <input type="text" id="edExamTitle" placeholder="VD: Đề kiểm tra giữa kỳ Vẽ Kỹ Thuật" />
+                    </div>
+                    <div class="form-group">
+                      <label for="edExamCode">Mã đề</label>
+                      <input type="text" id="edExamCode" placeholder="VD: 101" value="101" />
+                    </div>
+                    <div class="form-group">
+                      <label for="edExamDuration">Thời gian (phút)</label>
+                      <input type="number" id="edExamDuration" min="1" max="240" value="20" />
+                    </div>
+                    <div class="form-group">
+                      <label for="edExamSubject">Môn học</label>
+                      <input type="text" id="edExamSubject" placeholder="VD: Toán, Lý, Tin Học, Vẽ Kỹ Thuật" value="Tổng hợp" />
+                    </div>
+                    <div class="form-group span-3">
+                      <label for="edExamDesc">Mô tả ngắn</label>
+                      <input type="text" id="edExamDesc" placeholder="Ghi chú nội dung ôn tập, phạm vi kiến thức..." />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Step 2: Import Source (Word / Text / Manual) -->
+                <div class="editor-block">
+                  <div class="editor-block-title">
+                    <span class="step-num">2</span>
+                    <span>Nhập câu hỏi từ File Word (.docx) hoặc Văn bản</span>
+                  </div>
+
+                  <div class="source-tabs" id="importSourceTabs">
+                    <button type="button" class="source-tab active" data-source="word">
+                      <i class="fa-solid fa-file-word"></i>
+                      <span>Tải file Word (.docx)</span>
+                    </button>
+                    <button type="button" class="source-tab" data-source="text">
+                      <i class="fa-solid fa-align-left"></i>
+                      <span>Dán văn bản nhanh</span>
+                    </button>
+                  </div>
+
+                  <!-- Source Panel: Word Dropzone -->
+                  <div class="source-panel" id="sourceWordPanel">
+                    <div class="dropzone" id="wordDropzone">
+                      <input type="file" id="wordFileInput" accept=".docx,.txt" hidden />
+                      <img src="assets/icon-word-ai.png" alt="Tải file Word" class="dropzone-img" />
+                      <h4>Kéo thả file Word (.docx) vào đây hoặc bấm để chọn tệp</h4>
+                      <p>
+                        Hỗ trợ nhận diện chuẩn Azota: câu hỏi <code>Câu 1:</code>, đáp án <code>A. B. C. D.</code> (gạch chân, tô màu đỏ, dấu <code>*</code> hoặc bảng đáp án cuối trang).
+                      </p>
+                      <div class="dropzone-actions">
+                        <button type="button" class="btn btn-primary" id="browseWordBtn">
+                          <i class="fa-solid fa-folder-open"></i>
+                          <span>Chọn file Word (.docx)</span>
+                        </button>
+                      </div>
+                      <div class="dropzone-file-badge hidden" id="uploadedFileInfo"></div>
+                    </div>
+
+                    <div class="sample-downloads-row">
+                      <span class="sample-label"><i class="fa-solid fa-download"></i> Tải file Word mẫu để thử nghiệm:</span>
+                      <button type="button" class="btn btn-outline btn-xs" id="dlSampleUnsolvedBtn">
+                        <i class="fa-solid fa-file-word"></i>
+                        <span>Đề mẫu .docx (Chưa có đáp án — test AI)</span>
+                      </button>
+                      <button type="button" class="btn btn-outline btn-xs" id="dlSampleSolvedBtn">
+                        <i class="fa-solid fa-file-circle-check"></i>
+                        <span>Đề mẫu .docx (Có đáp án gạch chân)</span>
+                      </button>
+                    </div>
+
+                    <label class="checkbox-label auto-ai-toggle">
+                      <input type="checkbox" id="autoSolveOnUploadCheck" checked />
+                      <span>Tự động gọi <strong>Gemini AI</strong> giải các câu chưa có đáp án ngay sau khi đọc file Word (nếu đã nhập API Key)</span>
+                    </label>
+                  </div>
+
+                  <!-- Source Panel: Paste Raw Text -->
+                  <div class="source-panel hidden" id="sourceTextPanel">
+                    <div class="form-group">
+                      <label for="edRawText">Dán nội dung đề thi (không bắt buộc có đáp án — AI có thể tự giải)</label>
+                      <textarea
+                        id="edRawText"
+                        rows="8"
+                        placeholder="Câu 1: Khổ giấy A4 có kích thước bao nhiêu?&#10;A. 210 x 297 mm&#10;B. 297 x 420 mm&#10;C. 420 x 594 mm&#10;D. 594 x 841 mm&#10;&#10;Câu 2: Độ phức tạp tìm kiếm nhị phân là?&#10;A. O(1)&#10;*B. O(log n)&#10;C. O(n)&#10;D. O(n^2)"
+                      ></textarea>
+                    </div>
+                    <div class="action-group">
+                      <button type="button" class="btn btn-primary btn-sm" id="parseRawTextBtn">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>Phân tích văn bản thành câu hỏi</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Step 3: Gemini AI Solver & Editable Questions List -->
+                <div class="editor-block">
+                  <div class="editor-block-head-flex">
+                    <div class="editor-block-title">
+                      <span class="step-num">3</span>
+                      <span>Danh sách câu hỏi &amp; Tự động giải bằng Gemini AI</span>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-sm" id="addManualQuestionBtn">
+                      <i class="fa-solid fa-plus"></i>
+                      <span>Thêm câu hỏi thủ công</span>
+                    </button>
+                  </div>
+
+                  <!-- Gemini AI Control Banner -->
+                  <div class="ai-solver-banner" id="editorAiBanner">
+                    <div class="ai-banner-info">
+                      <div class="ai-banner-title">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span id="editorSummaryText">Chưa có câu hỏi nào. Hãy tải file Word hoặc thêm câu hỏi.</span>
+                      </div>
+                      <p class="ai-banner-sub" id="editorAiSubText">
+                        Gemini AI sẽ tự động phân tích đề bài, tìm đáp án đúng (A/B/C/D) và viết lời giải chi tiết bằng tiếng Việt.
+                      </p>
+                    </div>
+                    <div class="ai-banner-actions">
+                      <button type="button" class="btn btn-ai" id="solveMissingAiBtn" disabled>
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>Gemini AI giải câu thiếu đáp án</span>
+                      </button>
+                      <button type="button" class="btn btn-outline btn-sm" id="solveAllAiBtn" disabled>
+                        <i class="fa-solid fa-brain"></i>
+                        <span>AI giải &amp; viết lời giải tất cả</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- AI Progress Bar -->
+                  <div class="ai-progress-box hidden" id="aiProgressBox">
+                    <div class="ai-progress-top">
+                      <span><i class="fa-solid fa-spinner fa-spin"></i> <span id="aiProgressMsg">Đang kết nối Gemini AI...</span></span>
+                      <strong id="aiProgressPct">0%</strong>
+                    </div>
+                    <div class="progress-track">
+                      <div class="progress-fill ai-fill" id="aiProgressBar" style="width: 0%"></div>
+                    </div>
+                  </div>
+
+                  <!-- Editable Question Cards -->
+                  <div class="editor-questions-list" id="editorQuestionsList"></div>
+                </div>
+
+                <!-- Sticky Save Bar -->
+                <div class="editor-footer-bar">
+                  <div class="form-error hidden" id="editorFormError"></div>
+                  <div class="editor-footer-actions">
+                    <button type="button" class="btn btn-ghost" id="editorCancelBtn">Hủy bỏ</button>
+                    <button type="button" class="btn btn-primary btn-lg" id="saveExamBtn">
+                      <i class="fa-solid fa-floppy-disk"></i>
+                      <span id="saveExamBtnText">Lưu &amp; Xuất bản đề thi</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ADMIN TAB 3: SUBMISSIONS & RESULTS -->
+            <div class="admin-panel hidden" id="adminTabResults">
+              <div class="card admin-section-card">
+                <div class="card-head-row">
+                  <div>
+                    <h3>Bảng điểm &amp; Kết quả nộp bài</h3>
+                    <p class="card-sub">Theo dõi kết quả làm bài của thí sinh và xuất báo cáo định dạng CSV.</p>
+                  </div>
+                  <div class="action-group">
+                    <select id="resultsExamFilter" class="select-input">
+                      <option value="all">Tất cả đề thi</option>
+                    </select>
+                    <button type="button" class="btn btn-outline btn-sm" id="exportCsvBtn">
+                      <i class="fa-solid fa-file-csv"></i>
+                      <span>Xuất file CSV</span>
+                    </button>
+                  </div>
+                </div>
+                <div id="adminResultsTableWrap"></div>
+              </div>
+            </div>
+
+            <!-- ADMIN TAB 4: SETTINGS & GEMINI API -->
+            <div class="admin-panel hidden" id="adminTabSettings">
+              <div class="settings-grid">
+                <div class="card admin-section-card">
+                  <div class="card-head-row">
+                    <div>
+                      <h3><i class="fa-solid fa-wand-magic-sparkles text-blue"></i> Cấu hình Google Gemini API</h3>
+                      <p class="card-sub">
+                        Khóa API chỉ lưu cục bộ trong <code>localStorage</code> trên trình duyệt của bạn, hoàn toàn không đưa lên GitHub.
+                      </p>
+                    </div>
+                  </div>
+
+                  <form id="geminiSettingsForm" class="settings-form">
+                    <div class="form-group">
+                      <label for="geminiApiKeyInput">Gemini API Key</label>
+                      <div class="input-with-btn">
+                        <input
+                          type="password"
+                          id="geminiApiKeyInput"
+                          placeholder="AIzaSy..."
+                          autocomplete="off"
+                        />
+                        <button type="button" class="btn btn-ghost btn-sm" id="toggleApiKeyVisBtn" aria-label="Hiện hoặc ẩn khóa API">
+                          <i class="fa-regular fa-eye"></i>
+                        </button>
+                      </div>
+                      <small class="form-hint">
+                        Lấy API Key miễn phí tại
+                        <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>.
+                      </small>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="geminiModelSelect">Model Gemini sử dụng</label>
+                      <select id="geminiModelSelect" class="select-input full-width"></select>
+                    </div>
+
+                    <div class="settings-status hidden" id="geminiTestStatus"></div>
+
+                    <div class="action-group">
+                      <button type="submit" class="btn btn-primary">
+                        <i class="fa-solid fa-floppy-disk"></i>
+                        <span>Lưu cấu hình AI</span>
+                      </button>
+                      <button type="button" class="btn btn-outline" id="testGeminiBtn">
+                        <i class="fa-solid fa-plug-circle-check"></i>
+                        <span>Kiểm tra kết nối API</span>
+                      </button>
+                      <button type="button" class="btn btn-ghost" id="clearGeminiKeyBtn">
+                        <i class="fa-regular fa-trash-can"></i>
+                        <span>Xóa khóa</span>
+                      </button>
+                    </div>
+                  </form>
+                </div>
+
+                <div class="card admin-section-card">
+                  <div class="card-head-row">
+                    <div>
+                      <h3><i class="fa-solid fa-shield-halved text-blue"></i> Bảo mật Admin &amp; Dữ liệu</h3>
+                      <p class="card-sub">Đổi mã PIN quản trị hoặc sao lưu toàn bộ ngân hàng đề thi ra file JSON.</p>
+                    </div>
+                  </div>
+
+                  <form id="adminPinChangeForm" class="settings-form">
+                    <div class="form-group">
+                      <label for="newAdminPinInput">Đổi mã PIN quản trị mới</label>
+                      <input type="password" id="newAdminPinInput" placeholder="Tối thiểu 4 ký tự (VD: 2026)" minlength="4" required />
+                    </div>
+                    <button type="submit" class="btn btn-outline">
+                      <i class="fa-solid fa-key"></i>
+                      <span>Cập nhật mã PIN</span>
+                    </button>
+                  </form>
+
+                  <hr class="divider" />
+
+                  <div class="backup-box">
+                    <h4>Sao lưu &amp; Phục hồi dữ liệu</h4>
+                    <p class="card-sub">Xuất toàn bộ đề thi hiện có ra tệp JSON để chuyển sang máy khác hoặc lưu trữ.</p>
+                    <div class="action-group">
+                      <button type="button" class="btn btn-outline btn-sm" id="exportAllBackupBtn">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Xuất toàn bộ đề (JSON)</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
     </div>
-  </header>
+  </div>
 
-  <!-- Main App Container -->
-  <main class="app-main">
-    <!-- VIEW 1: HOME / EXAM LOBBY -->
-    <section class="view-section" id="lobbyView">
-      <div class="lobby-grid">
-        <!-- Main Featured Exam Card -->
-        <div class="card featured-card">
-          <div class="featured-header">
-            <div class="badge-row">
-              <span class="badge badge-blue" id="lobbyExamCode">Mã đề 135</span>
-              <span class="badge badge-soft" id="lobbyExamSubject">Vẽ Kỹ Thuật</span>
-              <span class="badge badge-green">Có lời giải chi tiết</span>
-            </div>
-            <h1 class="featured-title" id="lobbyExamTitle">Đề Trắc Nghiệm Vẽ Kỹ Thuật</h1>
-            <p class="featured-desc" id="lobbyExamDesc">
-              Bộ câu hỏi trắc nghiệm tiêu chuẩn TCVN (khổ giấy, đường nét, tỉ lệ, ghi kích thước) gồm 15 câu hỏi đã được số hóa chuẩn form Azota kèm đáp án &amp; giải thích chi tiết.
-            </p>
-          </div>
-
-          <div class="meta-strip">
-            <div class="meta-item">
-              <span class="meta-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                  <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
-                </svg>
-              </span>
-              <div>
-                <div class="meta-label">Số câu hỏi</div>
-                <div class="meta-value" id="lobbyQuestionCount">15 câu</div>
-              </div>
-            </div>
-            <div class="meta-item">
-              <span class="meta-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.9"/>
-                  <path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
-                </svg>
-              </span>
-              <div>
-                <div class="meta-label">Thời gian</div>
-                <div class="meta-value" id="lobbyDuration">20 phút</div>
-              </div>
-            </div>
-            <div class="meta-item">
-              <span class="meta-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-                  <path d="M12 15l-3.5 2 .7-4-2.9-2.8 4-.6L12 6l1.7 3.6 4 .6-2.9 2.8.7 4L12 15z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
-                </svg>
-              </span>
-              <div>
-                <div class="meta-label">Thang điểm</div>
-                <div class="meta-value">10 điểm</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Student Info Form (Azota Style) -->
-          <form class="student-form" id="startExamForm">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="studentNameInput">Họ và tên thí sinh</label>
-                <input
-                  type="text"
-                  id="studentNameInput"
-                  placeholder="Ví dụ: Nguyễn Văn A (không bắt buộc)"
-                  autocomplete="name"
-                />
-              </div>
-              <div class="form-group">
-                <label for="studentClassInput">Lớp / MSSV</label>
-                <input
-                  type="text"
-                  id="studentClassInput"
-                  placeholder="Ví dụ: K21-MT01"
-                />
-              </div>
-            </div>
-
-            <div class="form-options">
-              <label class="checkbox-label">
-                <input type="checkbox" id="shuffleQuestionsCheck" />
-                <span>Đảo thứ tự câu hỏi</span>
-              </label>
-              <label class="checkbox-label">
-                <input type="checkbox" id="instantCheckMode" />
-                <span>Hiện đáp án ngay khi chọn (Chế độ luyện tập)</span>
-              </label>
-            </div>
-
-            <div class="cta-row">
-              <button type="submit" class="btn btn-primary btn-lg" id="startExamBtn">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M8 5.5V18.5L18.5 12L8 5.5Z" fill="currentColor"/>
-                </svg>
-                <span>Bắt đầu làm bài</span>
-              </button>
-              <button type="button" class="btn btn-outline btn-lg" id="viewSolutionDirectBtn">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <span>Xem đáp án &amp; Giải chi tiết</span>
-              </button>
-            </div>
-          </form>
+  <!-- MODAL: START EXAM CONFIG -->
+  <div class="modal-overlay hidden" id="startExamModal" role="dialog" aria-modal="true" aria-labelledby="startModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="badge badge-blue" id="startModalCode">Mã đề 135</span>
+          <h3 class="modal-title" id="startModalTitle">Bắt đầu làm bài thi</h3>
         </div>
-
-        <!-- Side Panel: Exam List & History -->
-        <aside class="lobby-side">
-          <div class="card side-card">
-            <div class="side-card-head">
-              <h2>Danh sách đề thi</h2>
-              <button type="button" class="link-btn" id="sideCreateExamBtn">+ Thêm đề</button>
-            </div>
-            <div class="exam-list" id="examListContainer"></div>
-          </div>
-
-          <div class="card side-card">
-            <div class="side-card-head">
-              <h2>Lịch sử làm bài</h2>
-              <button type="button" class="link-btn muted hidden" id="clearHistoryBtn">Xóa</button>
-            </div>
-            <div class="history-list" id="historyListContainer">
-              <p class="empty-hint">Chưa có lượt làm bài nào. Hãy chọn đề và bắt đầu nhé!</p>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- VIEW 2: EXAM TAKING / REVIEW / SOLUTIONS -->
-    <section class="view-section hidden" id="examView">
-      <!-- Result Summary Banner (shown after submitting or in Solution mode) -->
-      <div class="card result-banner hidden" id="resultBanner">
-        <div class="result-banner-main">
-          <div class="score-ring-wrap" id="scoreRingWrap">
-            <div class="score-value" id="resultScoreText">10.0</div>
-            <div class="score-sub" id="resultScoreLabel">Điểm hệ 10</div>
-          </div>
-          <div class="result-info">
-            <div class="badge-row">
-              <span class="badge badge-blue" id="resultModeBadge">Kết quả bài làm</span>
-              <span class="badge badge-soft" id="resultStudentBadge">Thí sinh tự do</span>
-            </div>
-            <h2 class="result-heading" id="resultHeading">Hoàn thành xuất sắc!</h2>
-            <div class="result-stats" id="resultStats">
-              <span class="stat-chip stat-correct"><strong id="statCorrect">0</strong> Đúng</span>
-              <span class="stat-chip stat-wrong"><strong id="statWrong">0</strong> Sai</span>
-              <span class="stat-chip stat-empty"><strong id="statEmpty">0</strong> Chưa làm</span>
-              <span class="stat-chip stat-time"><strong id="statTime">00:00</strong></span>
-            </div>
-          </div>
-        </div>
-        <div class="result-actions">
-          <button type="button" class="btn btn-primary" id="retryExamBtn">Làm lại đề</button>
-          <button type="button" class="btn btn-outline" id="printExamBtn">In / Lưu PDF</button>
-          <button type="button" class="btn btn-ghost" id="resultBackHomeBtn">Chọn đề khác</button>
-        </div>
-      </div>
-
-      <!-- Filter Bar for Result / Solution Review -->
-      <div class="review-toolbar hidden" id="reviewToolbar">
-        <div class="filter-pills" id="reviewFilterPills" role="tablist">
-          <button type="button" class="filter-pill active" data-filter="all">Tất cả</button>
-          <button type="button" class="filter-pill" data-filter="correct">Làm đúng</button>
-          <button type="button" class="filter-pill" data-filter="wrong">Làm sai</button>
-          <button type="button" class="filter-pill" data-filter="unanswered">Chưa làm</button>
-        </div>
-        <label class="checkbox-label compact-toggle">
-          <input type="checkbox" id="toggleAllExplanations" checked />
-          <span>Hiện lời giải chi tiết</span>
-        </label>
-      </div>
-
-      <!-- Azota 2-Column Layout -->
-      <div class="exam-workspace">
-        <!-- Left: Question Sheet -->
-        <div class="exam-sheet">
-          <div class="card sheet-header-card">
-            <div class="sheet-header-top">
-              <div>
-                <h1 class="sheet-title" id="sheetTitle">ĐỀ TRẮC NGHIỆM VẼ KỸ THUẬT</h1>
-                <p class="sheet-subtitle" id="sheetSubtitle">Chọn 01 đáp án đúng nhất cho mỗi câu hỏi dưới đây.</p>
-              </div>
-              <div class="sheet-code-box" id="sheetCodeBox">Mã đề 135</div>
-            </div>
-          </div>
-
-          <div class="questions-container" id="questionsContainer"></div>
-        </div>
-
-        <!-- Right: Sticky Sidebar (PC) / Drawer (Mobile) -->
-        <aside class="exam-sidebar" id="examSidebar" aria-label="Phiếu trả lời">
-          <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
-          <div class="card sidebar-panel">
-            <div class="sidebar-mobile-handle">
-              <span>Phiếu trả lời</span>
-              <button type="button" class="icon-close-btn" id="closePaletteBtn" aria-label="Đóng phiếu trả lời">✕</button>
-            </div>
-
-            <div class="sidebar-timer-box" id="sidebarTimerBox">
-              <div class="timer-label">Thời gian còn lại</div>
-              <div class="timer-display" id="sidebarTimerDisplay">20:00</div>
-              <div class="progress-track">
-                <div class="progress-fill" id="sidebarProgressFill" style="width: 0%"></div>
-              </div>
-              <div class="progress-meta">
-                <span>Đã trả lời: <strong id="sidebarAnsweredCount">0/15</strong></span>
-                <span id="sidebarFlaggedCount">Đánh dấu: 0</span>
-              </div>
-            </div>
-
-            <div class="sidebar-student-line" id="sidebarStudentLine">
-              <span>Thí sinh:</span>
-              <strong id="sidebarStudentName">Thí sinh tự do</strong>
-            </div>
-
-            <div class="palette-section">
-              <div class="palette-title">Danh sách câu hỏi</div>
-              <div class="palette-grid" id="paletteGrid"></div>
-              <div class="palette-legend">
-                <span><i class="dot dot-idle"></i>Chưa làm</span>
-                <span><i class="dot dot-done"></i>Đã làm</span>
-                <span><i class="dot dot-flag"></i>Xem lại</span>
-              </div>
-            </div>
-
-            <div class="sidebar-footer" id="sidebarFooter">
-              <button type="button" class="btn btn-primary btn-block" id="sidebarSubmitBtn">Nộp bài thi</button>
-              <button type="button" class="btn btn-outline btn-block hidden" id="sidebarSwitchToExamBtn">Chuyển sang làm bài</button>
-            </div>
-          </div>
-        </aside>
-      </div>
-
-      <!-- Sticky Mobile Bottom Bar -->
-      <div class="mobile-bottom-bar" id="mobileBottomBar">
-        <button type="button" class="btn btn-outline mobile-palette-btn" id="openPaletteBtn">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <rect x="3" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
-            <rect x="14" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
-            <rect x="3" y="14" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
-            <rect x="14" y="14" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2"/>
-          </svg>
-          <span>Phiếu câu (<strong id="mobileProgressText">0/15</strong>)</span>
+        <button type="button" class="icon-btn" id="closeStartModalBtn" aria-label="Đóng">
+          <i class="fa-solid fa-xmark"></i>
         </button>
-        <button type="button" class="btn btn-primary mobile-submit-btn" id="mobileSubmitBtn">Nộp bài</button>
       </div>
-    </section>
-  </main>
+
+      <div class="modal-meta-bar" id="startModalMeta"></div>
+
+      <form id="startExamForm" class="modal-form">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="studentNameInput">Họ và tên thí sinh</label>
+            <input type="text" id="studentNameInput" placeholder="VD: Nguyễn Văn A (không bắt buộc)" autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="studentClassInput">Lớp / MSSV</label>
+            <input type="text" id="studentClassInput" placeholder="VD: K21-CNTT" />
+          </div>
+        </div>
+
+        <div class="form-options-col">
+          <label class="checkbox-label">
+            <input type="checkbox" id="shuffleQuestionsCheck" />
+            <span>Đảo thứ tự câu hỏi ngẫu nhiên</span>
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="instantCheckMode" />
+            <span>Chế độ luyện tập (Hiện đáp án &amp; giải thích ngay khi chọn)</span>
+          </label>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" id="startModalViewSolutionBtn">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Chỉ xem đáp án</span>
+          </button>
+          <button type="submit" class="btn btn-primary">
+            <i class="fa-solid fa-play"></i>
+            <span>Bắt đầu làm bài</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
 
   <!-- MODAL: CONFIRM SUBMIT -->
   <div class="modal-overlay hidden" id="confirmSubmitModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
-    <div class="modal-card">
+    <div class="modal-card modal-sm">
       <h3 class="modal-title" id="confirmModalTitle">Xác nhận nộp bài?</h3>
       <p class="modal-body" id="confirmModalBody">Bạn đã hoàn thành 15/15 câu hỏi.</p>
       <div class="modal-actions">
         <button type="button" class="btn btn-ghost" id="cancelSubmitBtn">Kiểm tra lại</button>
-        <button type="button" class="btn btn-primary" id="confirmSubmitBtn">Nộp bài ngay</button>
+        <button type="button" class="btn btn-primary" id="confirmSubmitBtn">
+          <i class="fa-solid fa-paper-plane"></i>
+          <span>Nộp bài ngay</span>
+        </button>
       </div>
-    </div>
-  </div>
-
-  <!-- MODAL: CREATE / IMPORT EXAM -->
-  <div class="modal-overlay hidden" id="createExamModal" role="dialog" aria-modal="true" aria-labelledby="createModalTitle">
-    <div class="modal-card modal-lg">
-      <div class="modal-head">
-        <h3 class="modal-title" id="createModalTitle">Tạo đề thi mới (Dán văn bản nhanh)</h3>
-        <button type="button" class="icon-close-btn" id="closeCreateModalBtn" aria-label="Đóng">✕</button>
-      </div>
-      <form id="createExamForm" class="create-form">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="newExamTitle">Tên đề thi *</label>
-            <input type="text" id="newExamTitle" required placeholder="VD: Đề kiểm tra 15 phút Vẽ Kỹ Thuật" />
-          </div>
-          <div class="form-group">
-            <label for="newExamCode">Mã đề</label>
-            <input type="text" id="newExamCode" placeholder="VD: 101" value="101" />
-          </div>
-          <div class="form-group">
-            <label for="newExamDuration">Thời gian (phút)</label>
-            <input type="number" id="newExamDuration" min="1" max="180" value="15" />
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="newExamRaw">Nội dung câu hỏi (dùng dấu <code>*</code> trước đáp án đúng)</label>
-          <textarea
-            id="newExamRaw"
-            rows="9"
-            required
-            placeholder="Câu 1: Kích thước khổ giấy A4 là?&#10;*A. 210 x 297 mm&#10;B. 297 x 420 mm&#10;C. 420 x 594 mm&#10;D. 594 x 841 mm&#10;Giải thích: Theo tiêu chuẩn ISO 216, khổ A4 có kích thước 210 x 297 mm."
-          ></textarea>
-          <small class="form-hint">Hỗ trợ dán nhanh nhiều câu liên tiếp dạng <code>Câu 1: ...</code>, đáp án <code>A. B. C. D.</code> (đánh dấu <code>*</code> trước đáp án đúng) và dòng <code>Giải thích: ...</code> (tùy chọn).</small>
-        </div>
-        <div class="form-error hidden" id="createExamError"></div>
-        <div class="modal-actions">
-          <button type="button" class="btn btn-ghost" id="cancelCreateExamBtn">Hủy</button>
-          <button type="submit" class="btn btn-primary">Lưu &amp; Mở đề</button>
-        </div>
-      </form>
     </div>
   </div>
 
   <!-- Toast Notification -->
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
 
+  <!-- Client-side Libraries for .docx parsing & generation (GitHub Pages compatible) -->
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js"></script>
+
+  <!-- EderZota Application Scripts -->
   <script src="data.js"></script>
+  <script src="docx-parser.js"></script>
+  <script src="gemini-ai.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

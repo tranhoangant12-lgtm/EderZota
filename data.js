@@ -1,7 +1,17 @@
 /**
- * EderZota — Built-in Exam Dataset & LocalStorage Helpers
- * Pre-loaded with: ĐỀ TRẮC NGHIỆM VẼ KỸ THUẬT — Mã đề 135 (15 câu, đầy đủ đáp án & giải chi tiết)
+ * EderZota — Built-in Exam Dataset & Storage Keys
+ * Includes:
+ * 1. Đề Trắc Nghiệm Vẽ Kỹ Thuật — Mã đề 135 (15 câu, đầy đủ đáp án & giải chi tiết)
+ * 2. Đề Luyện Tập Tổng Hợp (Mẫu chưa có đáp án — dùng thử tính năng Gemini AI tự giải)
  */
+
+window.EDERZOTA_STORAGE_KEYS = {
+  EXAMS: 'ederzota_exams_v2',
+  HISTORY: 'ederzota_history_v2',
+  ADMIN_PIN: 'ederzota_admin_pin_v2',
+  GEMINI_KEY: 'ederzota_gemini_api_key',
+  GEMINI_MODEL: 'ederzota_gemini_model'
+};
 
 window.EDERZOTA_DEFAULT_EXAMS = [
   {
@@ -10,6 +20,8 @@ window.EDERZOTA_DEFAULT_EXAMS = [
     code: '135',
     subject: 'Vẽ Kỹ Thuật',
     durationMinutes: 20,
+    sourceType: 'builtin',
+    createdAt: '2026-12-08T10:00:00.000Z',
     description:
       'Đề trắc nghiệm Vẽ Kỹ Thuật (Mã đề 135) gồm 15 câu hỏi theo tiêu chuẩn TCVN 7285, TCVN 7286:2003, TCVN 8-20:2002 và TCVN 8-24:2002. Đã tích hợp đáp án chính xác và lời giải chi tiết.',
     questions: [
@@ -76,7 +88,7 @@ window.EDERZOTA_DEFAULT_EXAMS = [
       {
         id: 'q5',
         label: 'Câu 5',
-        text: 'Một hệ thống xử lý nước thải có chiều dài 5,6m, giả thiết bản vẽ sử dụng tỉ lệ “1/20”. Vậy hệ thống xử lý này có chiều dài biểu diễn trên bản vẽ là:',
+        text: 'Một hệ thống xử lý nước thải có chiều dài 5,6m, giả thiết bản vẽ sử dụng tỉ lệ "1/20". Vậy hệ thống xử lý này có chiều dài biểu diễn trên bản vẽ là:',
         options: [
           { key: 'A', text: '282 mm' },
           { key: 'B', text: '280 mm' },
@@ -146,7 +158,7 @@ window.EDERZOTA_DEFAULT_EXAMS = [
         answer: 'A',
         standard: 'Công thức tỉ lệ',
         explanation:
-          'Đổi 12,5 cm = 125 mm. Vì tỉ lệ bản vẽ là 1/50 nên chiều cao thực tế là: 125 × 50 = 6250 mm (tức 6,25 m). Đáp án C thiếu đơn vị đo.'
+          'Đổi 12,5 cm = 125 mm. Vì tỉ lệ bản vẽ là 1/50 nên chiều cao thực tế là: 125 x 50 = 6250 mm (tức 6,25 m). Đáp án C thiếu đơn vị đo.'
       },
       {
         id: 'q9',
@@ -237,6 +249,89 @@ window.EDERZOTA_DEFAULT_EXAMS = [
         standard: 'TCVN 5705:1993',
         explanation:
           'Con số kích thước ghi trên bản vẽ kỹ thuật luôn biểu thị kích thước thật của vật thể, hoàn toàn không phụ thuộc vào tỉ lệ vẽ hay độ chính xác của hình biểu diễn.'
+      }
+    ]
+  },
+  {
+    id: 'ai-demo-202',
+    title: 'Đề Kiểm Tra Tin Học & Khoa Học (Chưa có đáp án — Test Gemini AI)',
+    code: '202',
+    subject: 'Tin Học',
+    durationMinutes: 15,
+    sourceType: 'word-demo',
+    createdAt: '2026-12-09T09:00:00.000Z',
+    description:
+      'Bộ đề mẫu gồm 5 câu hỏi cố tình chưa điền sẵn đáp án và lời giải để quản trị viên hoặc thí sinh trải nghiệm tính năng Gemini AI tự động phân tích, tìm đáp án đúng và viết lời giải chi tiết.',
+    questions: [
+      {
+        id: 'aiq1',
+        label: 'Câu 1',
+        text: 'Trong hệ nhị phân, giá trị thập phân của số 10110 (cơ số 2) là bao nhiêu?',
+        options: [
+          { key: 'A', text: '20' },
+          { key: 'B', text: '22' },
+          { key: 'C', text: '24' },
+          { key: 'D', text: '26' }
+        ],
+        answer: '',
+        standard: '',
+        explanation: ''
+      },
+      {
+        id: 'aiq2',
+        label: 'Câu 2',
+        text: 'Giao thức nào sau đây hoạt động ở tầng Ứng dụng (Application Layer) dùng để truyền tải siêu văn bản có mã hóa bảo mật?',
+        options: [
+          { key: 'A', text: 'FTP' },
+          { key: 'B', text: 'SMTP' },
+          { key: 'C', text: 'HTTPS' },
+          { key: 'D', text: 'ICMP' }
+        ],
+        answer: '',
+        standard: '',
+        explanation: ''
+      },
+      {
+        id: 'aiq3',
+        label: 'Câu 3',
+        text: 'Độ phức tạp thời gian trung bình của thuật toán Tìm kiếm nhị phân (Binary Search) trên mảng đã sắp xếp gồm n phần tử là:',
+        options: [
+          { key: 'A', text: 'O(1)' },
+          { key: 'B', text: 'O(log n)' },
+          { key: 'C', text: 'O(n)' },
+          { key: 'D', text: 'O(n log n)' }
+        ],
+        answer: '',
+        standard: '',
+        explanation: ''
+      },
+      {
+        id: 'aiq4',
+        label: 'Câu 4',
+        text: 'Trong cấu trúc dữ liệu Ngăn xếp (Stack), nguyên tắc hoạt động của các phần tử là gì?',
+        options: [
+          { key: 'A', text: 'FIFO (Vào trước ra trước)' },
+          { key: 'B', text: 'LIFO (Vào sau ra trước)' },
+          { key: 'C', text: 'Truy cập ngẫu nhiên theo khóa băm' },
+          { key: 'D', text: 'Ưu tiên theo giá trị nhỏ nhất' }
+        ],
+        answer: '',
+        standard: '',
+        explanation: ''
+      },
+      {
+        id: 'aiq5',
+        label: 'Câu 5',
+        text: 'Lệnh Git nào dùng để đẩy các commit từ nhánh cục bộ lên kho lưu trữ từ xa (remote repository) trên GitHub?',
+        options: [
+          { key: 'A', text: 'git pull' },
+          { key: 'B', text: 'git fetch' },
+          { key: 'C', text: 'git push' },
+          { key: 'D', text: 'git clone' }
+        ],
+        answer: '',
+        standard: '',
+        explanation: ''
       }
     ]
   }
