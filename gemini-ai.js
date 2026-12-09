@@ -7,22 +7,32 @@
 (function () {
   const API_BASE = 'https://generativelanguage.googleapis.com/v1beta/models';
 
+  const DEFAULT_MODEL = 'gemini-3.1-flash-lite';
+
   const MODELS = [
     {
-      id: 'gemini-2.5-flash',
-      label: 'Gemini 2.5 Flash (Khuyên dùng — Nhanh & Chính xác)'
+      id: 'gemini-3.1-flash-lite',
+      label: 'Gemini 3.1 Flash Lite (Khuyên dùng — Nhanh & Ổn định)'
     },
     {
-      id: 'gemini-2.5-flash-lite',
-      label: 'Gemini 2.5 Flash-Lite (Siêu nhanh, tiết kiệm hạn mức)'
+      id: 'gemini-3-flash-preview',
+      label: 'Gemini 3 Flash Preview (Cân bằng tốc độ & suy luận)'
     },
     {
-      id: 'gemini-2.5-pro',
-      label: 'Gemini 2.5 Pro (Chuyên sâu — Toán/Lý/Kỹ thuật khó)'
+      id: 'gemini-3.5-flash-lite',
+      label: 'Gemini 3.5 Flash Lite (Thế hệ mới, gọn nhẹ)'
     },
     {
-      id: 'gemini-2.0-flash',
-      label: 'Gemini 2.0 Flash (Ổn định, phản hồi nhanh)'
+      id: 'gemini-3.5-flash',
+      label: 'Gemini 3.5 Flash (Giải bài chi tiết chuyên sâu)'
+    },
+    {
+      id: 'gemini-3.1-pro-preview',
+      label: 'Gemini 3.1 Pro Preview (Toán / Lý / Kỹ thuật khó)'
+    },
+    {
+      id: 'gemini-flash-latest',
+      label: 'Gemini Flash Latest (Tự động chọn bản Flash mới nhất)'
     }
   ];
 
@@ -43,12 +53,18 @@
 
   function getModel() {
     const keyName = window.EDERZOTA_STORAGE_KEYS?.GEMINI_MODEL || 'ederzota_gemini_model';
-    return localStorage.getItem(keyName) || 'gemini-2.5-flash';
+    const saved = localStorage.getItem(keyName) || DEFAULT_MODEL;
+    // Automatically migrate deprecated 2.0/2.5 defaults to active default model
+    if (!MODELS.some((m) => m.id === saved)) {
+      localStorage.setItem(keyName, DEFAULT_MODEL);
+      return DEFAULT_MODEL;
+    }
+    return saved;
   }
 
   function setModel(modelId) {
     const keyName = window.EDERZOTA_STORAGE_KEYS?.GEMINI_MODEL || 'ederzota_gemini_model';
-    localStorage.setItem(keyName, modelId || 'gemini-2.5-flash');
+    localStorage.setItem(keyName, modelId || DEFAULT_MODEL);
   }
 
   function isConfigured() {
@@ -153,7 +169,10 @@
         );
       }
       if (response.status === 429) {
-        throw new Error('Vượt giới hạn tốc độ (Rate Limit / Quota) của Gemini API. Vui lòng thử lại sau ít phút hoặc đổi model.');
+        throw new Error('Model này đang chạm giới hạn tốc độ (HTTP 429). Hãy thử đổi sang model "Gemini 3.1 Flash Lite" hoặc thử lại sau ít giây.');
+      }
+      if (response.status === 503) {
+        throw new Error('Model đang quá tải tạm thời (HTTP 503). Hãy chọn model "Gemini 3.1 Flash Lite" trong Cài đặt.');
       }
       throw new Error(`Lỗi Gemini API: ${apiMsg}`);
     }

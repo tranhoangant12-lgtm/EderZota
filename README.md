@@ -18,7 +18,7 @@ Toàn bộ giao diện sử dụng biểu tượng **Font Awesome 6** và bộ l
   - **Sao lưu & Phục hồi JSON**: xuất/nhập toàn bộ đề thi dưới dạng tệp `.json`.
 - **Tích hợp Google Gemini AI tự động giải đề**:
   - Tự động phát hiện các câu hỏi trong file Word chưa có đáp án hoặc chưa có lời giải.
-  - Bấm 1 nút để Gemini AI (`gemini-2.5-flash`, `gemini-2.5-pro`, `gemini-2.0-flash`) giải hàng loạt hoặc giải riêng từng câu hỏi, tự điền đáp án đúng và viết lời giải chi tiết bằng tiếng Việt.
+  - Bấm 1 nút để Gemini AI (`gemini-3.1-flash-lite`, `gemini-3-flash-preview`, `gemini-3.5-flash`, `gemini-3.1-pro-preview`) giải hàng loạt hoặc giải riêng từng câu hỏi, tự điền đáp án đúng và viết lời giải chi tiết bằng tiếng Việt.
   - Khóa API được lưu cục bộ trong `localStorage` của trình duyệt người dùng, **không bao giờ lưu vào mã nguồn GitHub**.
 
 ## Cấu trúc thư mục
@@ -53,7 +53,7 @@ Sau đó truy cập `http://localhost:8765`.
 
 1. Lấy khóa API miễn phí tại [Google AI Studio](https://aistudio.google.com/apikey).
 2. Vào mục **Cài đặt Gemini AI** trong khu vực **Admin** (mã PIN mặc định: `1234`).
-3. Dán khóa API, chọn model (khuyên dùng `gemini-2.5-flash`) và bấm **Kiểm tra kết nối API**.
+3. Dán khóa API, chọn model (khuyên dùng `gemini-3.1-flash-lite`) và bấm **Kiểm tra kết nối API**.
 4. Vào mục **Thêm đề Word / AI**, tải lên tệp `.docx` chưa có đáp án (hoặc tải file mẫu ngay trên trang) để Gemini AI tự động giải.
 
 ## Triển khai lên GitHub Pages
