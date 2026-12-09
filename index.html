@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#1e40af" />
-  <title>EderZota — Hệ thống làm bài trắc nghiệm trực tuyến</title>
+  <title>EderZota — Ôn tập trắc nghiệm Vật Lý Cơ Nhiệt &amp; Thi trực tuyến</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -29,16 +29,16 @@
 
       <!-- Active Exam Center Status (Visible during exam / review) -->
       <div class="topbar-exam-status hidden" id="topbarExamStatus">
-        <div class="topbar-exam-title" id="topbarExamTitle">Đề Trắc Nghiệm Vẽ Kỹ Thuật</div>
+        <div class="topbar-exam-title" id="topbarExamTitle">Đề Ôn Tập Vật Lý — Cơ Nhiệt</div>
         <div class="topbar-pills">
           <span class="status-pill timer-pill" id="topbarTimerPill">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <circle cx="12" cy="13" r="8" stroke="currentColor" stroke-width="2"/>
               <path d="M12 9V13L14.5 14.5M9.5 3H14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
             </svg>
-            <span id="topbarTimerText">20:00</span>
+            <span id="topbarTimerText">30:00</span>
           </span>
-          <span class="status-pill progress-pill" id="topbarProgressPill">0/15</span>
+          <span class="status-pill progress-pill" id="topbarProgressPill">0/24</span>
         </div>
       </div>
 
@@ -65,13 +65,13 @@
         <div class="card featured-card">
           <div class="featured-header">
             <div class="badge-row">
-              <span class="badge badge-blue" id="lobbyExamCode">Mã đề 135</span>
-              <span class="badge badge-soft" id="lobbyExamSubject">Vẽ Kỹ Thuật</span>
-              <span class="badge badge-green">Có lời giải chi tiết</span>
+              <span class="badge badge-blue" id="lobbyExamCode">Cơ Nhiệt · 5 Chương</span>
+              <span class="badge badge-soft" id="lobbyExamSubject">Vật Lý Đại Cương</span>
+              <span class="badge badge-green">Đã giải chi tiết</span>
             </div>
-            <h1 class="featured-title" id="lobbyExamTitle">Đề Trắc Nghiệm Vẽ Kỹ Thuật</h1>
+            <h1 class="featured-title" id="lobbyExamTitle">Đề Ôn Tập Vật Lý — Cơ Nhiệt</h1>
             <p class="featured-desc" id="lobbyExamDesc">
-              Bộ câu hỏi trắc nghiệm tiêu chuẩn TCVN (khổ giấy, đường nét, tỉ lệ, ghi kích thước) gồm 15 câu hỏi đã được số hóa chuẩn form Azota kèm đáp án &amp; giải thích chi tiết.
+              Bộ đề trắc nghiệm môn Vật Lý — phần Cơ Nhiệt gồm 24 câu hỏi chọn lọc qua 5 chương đã tích hợp đáp án chính xác và lời giải chi tiết.
             </p>
           </div>
 
@@ -84,7 +84,7 @@
               </span>
               <div>
                 <div class="meta-label">Số câu hỏi</div>
-                <div class="meta-value" id="lobbyQuestionCount">15 câu</div>
+                <div class="meta-value" id="lobbyQuestionCount">24 câu</div>
               </div>
             </div>
             <div class="meta-item">
@@ -96,7 +96,7 @@
               </span>
               <div>
                 <div class="meta-label">Thời gian</div>
-                <div class="meta-value" id="lobbyDuration">20 phút</div>
+                <div class="meta-value" id="lobbyDuration">30 phút</div>
               </div>
             </div>
             <div class="meta-item">
@@ -132,6 +132,12 @@
                   placeholder="Ví dụ: K21-MT01"
                 />
               </div>
+            </div>
+
+            <!-- Chapter Scope Selector (auto-shown when exam has chapters) -->
+            <div class="chapter-scope-box hidden" id="lobbyChapterBox">
+              <div class="chapter-scope-label">Chọn phạm vi ôn tập theo chương</div>
+              <div class="chapter-pills" id="lobbyChapterPills" role="radiogroup" aria-label="Chọn chương ôn tập"></div>
             </div>
 
             <div class="form-options">
