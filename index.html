@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="styles.css?v=20261209-pdf" />
+  <link rel="stylesheet" href="styles.css?v=20261209-cloud" />
 </head>
 <body>
   <div class="app-shell" id="appShell">
@@ -190,7 +190,13 @@
               <i class="fa-solid fa-magnifying-glass"></i>
               <input type="text" id="examSearchInput" placeholder="Tìm theo tên đề thi, mã đề hoặc môn học..." />
             </div>
-            <div class="subject-pills" id="subjectFilterPills"></div>
+            <div class="toolbar-right-group">
+              <div class="subject-pills" id="subjectFilterPills"></div>
+              <button type="button" class="btn btn-outline btn-sm" id="lobbySyncCloudBtn" title="Tải đề thi mới nhất từ GitHub Cloud">
+                <i class="fa-solid fa-arrows-rotate"></i>
+                <span>Đồng bộ đề mới</span>
+              </button>
+            </div>
           </div>
 
           <!-- Exam Cards Grid -->
@@ -433,7 +439,7 @@
                 </button>
                 <button type="button" class="admin-tab" data-tab="settings">
                   <i class="fa-solid fa-sliders"></i>
-                  <span>Cài đặt Gemini AI</span>
+                  <span>Cài đặt AI &amp; Cloud</span>
                 </button>
               </div>
               <button type="button" class="btn btn-ghost btn-sm" id="lockAdminBtn">
@@ -475,6 +481,33 @@
                 </div>
               </div>
 
+              <!-- Cloud Sync Status Banner inside Admin Exams Tab -->
+              <div class="cloud-sync-banner" id="adminCloudBanner">
+                <div class="cloud-banner-info">
+                  <div class="cloud-banner-title" id="adminCloudTitle">
+                    <i class="fa-solid fa-cloud"></i>
+                    <span>Đồng bộ đề thi đa thiết bị (GitHub Cloud)</span>
+                  </div>
+                  <p class="cloud-banner-sub" id="adminCloudDesc">
+                    Bật đồng bộ GitHub Cloud để đề thi bạn tạo trên máy này tự động xuất hiện trên mọi máy khác.
+                  </p>
+                </div>
+                <div class="action-group">
+                  <button type="button" class="btn btn-outline btn-sm" id="adminPullCloudBtn">
+                    <i class="fa-solid fa-cloud-arrow-down"></i>
+                    <span>Tải từ Cloud</span>
+                  </button>
+                  <button type="button" class="btn btn-primary btn-sm" id="adminPushCloudBtn">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span>Đồng bộ lên Cloud</span>
+                  </button>
+                  <button type="button" class="btn btn-ghost btn-sm" id="adminOpenCloudSettingsBtn">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Cấu hình</span>
+                  </button>
+                </div>
+              </div>
+
               <div class="card admin-section-card">
                 <div class="card-head-row">
                   <div>
@@ -503,6 +536,33 @@
 
             <!-- ADMIN TAB 2: WORD UPLOAD + GEMINI AI + QUESTION EDITOR -->
             <div class="admin-panel hidden" id="adminTabEditor">
+              <!-- Cloud Sync Status Banner inside Admin Exams Tab -->
+              <div class="cloud-sync-banner" id="adminCloudBanner">
+                <div class="cloud-banner-info">
+                  <div class="cloud-banner-title" id="adminCloudTitle">
+                    <i class="fa-solid fa-cloud"></i>
+                    <span>Đồng bộ đề thi đa thiết bị (GitHub Cloud)</span>
+                  </div>
+                  <p class="cloud-banner-sub" id="adminCloudDesc">
+                    Bật đồng bộ GitHub Cloud để đề thi bạn tạo trên máy này tự động xuất hiện trên mọi máy khác.
+                  </p>
+                </div>
+                <div class="action-group">
+                  <button type="button" class="btn btn-outline btn-sm" id="adminPullCloudBtn">
+                    <i class="fa-solid fa-cloud-arrow-down"></i>
+                    <span>Tải từ Cloud</span>
+                  </button>
+                  <button type="button" class="btn btn-primary btn-sm" id="adminPushCloudBtn">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span>Đồng bộ lên Cloud</span>
+                  </button>
+                  <button type="button" class="btn btn-ghost btn-sm" id="adminOpenCloudSettingsBtn">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Cấu hình</span>
+                  </button>
+                </div>
+              </div>
+
               <div class="card admin-section-card">
                 <div class="card-head-row">
                   <div>
@@ -697,6 +757,33 @@
 
             <!-- ADMIN TAB 3: SUBMISSIONS & RESULTS -->
             <div class="admin-panel hidden" id="adminTabResults">
+              <!-- Cloud Sync Status Banner inside Admin Exams Tab -->
+              <div class="cloud-sync-banner" id="adminCloudBanner">
+                <div class="cloud-banner-info">
+                  <div class="cloud-banner-title" id="adminCloudTitle">
+                    <i class="fa-solid fa-cloud"></i>
+                    <span>Đồng bộ đề thi đa thiết bị (GitHub Cloud)</span>
+                  </div>
+                  <p class="cloud-banner-sub" id="adminCloudDesc">
+                    Bật đồng bộ GitHub Cloud để đề thi bạn tạo trên máy này tự động xuất hiện trên mọi máy khác.
+                  </p>
+                </div>
+                <div class="action-group">
+                  <button type="button" class="btn btn-outline btn-sm" id="adminPullCloudBtn">
+                    <i class="fa-solid fa-cloud-arrow-down"></i>
+                    <span>Tải từ Cloud</span>
+                  </button>
+                  <button type="button" class="btn btn-primary btn-sm" id="adminPushCloudBtn">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span>Đồng bộ lên Cloud</span>
+                  </button>
+                  <button type="button" class="btn btn-ghost btn-sm" id="adminOpenCloudSettingsBtn">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Cấu hình</span>
+                  </button>
+                </div>
+              </div>
+
               <div class="card admin-section-card">
                 <div class="card-head-row">
                   <div>
@@ -720,7 +807,34 @@
             <!-- ADMIN TAB 4: SETTINGS & GEMINI API -->
             <div class="admin-panel hidden" id="adminTabSettings">
               <div class="settings-grid">
-                <div class="card admin-section-card">
+                <!-- Cloud Sync Status Banner inside Admin Exams Tab -->
+              <div class="cloud-sync-banner" id="adminCloudBanner">
+                <div class="cloud-banner-info">
+                  <div class="cloud-banner-title" id="adminCloudTitle">
+                    <i class="fa-solid fa-cloud"></i>
+                    <span>Đồng bộ đề thi đa thiết bị (GitHub Cloud)</span>
+                  </div>
+                  <p class="cloud-banner-sub" id="adminCloudDesc">
+                    Bật đồng bộ GitHub Cloud để đề thi bạn tạo trên máy này tự động xuất hiện trên mọi máy khác.
+                  </p>
+                </div>
+                <div class="action-group">
+                  <button type="button" class="btn btn-outline btn-sm" id="adminPullCloudBtn">
+                    <i class="fa-solid fa-cloud-arrow-down"></i>
+                    <span>Tải từ Cloud</span>
+                  </button>
+                  <button type="button" class="btn btn-primary btn-sm" id="adminPushCloudBtn">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span>Đồng bộ lên Cloud</span>
+                  </button>
+                  <button type="button" class="btn btn-ghost btn-sm" id="adminOpenCloudSettingsBtn">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Cấu hình</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="card admin-section-card">
                   <div class="card-head-row">
                     <div>
                       <h3><i class="fa-solid fa-wand-magic-sparkles text-blue"></i> Cấu hình Google Gemini API</h3>
@@ -774,7 +888,34 @@
                   </form>
                 </div>
 
-                <div class="card admin-section-card">
+                <!-- Cloud Sync Status Banner inside Admin Exams Tab -->
+              <div class="cloud-sync-banner" id="adminCloudBanner">
+                <div class="cloud-banner-info">
+                  <div class="cloud-banner-title" id="adminCloudTitle">
+                    <i class="fa-solid fa-cloud"></i>
+                    <span>Đồng bộ đề thi đa thiết bị (GitHub Cloud)</span>
+                  </div>
+                  <p class="cloud-banner-sub" id="adminCloudDesc">
+                    Bật đồng bộ GitHub Cloud để đề thi bạn tạo trên máy này tự động xuất hiện trên mọi máy khác.
+                  </p>
+                </div>
+                <div class="action-group">
+                  <button type="button" class="btn btn-outline btn-sm" id="adminPullCloudBtn">
+                    <i class="fa-solid fa-cloud-arrow-down"></i>
+                    <span>Tải từ Cloud</span>
+                  </button>
+                  <button type="button" class="btn btn-primary btn-sm" id="adminPushCloudBtn">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <span>Đồng bộ lên Cloud</span>
+                  </button>
+                  <button type="button" class="btn btn-ghost btn-sm" id="adminOpenCloudSettingsBtn">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Cấu hình</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="card admin-section-card">
                   <div class="card-head-row">
                     <div>
                       <h3><i class="fa-solid fa-shield-halved text-blue"></i> Bảo mật Admin &amp; Dữ liệu</h3>
@@ -797,14 +938,92 @@
 
                   <div class="backup-box">
                     <h4>Sao lưu &amp; Phục hồi dữ liệu</h4>
-                    <p class="card-sub">Xuất toàn bộ đề thi hiện có ra tệp JSON để chuyển sang máy khác hoặc lưu trữ.</p>
+                    <p class="card-sub">Xuất toàn bộ đề thi hiện có ra tệp JSON hoặc tệp <code>exams-cloud.json</code> để tải lên GitHub thủ công.</p>
                     <div class="action-group">
                       <button type="button" class="btn btn-outline btn-sm" id="exportAllBackupBtn">
                         <i class="fa-solid fa-download"></i>
                         <span>Xuất toàn bộ đề (JSON)</span>
                       </button>
+                      <button type="button" class="btn btn-outline btn-sm" id="exportCloudFileBtn">
+                        <i class="fa-solid fa-file-code"></i>
+                        <span>Tải file exams-cloud.json</span>
+                      </button>
                     </div>
                   </div>
+                </div>
+
+                <!-- GitHub Cloud Multi-Device Sync Card -->
+                <div class="card admin-section-card span-full">
+                  <div class="card-head-row">
+                    <div>
+                      <h3><i class="fa-solid fa-cloud-arrow-up text-blue"></i> Đồng bộ Đề Thi Đa Thiết Bị (GitHub Cloud)</h3>
+                      <p class="card-sub">
+                        Khi bật cấu hình này trên máy Admin, mọi đề thi mới tạo hoặc chỉnh sửa sẽ tự động đẩy vào tệp <code>exams-cloud.json</code> trên GitHub để <strong>máy 2 và mọi thiết bị khác tự động thấy ngay</strong> (máy 2 không cần nhập Token).
+                      </p>
+                    </div>
+                  </div>
+
+                  <form id="cloudSyncSettingsForm" class="settings-form">
+                    <div class="form-grid-4">
+                      <div class="form-group">
+                        <label for="ghOwnerInput">GitHub Username / Owner</label>
+                        <input type="text" id="ghOwnerInput" placeholder="tranhoangant12-lgtm" required />
+                      </div>
+                      <div class="form-group">
+                        <label for="ghRepoInput">Tên Repository</label>
+                        <input type="text" id="ghRepoInput" placeholder="EderZota" required />
+                      </div>
+                      <div class="form-group">
+                        <label for="ghBranchInput">Nhánh (Branch)</label>
+                        <input type="text" id="ghBranchInput" placeholder="main" value="main" required />
+                      </div>
+                      <div class="form-group">
+                        <label for="ghFileInput">Tệp lưu đề Cloud</label>
+                        <input type="text" id="ghFileInput" placeholder="exams-cloud.json" value="exams-cloud.json" required />
+                      </div>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="ghTokenInput">GitHub Personal Access Token (Chỉ lưu trên máy Admin này)</label>
+                      <div class="input-with-btn">
+                        <input
+                          type="password"
+                          id="ghTokenInput"
+                          placeholder="github_pat_... hoặc ghp_..."
+                          autocomplete="off"
+                        />
+                        <button type="button" class="btn btn-ghost btn-sm" id="toggleGhTokenVisBtn" aria-label="Hiện hoặc ẩn GitHub Token">
+                          <i class="fa-regular fa-eye"></i>
+                        </button>
+                      </div>
+                      <small class="form-hint">
+                        Tạo Token miễn phí tại
+                        <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub Fine-grained Tokens</a>
+                        (chọn Only select repositories: <code>EderZota</code> -> Repository permissions -> <strong>Contents: Read and write</strong>).
+                      </small>
+                    </div>
+
+                    <div class="settings-status hidden" id="cloudTestStatus"></div>
+
+                    <div class="action-group">
+                      <button type="submit" class="btn btn-primary">
+                        <i class="fa-solid fa-floppy-disk"></i>
+                        <span>Lưu cấu hình Cloud</span>
+                      </button>
+                      <button type="button" class="btn btn-outline" id="testCloudBtn">
+                        <i class="fa-solid fa-plug-circle-check"></i>
+                        <span>Kiểm tra kết nối GitHub</span>
+                      </button>
+                      <button type="button" class="btn btn-ai" id="settingsPushCloudBtn">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        <span>Đẩy toàn bộ đề lên Cloud ngay</span>
+                      </button>
+                      <button type="button" class="btn btn-ghost" id="clearGhTokenBtn">
+                        <i class="fa-regular fa-trash-can"></i>
+                        <span>Xóa Token</span>
+                      </button>
+                    </div>
+                  </form>
                 </div>
               </div>
             </div>
@@ -890,9 +1109,10 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
   <!-- EderZota Application Scripts -->
-  <script src="data.js?v=20261209-pdf"></script>
-  <script src="docx-parser.js?v=20261209-pdf"></script>
-  <script src="gemini-ai.js?v=20261209-pdf"></script>
-  <script src="app.js?v=20261209-pdf"></script>
+  <script src="data.js?v=20261209-cloud"></script>
+  <script src="cloud-sync.js?v=20261209-cloud"></script>
+  <script src="docx-parser.js?v=20261209-cloud"></script>
+  <script src="gemini-ai.js?v=20261209-cloud"></script>
+  <script src="app.js?v=20261209-cloud"></script>
 </body>
 </html>

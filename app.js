@@ -175,6 +175,144 @@
   }
 
   // =========================================================================
+  // Multi-Device Cloud Sync & Exam Share Link Helpers
+  // =========================================================================
+  function mergeCloudExamsIntoState(cloudExams) {
+    if (!Array.isArray(cloudExams) || !cloudExams.length) return 0;
+    let changed = 0;
+
+    cloudExams.forEach((cloudExam) => {
+      if (!cloudExam || !cloudExam.id || !Array.isArray(cloudExam.questions)) return;
+      const existingIdx = state.exams.findIndex((e) => e.id === cloudExam.id);
+      if (existingIdx === -1) {
+        state.exams.unshift({ ...cloudExam, syncedFromCloud: true });
+        changed++;
+      } else {
+        const localTs = Date.parse(state.exams[existingIdx].updatedAt || state.exams[existingIdx].createdAt || 0) || 0;
+        const cloudTs = Date.parse(cloudExam.updatedAt || cloudExam.createdAt || 0) || 0;
+        if (cloudTs > localTs) {
+          state.exams[existingIdx] = { ...cloudExam, syncedFromCloud: true };
+          changed++;
+        }
+      }
+    });
+
+    if (changed > 0) {
+      saveExams();
+    }
+    return changed;
+  }
+
+  async function syncFromCloud({ silent = false, triggerBtn = null } = {}) {
+    if (!window.EderZotaCloud) return;
+    let origHtml = '';
+    if (triggerBtn) {
+      origHtml = triggerBtn.innerHTML;
+      triggerBtn.disabled = true;
+      triggerBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>Đang đồng bộ...</span>`;
+    }
+
+    try {
+      const res = await window.EderZotaCloud.fetchCloudExams();
+      if (res.ok) {
+        const addedOrUpdated = mergeCloudExamsIntoState(res.exams);
+        if (state.activeView === 'lobby') renderLobby();
+        if (state.activeView === 'admin' && state.activeAdminTab === 'exams') renderAdminExamsTab();
+        if (!silent) {
+          showToast(
+            addedOrUpdated > 0
+              ? `Đã đồng bộ ${addedOrUpdated} đề thi mới từ Cloud!`
+              : `Kho đề thi đã là bản mới nhất (${res.exams.length} đề trên Cloud).`,
+            'fa-solid fa-cloud-arrow-down'
+          );
+        }
+      } else if (!silent) {
+        showToast(res.error || 'Chưa tải được dữ liệu từ Cloud.', 'fa-solid fa-triangle-exclamation');
+      }
+    } finally {
+      if (triggerBtn) {
+        triggerBtn.disabled = false;
+        triggerBtn.innerHTML = origHtml;
+      }
+    }
+  }
+
+  async function syncToCloud({ commitMessage, triggerBtn = null, silentIfUnconfigured = false } = {}) {
+    if (!window.EderZotaCloud) return false;
+    if (!window.EderZotaCloud.isWriteConfigured()) {
+      if (!silentIfUnconfigured) {
+        showToast('Chưa cài GitHub Token. Hãy vào Cài đặt -> Đồng bộ Cloud GitHub hoặc dùng nút "Chia sẻ link".', 'fa-solid fa-cloud');
+        switchView('admin', { adminTab: 'settings' });
+      }
+      return false;
+    }
+
+    let origHtml = '';
+    if (triggerBtn) {
+      origHtml = triggerBtn.innerHTML;
+      triggerBtn.disabled = true;
+      triggerBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>Đang đẩy lên GitHub...</span>`;
+    }
+
+    try {
+      const res = await window.EderZotaCloud.pushExamsToCloud(state.exams, commitMessage);
+      showToast(
+        `Đã đồng bộ ${res.count} đề thi lên GitHub Cloud! Các máy khác sẽ tự thấy ngay.`,
+        'fa-solid fa-cloud-arrow-up'
+      );
+      if (state.activeView === 'admin' && state.activeAdminTab === 'exams') {
+        renderAdminCloudBanner();
+      }
+      return true;
+    } catch (err) {
+      showToast(err.message || 'Lỗi đồng bộ lên GitHub Cloud.', 'fa-solid fa-triangle-exclamation');
+      return false;
+    } finally {
+      if (triggerBtn) {
+        triggerBtn.disabled = false;
+        triggerBtn.innerHTML = origHtml;
+      }
+    }
+  }
+
+  async function handleShareExamLink(examId) {
+    const exam = state.exams.find((e) => e.id === examId);
+    if (!exam || !window.EderZotaCloud) return;
+    try {
+      const shareUrl = await window.EderZotaCloud.buildShareLink(exam);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(shareUrl);
+        showToast(`Đã sao chép link chia sẻ "${exam.title}"! Gửi link này sang máy 2 để mở ngay.`, 'fa-solid fa-share-nodes');
+      } else {
+        window.prompt('Sao chép đường dẫn chia sẻ đề thi này gửi sang máy khác:', shareUrl);
+      }
+    } catch (_) {
+      const shareUrl = await window.EderZotaCloud.buildShareLink(exam);
+      window.prompt('Sao chép đường dẫn chia sẻ đề thi này gửi sang máy khác:', shareUrl);
+    }
+  }
+
+  function renderAdminCloudBanner() {
+    const banner = $('adminCloudBanner');
+    const titleEl = $('adminCloudTitle');
+    const descEl = $('adminCloudDesc');
+    if (!banner || !window.EderZotaCloud) return;
+
+    const cfg = window.EderZotaCloud.getConfig();
+    if (window.EderZotaCloud.isWriteConfigured()) {
+      banner.classList.add('connected');
+      titleEl.innerHTML = `<i class="fa-solid fa-circle-check"></i><span>Đồng bộ GitHub Cloud: Đang bật (${escapeHtml(cfg.owner)}/${escapeHtml(cfg.repo)})</span>`;
+      descEl.textContent =
+        'Mọi đề thi bạn tạo, chỉnh sửa hoặc xóa sẽ tự động cập nhật vào exams-cloud.json để máy 2 và học sinh thấy ngay.';
+    } else {
+      banner.classList.remove('connected');
+      titleEl.innerHTML = `<i class="fa-solid fa-cloud"></i><span>Chưa bật Đồng bộ GitHub Cloud (đề mới chỉ lưu trên máy này)</span>`;
+      descEl.textContent =
+        'Để máy 2 tự động thấy đề mới tạo: bấm "Cấu hình" nhập GitHub Token 1 lần, hoặc bấm nút "Chia sẻ link" ở từng đề gửi trực tiếp sang máy 2.';
+    }
+  }
+
+  // =========================================================================
   // AI Status Indicators & Navigation
   // =========================================================================
   function updateAiStatusIndicators() {
@@ -347,6 +485,9 @@
               <button type="button" class="btn btn-outline" data-action="open-solution" data-exam-id="${escapeHtml(exam.id)}">
                 <i class="fa-solid fa-book-open-reader"></i>
                 <span>Xem đáp án</span>
+              </button>
+              <button type="button" class="btn btn-outline btn-icon-only" data-action="share-exam" data-exam-id="${escapeHtml(exam.id)}" title="Sao chép link chia sẻ đề sang máy khác">
+                <i class="fa-solid fa-share-nodes"></i>
               </button>
             </div>
           </article>`;
@@ -973,6 +1114,7 @@
 
   // --- ADMIN TAB 1: EXAMS LIST ---
   function renderAdminExamsTab() {
+    renderAdminCloudBanner();
     const totalQuestions = state.exams.reduce((sum, e) => sum + (e.questions?.length || 0), 0);
     const totalMissing = state.exams.reduce((sum, e) => sum + countExamCoverage(e).missingAnswer, 0);
 
@@ -1031,6 +1173,9 @@
                     <td>
                       <div class="table-actions">
                         ${aiSolveBtn}
+                        <button type="button" class="btn btn-outline btn-xs" data-admin-share="${escapeHtml(exam.id)}" title="Sao chép link chia sẻ sang máy khác">
+                          <i class="fa-solid fa-share-nodes"></i> Chia sẻ link
+                        </button>
                         <button type="button" class="btn btn-outline btn-xs" data-admin-edit="${escapeHtml(exam.id)}">
                           <i class="fa-solid fa-pen-to-square"></i> Sửa
                         </button>
@@ -1072,6 +1217,7 @@
       saveExams();
       renderAdminExamsTab();
       showToast(`Gemini AI đã giải xong ${updatedCount} câu cho "${exam.title}"!`, 'fa-solid fa-wand-magic-sparkles');
+      syncToCloud({ commitMessage: `AI giải đề: ${exam.title}`, silentIfUnconfigured: true });
     } catch (err) {
       showToast(err.message || 'Lỗi khi gọi Gemini AI', 'fa-solid fa-triangle-exclamation');
       btn.disabled = false;
@@ -1489,6 +1635,18 @@
     saveExams();
     resetEditorForm();
     switchAdminTab('exams');
+
+    if (window.EderZotaCloud?.isWriteConfigured()) {
+      syncToCloud({
+        commitMessage: `EderZota: xuất bản đề thi "${title}" (Mã ${code})`,
+        silentIfUnconfigured: true
+      });
+    } else {
+      showToast(
+        'Đã lưu trên máy này. Để máy khác thấy ngay: bấm "Chia sẻ link" hoặc bật Đồng bộ GitHub Cloud trong Cài đặt!',
+        'fa-solid fa-cloud'
+      );
+    }
   }
 
   // --- ADMIN TAB 3: RESULTS & CSV EXPORT ---
@@ -1603,6 +1761,16 @@
     $('geminiApiKeyInput').value = window.EderZotaAI.getApiKey();
     select.value = window.EderZotaAI.getModel();
     $('geminiTestStatus').classList.add('hidden');
+
+    if (window.EderZotaCloud) {
+      const cfg = window.EderZotaCloud.getConfig();
+      $('ghOwnerInput').value = cfg.owner;
+      $('ghRepoInput').value = cfg.repo;
+      $('ghBranchInput').value = cfg.branch;
+      $('ghFileInput').value = cfg.file;
+      $('ghTokenInput').value = cfg.token;
+      $('cloudTestStatus').classList.add('hidden');
+    }
   }
 
   // =========================================================================
@@ -1681,7 +1849,13 @@
         openStartExamModal(examId);
       } else if (btn.dataset.action === 'open-solution') {
         startExamSession(examId, 'solution');
+      } else if (btn.dataset.action === 'share-exam') {
+        handleShareExamLink(examId);
       }
+    });
+
+    $('lobbySyncCloudBtn').addEventListener('click', (e) => {
+      syncFromCloud({ silent: false, triggerBtn: e.currentTarget });
     });
 
     // Start Exam Modal
@@ -1835,7 +2009,19 @@
       switchAdminTab(tab.dataset.tab);
     });
 
-    // Admin Tab 1: Exams Table Actions
+    // Admin Tab 1: Exams Table Actions & Cloud Sync Buttons
+    $('adminPullCloudBtn').addEventListener('click', (e) => {
+      syncFromCloud({ silent: false, triggerBtn: e.currentTarget });
+    });
+
+    $('adminPushCloudBtn').addEventListener('click', (e) => {
+      syncToCloud({ triggerBtn: e.currentTarget });
+    });
+
+    $('adminOpenCloudSettingsBtn').addEventListener('click', () => {
+      switchAdminTab('settings');
+    });
+
     $('adminNewExamBtn').addEventListener('click', () => {
       resetEditorForm();
       switchAdminTab('editor');
@@ -1845,6 +2031,12 @@
       const aiBtn = e.target.closest('[data-admin-ai-solve]');
       if (aiBtn) {
         solveExamDirectlyFromAdminList(aiBtn.dataset.adminAiSolve, aiBtn);
+        return;
+      }
+
+      const shareBtn = e.target.closest('[data-admin-share]');
+      if (shareBtn) {
+        handleShareExamLink(shareBtn.dataset.adminShare);
         return;
       }
 
@@ -1873,6 +2065,7 @@
         saveExams();
         renderAdminExamsTab();
         showToast('Đã xóa đề thi.', 'fa-regular fa-trash-can');
+        syncToCloud({ commitMessage: `EderZota: xóa đề thi "${exam.title}"`, silentIfUnconfigured: true });
       }
     });
 
@@ -2149,19 +2342,131 @@
       downloadBlob(blob, `EderZota_Backup_AllExams_${Date.now()}.json`);
       showToast('Đã tải xuống tệp sao lưu toàn bộ đề thi (JSON).', 'fa-solid fa-download');
     });
+
+    $('exportCloudFileBtn').addEventListener('click', () => {
+      const defaultIds = new Set((window.EDERZOTA_DEFAULT_EXAMS || []).map((e) => e.id));
+      const customExams = state.exams.filter(
+        (e) => e && Array.isArray(e.questions) && (!defaultIds.has(e.id) || e.updatedAt || e.questions.some((q) => q.solvedByAI))
+      );
+      const payload = {
+        version: 1,
+        updatedAt: new Date().toISOString(),
+        exams: customExams
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2) + '\n'], { type: 'application/json' });
+      downloadBlob(blob, 'exams-cloud.json');
+      showToast('Đã tải file exams-cloud.json! Bạn có thể upload file này lên GitHub để mọi máy cùng thấy.', 'fa-solid fa-file-code');
+    });
+
+    // GitHub Cloud Sync Settings
+    $('toggleGhTokenVisBtn').addEventListener('click', () => {
+      const inp = $('ghTokenInput');
+      const icon = $('toggleGhTokenVisBtn').querySelector('i');
+      if (inp.type === 'password') {
+        inp.type = 'text';
+        icon.className = 'fa-regular fa-eye-slash';
+      } else {
+        inp.type = 'password';
+        icon.className = 'fa-regular fa-eye';
+      }
+    });
+
+    $('cloudSyncSettingsForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      window.EderZotaCloud.saveConfig({
+        owner: $('ghOwnerInput').value,
+        repo: $('ghRepoInput').value,
+        branch: $('ghBranchInput').value,
+        file: $('ghFileInput').value,
+        token: $('ghTokenInput').value
+      });
+      renderAdminCloudBanner();
+      showToast('Đã lưu cấu hình Đồng bộ GitHub Cloud!', 'fa-solid fa-cloud-arrow-up');
+    });
+
+    $('clearGhTokenBtn').addEventListener('click', () => {
+      const cfg = window.EderZotaCloud.getConfig();
+      window.EderZotaCloud.saveConfig({ ...cfg, token: '' });
+      $('ghTokenInput').value = '';
+      $('cloudTestStatus').classList.add('hidden');
+      renderAdminCloudBanner();
+      showToast('Đã xóa GitHub Token khỏi trình duyệt.', 'fa-regular fa-trash-can');
+    });
+
+    $('testCloudBtn').addEventListener('click', async () => {
+      const statusEl = $('cloudTestStatus');
+      const btn = $('testCloudBtn');
+      const cfg = {
+        owner: $('ghOwnerInput').value.trim(),
+        repo: $('ghRepoInput').value.trim(),
+        branch: $('ghBranchInput').value.trim() || 'main',
+        file: $('ghFileInput').value.trim() || 'exams-cloud.json',
+        token: $('ghTokenInput').value.trim()
+      };
+
+      btn.disabled = true;
+      statusEl.className = 'settings-status';
+      statusEl.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Đang kiểm tra kết nối tới GitHub (${escapeHtml(cfg.owner)}/${escapeHtml(cfg.repo)})...`;
+      statusEl.classList.remove('hidden');
+
+      try {
+        const res = await window.EderZotaCloud.testCloudConnection(cfg);
+        window.EderZotaCloud.saveConfig(cfg);
+        renderAdminCloudBanner();
+        statusEl.className = 'settings-status ok';
+        statusEl.innerHTML = `<i class="fa-solid fa-circle-check"></i> Kết nối thành công tới <strong>${escapeHtml(res.fullName)}</strong>! Đã lưu cấu hình tự động đồng bộ.`;
+      } catch (err) {
+        statusEl.className = 'settings-status err';
+        statusEl.innerHTML = `<i class="fa-solid fa-circle-xmark"></i> ${escapeHtml(err.message)}`;
+      } finally {
+        btn.disabled = false;
+      }
+    });
+
+    $('settingsPushCloudBtn').addEventListener('click', async (e) => {
+      window.EderZotaCloud.saveConfig({
+        owner: $('ghOwnerInput').value,
+        repo: $('ghRepoInput').value,
+        branch: $('ghBranchInput').value,
+        file: $('ghFileInput').value,
+        token: $('ghTokenInput').value
+      });
+      await syncToCloud({ triggerBtn: e.currentTarget });
+    });
   }
 
   // =========================================================================
   // Bootstrap
   // =========================================================================
-  function init() {
+  async function init() {
     const activatedFromHash = window.EderZotaAI.bootstrapKeyFromHash();
     loadStorage();
     bindEvents();
     updateAiStatusIndicators();
     switchView('lobby');
+
     if (activatedFromHash) {
       showToast('Đã tự động kích hoạt Gemini API Key trên trình duyệt này!', 'fa-solid fa-wand-magic-sparkles');
+    }
+
+    // 1. Check if opened via direct share link (#exam=...)
+    if (window.EderZotaCloud) {
+      const sharedExam = await window.EderZotaCloud.extractExamFromHash();
+      if (sharedExam) {
+        const idx = state.exams.findIndex((e) => e.id === sharedExam.id);
+        if (idx === -1) {
+          state.exams.unshift({ ...sharedExam, sourceType: 'shared' });
+        } else {
+          state.exams[idx] = { ...sharedExam, sourceType: 'shared' };
+        }
+        saveExams();
+        renderLobby();
+        showToast(`Đã nhận đề thi "${sharedExam.title}" từ link chia sẻ!`, 'fa-solid fa-share-nodes');
+        openStartExamModal(sharedExam.id);
+      }
+
+      // 2. Automatically pull latest shared exams from GitHub Cloud (exams-cloud.json)
+      syncFromCloud({ silent: true });
     }
   }
 

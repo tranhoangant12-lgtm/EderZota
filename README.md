@@ -58,6 +58,17 @@ Sau đó truy cập `http://localhost:8765`.
 3. Dán khóa API, chọn model (khuyên dùng `gemini-3.1-flash-lite`) và bấm **Kiểm tra kết nối API**.
 4. Vào mục **Thêm đề Word / AI**, tải lên tệp `.docx` chưa có đáp án (hoặc tải file mẫu ngay trên trang) để Gemini AI tự động giải.
 
+## Đồng bộ đề thi giữa nhiều máy (Máy 1 tạo đề -> Máy 2 tự thấy)
+
+Vì GitHub Pages là website tĩnh, dữ liệu tạo mới mặc định chỉ nằm trong `localStorage` của máy tạo đề. EderZota hỗ trợ **2 cách đồng bộ đa thiết bị**:
+
+1. **Tự động đồng bộ qua GitHub Cloud (Khuyên dùng)**:
+   - Trên **máy Admin (Máy 1)**, vào **Admin -> Cài đặt AI & Cloud -> Đồng bộ Đề Thi Đa Thiết Bị (GitHub Cloud)**.
+   - Tạo 1 Fine-grained Personal Access Token tại [GitHub Tokens](https://github.com/settings/personal-access-tokens/new) (chọn repo `EderZota`, cấp quyền **Contents: Read and write**) và dán vào ô Token (chỉ lưu cục bộ trên máy Admin).
+   - Từ đó về sau, mỗi khi Admin tạo, sửa hoặc xóa đề thi, EderZota sẽ tự động cập nhật tệp `exams-cloud.json` trên GitHub. **Máy 2, điện thoại và học sinh mở web lên là tự động thấy đề mới** (không cần nhập Token hay đăng nhập).
+2. **Chia sẻ nhanh qua Link đề thi (Không cần Token)**:
+   - Bấm nút **Chia sẻ link** trên bất kỳ đề nào để sao chép đường dẫn nén (`#exam=...`) gửi sang Máy 2. Khi Máy 2 mở link, đề thi sẽ tự động được lưu vào Kho đề thi và mở ngay.
+
 ## Triển khai lên GitHub Pages
 
 ```bash

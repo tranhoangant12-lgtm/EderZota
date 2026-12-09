@@ -891,6 +891,13 @@ code {
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
 }
 
+.toolbar-right-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
 .subject-pills {
   display: flex;
   flex-wrap: wrap;
@@ -988,8 +995,12 @@ code {
 
 .exam-card-actions {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 9px;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 8px;
+}
+
+.exam-card-actions .btn-icon-only {
+  padding: 9px 11px;
 }
 
 /* ==========================================================================
@@ -2201,6 +2212,47 @@ code {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
+}
+
+.span-full {
+  grid-column: 1 / -1;
+}
+
+.cloud-sync-banner {
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  border: 1px solid var(--primary-200);
+  border-radius: 14px;
+  padding: 15px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.cloud-sync-banner.connected {
+  background: linear-gradient(135deg, #ecfdf5 0%, #eff6ff 100%);
+  border-color: var(--success-border);
+}
+
+.cloud-banner-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--primary-700);
+}
+
+.cloud-sync-banner.connected .cloud-banner-title {
+  color: var(--success);
+}
+
+.cloud-banner-sub {
+  margin: 3px 0 0;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
 }
 
 .settings-form {
