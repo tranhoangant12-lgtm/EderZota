@@ -15,6 +15,10 @@
       label: 'Gemini 3.1 Flash Lite (Khuyên dùng — Nhanh & Ổn định)'
     },
     {
+      id: 'gemini-3.8-flash',
+      label: 'Gemini 3.8 Flash (Đời mới — Có thể quá tải giờ cao điểm)'
+    },
+    {
       id: 'gemini-3-flash-preview',
       label: 'Gemini 3 Flash Preview (Cân bằng tốc độ & suy luận)'
     },
