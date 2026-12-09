@@ -1995,6 +1995,13 @@ code {
   max-width: 560px;
 }
 
+.dropzone-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
 .dropzone-file-badge {
   margin-top: 12px;
   display: inline-flex;

@@ -6,7 +6,7 @@
  */
 
 window.EDERZOTA_STORAGE_KEYS = {
-  EXAMS: 'ederzota_exams_v3',
+  EXAMS: 'ederzota_exams_v4',
   HISTORY: 'ederzota_history_v2',
   ADMIN_PIN: 'ederzota_admin_pin_v2',
   GEMINI_KEY: 'ederzota_gemini_api_key',
@@ -444,7 +444,7 @@ window.EDERZOTA_DEFAULT_EXAMS = [
     ]
   },
 
-  /* ==================== ĐỀ CŨ ĐƯỢC GIỮ NGUYÊN: VẼ KỸ THUẬT ==================== */,
+  /* ==================== ĐỀ CŨ ĐƯỢC GIỮ NGUYÊN: VẼ KỸ THUẬT ==================== */
   {
     id: 'vkt-135',
     title: 'Đề Trắc Nghiệm Vẽ Kỹ Thuật',

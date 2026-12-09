@@ -121,7 +121,7 @@
     }
   }
 
-  async function callGemini({ prompt, apiKey, model, expectJson = true, temperature = 0.2 }) {
+  async function callGemini({ prompt, parts, apiKey, model, expectJson = true, temperature = 0.2 }) {
     const key = (apiKey || getApiKey()).trim();
     const selectedModel = model || getModel();
 
@@ -131,11 +131,13 @@
 
     const endpoint = `${API_BASE}/${encodeURIComponent(selectedModel)}:generateContent?key=${encodeURIComponent(key)}`;
 
+    const contentParts = Array.isArray(parts) && parts.length ? parts : [{ text: prompt }];
+
     const body = {
       contents: [
         {
           role: 'user',
-          parts: [{ text: prompt }]
+          parts: contentParts
         }
       ],
       generationConfig: {
@@ -344,6 +346,116 @@
     };
   }
 
+  function arrayBufferToBase64(buffer) {
+    const bytes = new Uint8Array(buffer);
+    const chunkSize = 0x8000;
+    let binary = '';
+    for (let i = 0; i < bytes.length; i += chunkSize) {
+      binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunkSize));
+    }
+    return btoa(binary);
+  }
+
+  /**
+   * Multimodal PDF OCR + Extraction + Auto-Solve via Gemini AI
+   * Ideal for scanned PDFs, image-based exams, or complex math/physics PDFs.
+   */
+  async function extractAndSolveFromPdfFile(file, options = {}) {
+    if (!file) throw new Error('Không tìm thấy tệp PDF.');
+    const maxBytes = 18 * 1024 * 1024;
+    if (file.size > maxBytes) {
+      throw new Error('Tệp PDF vượt quá 18MB (giới hạn gửi trực tiếp qua Gemini API). Hãy tách nhỏ tệp hoặc dùng PDF dạng văn bản.');
+    }
+
+    const { apiKey, model, subject = 'Tổng hợp', onProgress } = options;
+
+    if (typeof onProgress === 'function') {
+      onProgress({ current: 15, total: 100, message: 'Đang mã hóa tệp PDF gửi lên Gemini Vision AI...' });
+    }
+
+    const buffer = await file.arrayBuffer();
+    const base64Data = arrayBufferToBase64(buffer);
+
+    if (typeof onProgress === 'function') {
+      onProgress({ current: 45, total: 100, message: 'Gemini AI đang đọc nội dung PDF và tự động giải đề...' });
+    }
+
+    const prompt = [
+      `Bạn là giảng viên chuyên số hóa và giải đề thi môn "${subject}".`,
+      'Hãy đọc toàn bộ tệp PDF đính kèm (kể cả trang scan/hình ảnh hoặc công thức toán học) và trích xuất TẤT CẢ các câu hỏi trắc nghiệm.',
+      'Quy tắc bắt buộc:',
+      '- Giữ nguyên nội dung câu hỏi và các phương án A, B, C, D rõ ràng bằng tiếng Việt.',
+      '- Nếu trong PDF đã đánh dấu sẵn đáp án (gạch chân, khoanh tròn, tô đỏ, bảng đáp án cuối trang), hãy dùng đáp án đó và viết lời giải chi tiết.',
+      '- Nếu PDF CHƯA có sẵn đáp án, hãy tự tính toán / suy luận chính xác để tìm đáp án đúng (A, B, C hoặc D) và viết lời giải chi tiết từng bước.',
+      '- KHÔNG sử dụng emoji.',
+      '- Trả về DUY NHẤT một mảng JSON hợp lệ theo đúng cấu trúc sau:',
+      '[{"label": "Câu 1", "text": "Nội dung câu hỏi", "options": [{"key": "A", "text": "..."}, {"key": "B", "text": "..."}, {"key": "C", "text": "..."}, {"key": "D", "text": "..."}], "answer": "B", "standard": "Chuyên đề / công thức", "explanation": "Lời giải chi tiết bằng tiếng Việt"}]'
+    ].join('\n');
+
+    const parsed = await callGemini({
+      parts: [
+        {
+          inlineData: {
+            mimeType: 'application/pdf',
+            data: base64Data
+          }
+        },
+        { text: prompt }
+      ],
+      apiKey,
+      model,
+      expectJson: true,
+      temperature: 0.15
+    });
+
+    const items = Array.isArray(parsed) ? parsed : Array.isArray(parsed?.questions) ? parsed.questions : [];
+    const now = Date.now();
+    const questions = items
+      .map((item, idx) => {
+        if (!item || !item.text) return null;
+        const rawOpts = Array.isArray(item.options) ? item.options : [];
+        const options = rawOpts
+          .map((o, oIdx) => {
+            if (typeof o === 'string') {
+              const m = o.match(/^([A-F])\s*[.):]\s*(.+)$/i);
+              return m
+                ? { key: m[1].toUpperCase(), text: m[2].trim() }
+                : { key: ['A', 'B', 'C', 'D', 'E', 'F'][oIdx] || 'A', text: o.trim() };
+            }
+            return {
+              key: String(o.key || ['A', 'B', 'C', 'D', 'E', 'F'][oIdx] || 'A').trim().toUpperCase().slice(0, 1),
+              text: String(o.text || '').trim()
+            };
+          })
+          .filter((o) => o.text);
+
+        if (options.length < 2) return null;
+
+        const ans = String(item.answer || '').trim().toUpperCase().replace(/[^A-F]/g, '').slice(0, 1);
+        return {
+          id: `pdf-ai-${now}-${idx + 1}`,
+          label: String(item.label || `Câu ${idx + 1}`).trim(),
+          text: String(item.text).trim(),
+          options,
+          answer: options.some((o) => o.key === ans) ? ans : '',
+          standard: String(item.standard || 'Trích xuất & Giải bởi Gemini AI').trim(),
+          explanation: String(item.explanation || '').trim(),
+          solvedByAI: true
+        };
+      })
+      .filter(Boolean);
+
+    if (!questions.length) {
+      throw new Error('Gemini AI không tìm thấy câu hỏi trắc nghiệm nào trong tệp PDF này.');
+    }
+
+    if (typeof onProgress === 'function') {
+      onProgress({ current: 100, total: 100, message: `Đã trích xuất & giải ${questions.length} câu hỏi từ PDF!` });
+    }
+
+    return questions;
+  }
+
   window.EderZotaAI = {
     MODELS,
     getApiKey,
@@ -354,6 +466,7 @@
     bootstrapKeyFromHash,
     testConnection,
     solveQuestions,
-    solveSingleQuestion
+    solveSingleQuestion,
+    extractAndSolveFromPdfFile
   };
 })();

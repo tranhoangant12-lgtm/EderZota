@@ -49,7 +49,8 @@
     editor: {
       editingExamId: null,
       questions: [],
-      isSolving: false
+      isSolving: false,
+      lastPdfFile: null
     }
   };
 
@@ -122,14 +123,21 @@
   function loadStorage() {
     try {
       const savedExams = JSON.parse(localStorage.getItem(KEYS.EXAMS) || 'null');
-      if (Array.isArray(savedExams) && savedExams.length > 0) {
-        state.exams = savedExams;
+      const cleanedSaved = Array.isArray(savedExams)
+        ? savedExams.filter((e) => e && typeof e === 'object' && Array.isArray(e.questions))
+        : [];
+      if (cleanedSaved.length > 0) {
+        state.exams = cleanedSaved;
       } else {
-        state.exams = cloneDeep(window.EDERZOTA_DEFAULT_EXAMS || []);
+        state.exams = cloneDeep(window.EDERZOTA_DEFAULT_EXAMS || []).filter(
+          (e) => e && typeof e === 'object' && Array.isArray(e.questions)
+        );
         saveExams();
       }
     } catch (_) {
-      state.exams = cloneDeep(window.EDERZOTA_DEFAULT_EXAMS || []);
+      state.exams = cloneDeep(window.EDERZOTA_DEFAULT_EXAMS || []).filter(
+        (e) => e && typeof e === 'object' && Array.isArray(e.questions)
+      );
     }
 
     try {
@@ -254,7 +262,7 @@
     } else if (viewName === 'admin') {
       $('adminView').classList.remove('hidden');
       $('crumbTitle').textContent = 'Khu vực Quản trị Admin';
-      $('crumbSub').textContent = 'Quản lý đề thi, nhập file Word (.docx) và giải đề bằng Gemini AI';
+      $('crumbSub').textContent = 'Quản lý đề thi, nhập file Word (.docx), PDF (.pdf) và giải đề bằng Gemini AI';
       if (options.adminTab) {
         state.activeAdminTab = options.adminTab;
       }
@@ -1075,7 +1083,8 @@
   function resetEditorForm() {
     state.editor.editingExamId = null;
     state.editor.questions = [];
-    $('editorHeading').textContent = 'Tạo đề thi mới từ File Word (.docx) & Gemini AI';
+    state.editor.lastPdfFile = null;
+    $('editorHeading').textContent = 'Tạo đề thi mới từ File Word (.docx), PDF (.pdf) & Gemini AI';
     $('saveExamBtnText').textContent = 'Lưu & Xuất bản đề thi';
     $('edExamTitle').value = '';
     $('edExamCode').value = String(Math.floor(100 + Math.random() * 899));
@@ -1084,6 +1093,7 @@
     $('edExamDesc').value = '';
     $('edRawText').value = '';
     $('uploadedFileInfo').classList.add('hidden');
+    $('extractPdfWithAiBtn').classList.add('hidden');
     $('editorFormError').classList.add('hidden');
     $('wordFileInput').value = '';
     renderEditorQuestions();
@@ -1215,14 +1225,91 @@
       .join('');
   }
 
+  async function handlePdfVisionExtraction(file) {
+    if (!file) return;
+    if (!window.EderZotaAI.isConfigured()) {
+      showToast('Tệp PDF này cần Gemini AI đọc hình ảnh (OCR). Vui lòng nhập Gemini API Key trong Cài đặt trước.', 'fa-solid fa-key');
+      switchAdminTab('settings');
+      return;
+    }
+
+    state.editor.isSolving = true;
+    renderEditorQuestions();
+
+    const progressBox = $('aiProgressBox');
+    const progressMsg = $('aiProgressMsg');
+    const progressPct = $('aiProgressPct');
+    const progressBar = $('aiProgressBar');
+    const badgeEl = $('uploadedFileInfo');
+
+    progressBox.classList.remove('hidden');
+    progressMsg.textContent = 'Đang gửi tệp PDF lên Gemini Vision AI...';
+    progressPct.textContent = '20%';
+    progressBar.style.width = '20%';
+
+    try {
+      const subject = $('edExamSubject').value.trim() || 'Tổng hợp';
+      const questions = await window.EderZotaAI.extractAndSolveFromPdfFile(file, {
+        subject,
+        onProgress: ({ current, total, message }) => {
+          const pct = total ? Math.round((current / total) * 100) : 50;
+          progressMsg.textContent = message;
+          progressPct.textContent = `${pct}%`;
+          progressBar.style.width = `${pct}%`;
+        }
+      });
+
+      state.editor.questions = questions;
+      if (!$('edExamTitle').value.trim()) {
+        $('edExamTitle').value = file.name.replace(/\.pdf$/i, '').replace(/[_-]+/g, ' ');
+      }
+      const withAns = questions.filter((q) => Boolean(q.answer)).length;
+      badgeEl.classList.remove('hidden');
+      badgeEl.innerHTML = `<i class="fa-solid fa-file-pdf"></i> ${escapeHtml(file.name)} — Gemini Vision đã trích xuất &amp; giải ${questions.length} câu (${withAns} có đáp án)`;
+      showToast(`Gemini Vision AI đã đọc và giải ${questions.length} câu hỏi từ PDF!`, 'fa-solid fa-wand-magic-sparkles');
+    } catch (err) {
+      showToast(err.message || 'Lỗi khi nhờ Gemini Vision AI đọc PDF', 'fa-solid fa-triangle-exclamation');
+    } finally {
+      state.editor.isSolving = false;
+      setTimeout(() => progressBox.classList.add('hidden'), 900);
+      renderEditorQuestions();
+    }
+  }
+
   async function handleWordFileUpload(file) {
     if (!file) return;
+    const isPdf = file.name.toLowerCase().endsWith('.pdf');
+    state.editor.lastPdfFile = isPdf ? file : null;
+    $('extractPdfWithAiBtn').classList.toggle('hidden', !isPdf);
+
     const badgeEl = $('uploadedFileInfo');
     badgeEl.classList.remove('hidden');
     badgeEl.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Đang đọc tệp ${escapeHtml(file.name)}...`;
 
     try {
-      const parsed = await window.EderZotaDocx.parseUploadedFile(file);
+      const parsed = await window.EderZotaDocx.parseUploadedFile(file, {
+        onProgress: ({ message }) => {
+          badgeEl.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> ${escapeHtml(message)}`;
+        }
+      });
+
+      // Handle scanned / image-based PDF (no text questions extracted by PDF.js)
+      if (isPdf && (!parsed.questions.length || parsed.isScannedPdf)) {
+        if (!$('edExamTitle').value.trim()) {
+          $('edExamTitle').value = file.name.replace(/\.pdf$/i, '').replace(/[_-]+/g, ' ');
+        }
+        badgeEl.innerHTML = `<i class="fa-solid fa-file-pdf"></i> ${escapeHtml(file.name)} (${parsed.pageCount || 1} trang) — Phát hiện PDF dạng scan/hình ảnh, dùng Gemini Vision AI để đọc.`;
+        if ($('autoSolveOnUploadCheck').checked && window.EderZotaAI.isConfigured()) {
+          await handlePdfVisionExtraction(file);
+        } else {
+          showToast(
+            'PDF này là dạng ảnh scan hoặc định dạng đặc biệt. Hãy cài Gemini API Key rồi bấm "Đọc & Giải PDF bằng Gemini Vision AI".',
+            'fa-solid fa-file-pdf'
+          );
+        }
+        return;
+      }
+
       if (!parsed.questions.length) {
         badgeEl.classList.add('hidden');
         showToast('Không nhận diện được câu hỏi trắc nghiệm nào trong tệp này. Hãy kiểm tra định dạng Câu 1 / A. B. C. D.', 'fa-solid fa-triangle-exclamation');
@@ -1233,13 +1320,15 @@
 
       // Auto-fill title from file name if empty
       if (!$('edExamTitle').value.trim()) {
-        $('edExamTitle').value = file.name.replace(/\.(docx|txt)$/i, '').replace(/[_-]+/g, ' ');
+        $('edExamTitle').value = file.name.replace(/\.(docx|pdf|txt)$/i, '').replace(/[_-]+/g, ' ');
       }
 
-      badgeEl.innerHTML = `<i class="fa-solid fa-file-circle-check"></i> ${escapeHtml(file.name)} — Nhận diện ${parsed.stats.total} câu (${parsed.stats.withAnswer} có sẵn đáp án, ${parsed.stats.missingAnswer} thiếu đáp án)`;
+      const fileIcon = isPdf ? 'fa-solid fa-file-pdf' : 'fa-solid fa-file-circle-check';
+      const pageMeta = isPdf && parsed.pageCount ? ` (${parsed.pageCount} trang)` : '';
+      badgeEl.innerHTML = `<i class="${fileIcon}"></i> ${escapeHtml(file.name)}${pageMeta} — Nhận diện ${parsed.stats.total} câu (${parsed.stats.withAnswer} có sẵn đáp án, ${parsed.stats.missingAnswer} thiếu đáp án)`;
       renderEditorQuestions();
 
-      showToast(`Đã đọc xong ${parsed.stats.total} câu hỏi từ ${file.name}!`, 'fa-solid fa-file-word');
+      showToast(`Đã đọc xong ${parsed.stats.total} câu hỏi từ ${file.name}!`, fileIcon);
 
       // Auto-trigger Gemini AI if enabled and questions are missing answers
       const autoSolve = $('autoSolveOnUploadCheck').checked;
@@ -1255,7 +1344,7 @@
       }
     } catch (err) {
       badgeEl.classList.add('hidden');
-      showToast(err.message || 'Lỗi khi đọc tệp Word', 'fa-solid fa-triangle-exclamation');
+      showToast(err.message || 'Lỗi khi đọc tệp tải lên', 'fa-solid fa-triangle-exclamation');
     }
   }
 
@@ -1849,6 +1938,12 @@
     $('browseWordBtn').addEventListener('click', (e) => {
       e.stopPropagation();
       fileInput.click();
+    });
+    $('extractPdfWithAiBtn').addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (state.editor.lastPdfFile) {
+        handlePdfVisionExtraction(state.editor.lastPdfFile);
+      }
     });
     dropzone.addEventListener('click', () => fileInput.click());
 

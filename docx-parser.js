@@ -1,7 +1,8 @@
 /**
- * EderZota — Word (.docx) & Text Exam Parser + Sample .docx Generator
+ * EderZota — Word (.docx), PDF (.pdf) & Text (.txt) Exam Parser + Sample .docx Generator
  * Supports:
  * - Reading .docx directly in browser (JSZip OOXML inspection + Mammoth.js fallback)
+ * - Reading .pdf directly in browser (PDF.js text-layer extraction with line/column reconstruction)
  * - Auto-detecting Azota-style marked answers:
  *   1. Asterisk before option (*A. / *B.)
  *   2. Underlined, highlighted, or colored option label/text in Word (.docx)
@@ -488,25 +489,142 @@
   }
 
   /**
-   * Parse uploaded File (.docx or .txt)
+   * Extract structured line objects from a PDF ArrayBuffer using PDF.js
+   * Groups text items by visual baseline (Y coordinate) and sorts left-to-right (X coordinate).
    */
-  async function parseUploadedFile(file) {
+  async function extractLinesFromPdf(arrayBuffer, onProgress) {
+    const pdfjsLib = window.pdfjsLib;
+    if (!pdfjsLib) {
+      throw new Error('Thư viện PDF.js chưa được tải. Vui lòng kiểm tra kết nối mạng và tải lại trang.');
+    }
+
+    if (pdfjsLib.GlobalWorkerOptions && !pdfjsLib.GlobalWorkerOptions.workerSrc) {
+      pdfjsLib.GlobalWorkerOptions.workerSrc =
+        'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    }
+
+    const loadingTask = pdfjsLib.getDocument({ data: new Uint8Array(arrayBuffer) });
+    const pdf = await loadingTask.promise;
+    const totalPages = pdf.numPages;
+    const allLines = [];
+
+    for (let pageNum = 1; pageNum <= totalPages; pageNum++) {
+      if (typeof onProgress === 'function') {
+        onProgress({
+          page: pageNum,
+          totalPages,
+          message: `Đang đọc trang PDF ${pageNum}/${totalPages}...`
+        });
+      }
+
+      const page = await pdf.getPage(pageNum);
+      const textContent = await page.getTextContent();
+      const items = (textContent.items || []).filter((it) => it && typeof it.str === 'string');
+
+      // Group items by Y baseline (tolerance 3.5 pt)
+      const rows = [];
+      items.forEach((it) => {
+        const rawStr = it.str;
+        if (!rawStr) return;
+        const tx = it.transform || [1, 0, 0, 1, 0, 0];
+        const x = tx[4] || 0;
+        const y = tx[5] || 0;
+        const width = it.width || 0;
+
+        let targetRow = null;
+        for (let r = 0; r < rows.length; r++) {
+          if (Math.abs(rows[r].y - y) <= 3.5) {
+            targetRow = rows[r];
+            break;
+          }
+        }
+        if (!targetRow) {
+          targetRow = { y, chunks: [] };
+          rows.push(targetRow);
+        }
+        targetRow.chunks.push({ x, width, str: rawStr });
+      });
+
+      // PDF coordinates have Y increasing upward -> sort descending for top-to-bottom reading order
+      rows.sort((a, b) => b.y - a.y);
+
+      rows.forEach((row) => {
+        row.chunks.sort((a, b) => a.x - b.x);
+        let lineStr = '';
+        let prevEnd = null;
+
+        row.chunks.forEach((ch) => {
+          if (prevEnd !== null) {
+            const gap = ch.x - prevEnd;
+            if (gap > 2.5 && !lineStr.endsWith(' ') && !ch.str.startsWith(' ')) {
+              lineStr += gap > 18 ? '   ' : ' ';
+            }
+          }
+          lineStr += ch.str;
+          prevEnd = ch.x + ch.width;
+        });
+
+        const cleaned = cleanText(lineStr);
+        if (
+          cleaned &&
+          !/^file:\/\/\//i.test(cleaned) &&
+          !/^(?:trang\s*)?\d{1,3}\s*\/\s*\d{1,3}$/i.test(cleaned)
+        ) {
+          allLines.push({
+            text: cleaned,
+            raw: lineStr,
+            markedOptionKeys: [],
+            isAllBold: false
+          });
+        }
+      });
+    }
+
+    const rawText = allLines.map((l) => l.text).join('\n');
+    return {
+      lines: allLines,
+      rawText,
+      pageCount: totalPages,
+      isLikelyScanned: rawText.replace(/\s+/g, '').length < 40
+    };
+  }
+
+  /**
+   * Parse uploaded File (.docx, .pdf, or .txt)
+   */
+  async function parseUploadedFile(file, options = {}) {
     if (!file) throw new Error('Không tìm thấy tệp tải lên.');
     const name = file.name.toLowerCase();
 
     if (name.endsWith('.txt')) {
       const text = await file.text();
-      return parseRawText(text);
+      return {
+        ...parseRawText(text),
+        sourceFormat: 'txt'
+      };
+    }
+
+    if (name.endsWith('.pdf')) {
+      const arrayBuffer = await file.arrayBuffer();
+      const pdfData = await extractLinesFromPdf(arrayBuffer, options.onProgress);
+      const parsed = parseLinesToQuestions(pdfData.lines);
+      return {
+        ...parsed,
+        rawText: pdfData.rawText,
+        pageCount: pdfData.pageCount,
+        isScannedPdf: pdfData.isLikelyScanned || parsed.questions.length === 0,
+        sourceFormat: 'pdf'
+      };
     }
 
     if (name.endsWith('.doc') && !name.endsWith('.docx')) {
       throw new Error(
-        'Định dạng .doc cũ chưa hỗ trợ trực tiếp trên trình duyệt. Vui lòng mở file trong Word và chọn "Save As -> .docx" rồi tải lên lại.'
+        'Định dạng .doc cũ chưa hỗ trợ trực tiếp trên trình duyệt. Vui lòng mở file trong Word và chọn "Save As -> .docx" hoặc xuất sang ".pdf" rồi tải lên lại.'
       );
     }
 
     if (!name.endsWith('.docx')) {
-      throw new Error('Vui lòng chọn tệp Word (.docx) hoặc tệp văn bản (.txt).');
+      throw new Error('Vui lòng chọn tệp Word (.docx), PDF (.pdf) hoặc văn bản (.txt).');
     }
 
     const arrayBuffer = await file.arrayBuffer();
@@ -526,7 +644,8 @@
     const result = parseLinesToQuestions(lineObjects);
     return {
       ...result,
-      rawText: lineObjects.map((l) => l.text).join('\n')
+      rawText: lineObjects.map((l) => l.text).join('\n'),
+      sourceFormat: 'docx'
     };
   }
 

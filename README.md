@@ -1,6 +1,6 @@
 # EderZota
 
-Hệ thống tạo đề thi trực tuyến, quản trị ngân hàng đề từ tệp **Microsoft Word (`.docx`)**, chấm điểm tự động và tích hợp **Google Gemini AI** tự động giải bài — thiết kế theo cấu trúc và trải nghiệm **Azota**.
+Hệ thống tạo đề thi trực tuyến, quản trị ngân hàng đề từ tệp **Microsoft Word (`.docx`)**, **PDF (`.pdf`)** & **TXT**, chấm điểm tự động và tích hợp **Google Gemini AI** tự động giải bài — thiết kế theo cấu trúc và trải nghiệm **Azota**.
 
 Toàn bộ giao diện sử dụng biểu tượng **Font Awesome 6** và bộ logo/icon đồ họa thiết kế riêng (không dùng emoji). Ứng dụng chạy hoàn toàn phía trình duyệt (static HTML/CSS/JS), sẵn sàng đẩy lên **GitHub** và bật **GitHub Pages** không cần máy chủ backend.
 
@@ -11,8 +11,10 @@ Toàn bộ giao diện sử dụng biểu tượng **Font Awesome 6** và bộ l
   - **Kho đề thi**: tìm kiếm, lọc theo môn học, nhập mã đề nhanh (`135`, `202`), hiển thị trạng thái đề đã đủ đáp án hay cần AI giải.
   - **Phòng thi 2 cột**: đề thi bên trái, đồng hồ đếm ngược + phiếu trả lời trắc nghiệm (chuyển câu nhanh, đánh dấu xem lại) cố định bên phải, tự động chấm điểm hệ 10, chế độ luyện tập hiện đáp án ngay, lọc câu đúng/sai và hỗ trợ In / Lưu PDF.
 - **Khu vực Quản trị Admin** (mã PIN mặc định: `1234`, có thể đổi trong Cài đặt):
-  - **Nhập đề từ file Word (`.docx`)**: đọc trực tiếp tệp Word ngay trên trình duyệt (kết hợp JSZip OOXML & Mammoth.js), tự động nhận diện đáp án gạch chân, tô đỏ, tô sáng (highlight), đánh dấu `*A.`, dòng `Đáp án:` hoặc bảng đáp án cuối trang.
-  - **Tải file Word mẫu (`.docx`)**: tạo trực tiếp 2 tệp Word chuẩn Microsoft Word để kiểm thử (mẫu có sẵn đáp án gạch chân và mẫu chưa có đáp án để test Gemini AI).
+  - **Nhập đề từ file Word (`.docx`) & PDF (`.pdf`)**:
+    - Đọc trực tiếp tệp Word (`.docx`) trên trình duyệt (JSZip OOXML + Mammoth.js), tự động nhận diện đáp án gạch chân, tô đỏ, tô sáng (highlight), đánh dấu `*A.`, dòng `Đáp án:` hoặc bảng đáp án cuối trang.
+    - Đọc trực tiếp tệp **PDF (`.pdf`)** bằng **PDF.js** (hỗ trợ tái dựng dòng/cột câu hỏi) và tích hợp **Gemini Vision AI** để OCR trích xuất & giải tự động cả những tệp **PDF dạng scan / ảnh chụp / công thức phức tạp**.
+  - **Tải file mẫu (`.pdf` & `.docx`)**: có sẵn đề mẫu `.pdf` và 2 tệp Word `.docx` (có đáp án gạch chân & chưa có đáp án) để kiểm thử ngay.
   - **Trình chỉnh sửa câu hỏi trực quan**: thêm/sửa/xóa câu hỏi, chọn đáp án đúng, nhập căn cứ tiêu chuẩn và lời giải chi tiết.
   - **Bảng điểm & Xuất CSV**: thống kê lượt nộp bài theo từng đề và xuất file `.csv` chuẩn UTF-8 mở tốt trên Excel.
   - **Sao lưu & Phục hồi JSON**: xuất/nhập toàn bộ đề thi dưới dạng tệp `.json`.

@@ -49,8 +49,8 @@
             <span>Quản lý đề thi</span>
           </button>
           <button type="button" class="nav-item" data-nav="admin" data-admin-tab="editor">
-            <i class="fa-solid fa-file-word"></i>
-            <span>Thêm đề Word / AI</span>
+            <i class="fa-solid fa-file-arrow-up"></i>
+            <span>Thêm đề Word / PDF</span>
           </button>
           <button type="button" class="nav-item" data-nav="admin" data-admin-tab="results">
             <i class="fa-solid fa-chart-column"></i>
@@ -68,11 +68,11 @@
             <span id="sidebarAiStatusText">Gemini AI: Chưa cài khóa</span>
           </div>
           <p class="sidebar-bottom-desc">
-            Tải đề từ file Word <code>.docx</code> và để Gemini AI tự động giải câu hỏi chưa có đáp án.
+            Tải đề từ file Word <code>.docx</code>, <code>.pdf</code> và để Gemini AI tự động giải câu hỏi chưa có đáp án.
           </p>
           <button type="button" class="btn btn-primary btn-sm btn-block" id="sidebarQuickUploadBtn">
             <i class="fa-solid fa-cloud-arrow-up"></i>
-            <span>Tạo đề từ file Word</span>
+            <span>Tạo đề từ Word / PDF</span>
           </button>
         </div>
       </div>
@@ -140,9 +140,9 @@
                 <i class="fa-solid fa-bolt"></i>
                 <span>Nền tảng kiểm tra trực tuyến chuẩn Azota tích hợp Gemini AI</span>
               </div>
-              <h1 class="hero-title">Tạo đề từ Word, thi trực tuyến &amp; giải chi tiết tự động</h1>
+              <h1 class="hero-title">Tạo đề từ Word / PDF, thi trực tuyến &amp; giải chi tiết tự động</h1>
               <p class="hero-desc">
-                Hỗ trợ nhập đề từ tệp Microsoft Word (<code>.docx</code>), tự động nhận diện đáp án gạch chân/tô đỏ hoặc dùng <strong>Google Gemini AI</strong> tự giải các câu hỏi chưa có đáp án.
+                Hỗ trợ nhập đề từ tệp Microsoft Word (<code>.docx</code>), tệp <code>.pdf</code> (kể cả PDF scan) và <code>.txt</code>, tự động nhận diện đáp án hoặc dùng <strong>Google Gemini AI</strong> tự giải chi tiết.
               </p>
 
               <form class="join-code-form" id="joinCodeForm">
@@ -160,8 +160,8 @@
                   <span>Vào đề ngay</span>
                 </button>
                 <button type="button" class="btn btn-hero-outline" id="heroGoAdminWordBtn">
-                  <i class="fa-solid fa-file-word"></i>
-                  <span>Admin tải đề Word</span>
+                  <i class="fa-solid fa-file-arrow-up"></i>
+                  <span>Admin tải đề Word / PDF</span>
                 </button>
               </form>
             </div>
@@ -424,8 +424,8 @@
                   <span>Quản lý đề thi</span>
                 </button>
                 <button type="button" class="admin-tab" data-tab="editor">
-                  <i class="fa-solid fa-file-word"></i>
-                  <span>Thêm / Sửa đề Word &amp; AI</span>
+                  <i class="fa-solid fa-file-arrow-up"></i>
+                  <span>Thêm / Sửa đề Word &amp; PDF</span>
                 </button>
                 <button type="button" class="admin-tab" data-tab="results">
                   <i class="fa-solid fa-chart-column"></i>
@@ -484,7 +484,7 @@
                   <div class="action-group">
                     <button type="button" class="btn btn-primary btn-sm" id="adminNewExamBtn">
                       <i class="fa-solid fa-plus"></i>
-                      <span>Tạo đề mới từ Word</span>
+                      <span>Tạo đề mới từ Word / PDF</span>
                     </button>
                     <label class="btn btn-outline btn-sm file-btn-label">
                       <i class="fa-solid fa-file-import"></i>
@@ -506,9 +506,9 @@
               <div class="card admin-section-card">
                 <div class="card-head-row">
                   <div>
-                    <h3 id="editorHeading">Tạo đề thi mới từ File Word (.docx) &amp; Gemini AI</h3>
+                    <h3 id="editorHeading">Tạo đề thi mới từ File Word (.docx), PDF (.pdf) &amp; Gemini AI</h3>
                     <p class="card-sub">
-                      Hệ thống tự nhận diện câu hỏi, đáp án gạch chân/tô đỏ/dấu sao <code>*</code>. Nếu file chưa có đáp án, nhấn giải bằng Gemini AI.
+                      Hệ thống tự đọc file Word (gạch chân/tô đỏ/dấu <code>*</code>), file PDF (văn bản hoặc scan bằng Gemini Vision) và tự giải các câu chưa có đáp án.
                     </p>
                   </div>
                   <div class="action-group">
@@ -553,13 +553,13 @@
                 <div class="editor-block">
                   <div class="editor-block-title">
                     <span class="step-num">2</span>
-                    <span>Nhập câu hỏi từ File Word (.docx) hoặc Văn bản</span>
+                    <span>Nhập câu hỏi từ File Word (.docx), PDF (.pdf) hoặc Văn bản</span>
                   </div>
 
                   <div class="source-tabs" id="importSourceTabs">
                     <button type="button" class="source-tab active" data-source="word">
-                      <i class="fa-solid fa-file-word"></i>
-                      <span>Tải file Word (.docx)</span>
+                      <i class="fa-solid fa-file-pdf"></i>
+                      <span>Tải file Word / PDF / TXT</span>
                     </button>
                     <button type="button" class="source-tab" data-source="text">
                       <i class="fa-solid fa-align-left"></i>
@@ -567,26 +567,34 @@
                     </button>
                   </div>
 
-                  <!-- Source Panel: Word Dropzone -->
+                  <!-- Source Panel: Word & PDF Dropzone -->
                   <div class="source-panel" id="sourceWordPanel">
                     <div class="dropzone" id="wordDropzone">
-                      <input type="file" id="wordFileInput" accept=".docx,.txt" hidden />
-                      <img src="assets/icon-word-ai.png" alt="Tải file Word" class="dropzone-img" />
-                      <h4>Kéo thả file Word (.docx) vào đây hoặc bấm để chọn tệp</h4>
+                      <input type="file" id="wordFileInput" accept=".docx,.pdf,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain" hidden />
+                      <img src="assets/icon-word-ai.png" alt="Tải file Word hoặc PDF" class="dropzone-img" />
+                      <h4>Kéo thả file Word (.docx), PDF (.pdf) hoặc TXT vào đây</h4>
                       <p>
-                        Hỗ trợ nhận diện chuẩn Azota: câu hỏi <code>Câu 1:</code>, đáp án <code>A. B. C. D.</code> (gạch chân, tô màu đỏ, dấu <code>*</code> hoặc bảng đáp án cuối trang).
+                        Hỗ trợ nhận diện chuẩn Azota: câu hỏi <code>Câu 1:</code>, đáp án <code>A. B. C. D.</code> (gạch chân, tô màu đỏ, dấu <code>*</code>, bảng đáp án cuối trang). Với <strong>PDF scan / công thức khó</strong>, Gemini AI sẽ đọc trực tiếp bằng thị giác.
                       </p>
                       <div class="dropzone-actions">
                         <button type="button" class="btn btn-primary" id="browseWordBtn">
                           <i class="fa-solid fa-folder-open"></i>
-                          <span>Chọn file Word (.docx)</span>
+                          <span>Chọn file Word / PDF / TXT</span>
+                        </button>
+                        <button type="button" class="btn btn-ai hidden" id="extractPdfWithAiBtn">
+                          <i class="fa-solid fa-wand-magic-sparkles"></i>
+                          <span>Đọc &amp; Giải PDF bằng Gemini Vision AI</span>
                         </button>
                       </div>
                       <div class="dropzone-file-badge hidden" id="uploadedFileInfo"></div>
                     </div>
 
                     <div class="sample-downloads-row">
-                      <span class="sample-label"><i class="fa-solid fa-download"></i> Tải file Word mẫu để thử nghiệm:</span>
+                      <span class="sample-label"><i class="fa-solid fa-download"></i> Tải file mẫu để thử nghiệm:</span>
+                      <a class="btn btn-outline btn-xs" href="assets/EderZota_DeMau_PDF_TestAI.pdf" download="EderZota_DeMau_PDF_TestAI.pdf" id="dlSamplePdfBtn">
+                        <i class="fa-solid fa-file-pdf"></i>
+                        <span>Đề mẫu .pdf (Chưa có đáp án — test PDF &amp; AI)</span>
+                      </a>
                       <button type="button" class="btn btn-outline btn-xs" id="dlSampleUnsolvedBtn">
                         <i class="fa-solid fa-file-word"></i>
                         <span>Đề mẫu .docx (Chưa có đáp án — test AI)</span>
@@ -599,7 +607,7 @@
 
                     <label class="checkbox-label auto-ai-toggle">
                       <input type="checkbox" id="autoSolveOnUploadCheck" checked />
-                      <span>Tự động gọi <strong>Gemini AI</strong> giải các câu chưa có đáp án ngay sau khi đọc file Word (nếu đã nhập API Key)</span>
+                      <span>Tự động gọi <strong>Gemini AI</strong> giải các câu chưa có đáp án (hoặc đọc PDF scan) ngay sau khi tải file lên</span>
                     </label>
                   </div>
 
@@ -876,9 +884,10 @@
   <!-- Toast Notification -->
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
 
-  <!-- Client-side Libraries for .docx parsing & generation (GitHub Pages compatible) -->
+  <!-- Client-side Libraries for .docx & .pdf parsing (GitHub Pages compatible) -->
   <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
   <!-- EderZota Application Scripts -->
   <script src="data.js"></script>
