@@ -1132,8 +1132,8 @@
     const solveAllBtn = $('solveAllAiBtn');
 
     if (total === 0) {
-      summaryEl.textContent = 'Chưa có câu hỏi nào. Hãy tải file Word (.docx), dán văn bản hoặc thêm câu hỏi thủ công.';
-      subEl.textContent = 'Nếu file Word chưa có đáp án, Gemini AI sẽ tự động phân tích và giải chi tiết giúp bạn.';
+      summaryEl.textContent = 'Chưa có câu hỏi nào. Hãy tải file Word (.docx), PDF (.pdf), dán văn bản hoặc thêm câu hỏi thủ công.';
+      subEl.textContent = 'Nếu file Word / PDF chưa có đáp án, Gemini AI sẽ tự động phân tích và giải chi tiết giúp bạn.';
       solveMissingBtn.disabled = true;
       solveAllBtn.disabled = true;
     } else {
