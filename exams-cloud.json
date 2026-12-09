@@ -1,5 +1,1314 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T16:03:00.000Z",
-  "exams": []
+  "updatedAt": "2026-12-09T16:14:57.739Z",
+  "exams": [
+    {
+      "id": "exam-1796832693796",
+      "title": "Trắc Nghiệm Lý Thuyết Thuần Túy Theo Đề Cương Vật Lý (1)",
+      "code": "318",
+      "subject": "Tổng hợp",
+      "durationMinutes": 50,
+      "description": "Đề trắc nghiệm Tổng hợp gồm 48 câu hỏi.",
+      "sourceType": "admin",
+      "createdAt": "2026-12-09T16:11:33.796Z",
+      "questions": [
+        {
+          "id": "q-1796832655653-1",
+          "label": "Câu 1",
+          "text": "[Từ ptcđ r→ xác định tọa độ tại thời điểm t bất kỳ]: Khi đã biết phương trình chuyển động của chất điểm theo thời gian t, muốn xác định vị trí (tọa độ) của chất điểm tại một thời điểm t0 cụ thể thì ta làm thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lấy đạo hàm bậc nhất các phương trình tọa độ rồi mới thay thời điểm t0 vào."
+            },
+            {
+              "key": "B",
+              "text": "Thay trực tiếp giá trị thời điểm t0 vào các phương trình tọa độ theo thời gian của chất điểm."
+            },
+            {
+              "key": "C",
+              "text": "Khử biến thời gian giữa các tọa độ để lập phương trình quỹ đạo rồi thay t0."
+            },
+            {
+              "key": "D",
+              "text": "Lấy đạo hàm bậc hai các phương trình tọa độ tại thời điểm ban đầu t = 0."
+            }
+          ],
+          "answer": "B",
+          "standard": "Động học chất điểm",
+          "explanation": "Phương trình chuyển động r(t) cho biết vị trí của chất điểm tại mọi thời điểm t. Để tìm vị trí tại một thời điểm cụ thể t0, ta chỉ cần thay giá trị t0 vào biến t trong phương trình tọa độ.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655654-2",
+          "label": "Câu 2",
+          "text": "[Phân biệt vận tốc trung bình, vận tốc tức thời]: Điểm khác nhau cơ bản nhất giữa vận tốc trung bình và vận tốc tức thời của một chất điểm chuyển động là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vận tốc trung bình đặc trưng cho sự nhanh chậm trên cả một khoảng thời gian hữu hạn; còn vận tốc tức thời đặc trưng cho sự nhanh chậm và hướng chuyển động tại đúng một thời điểm (luôn tiếp tuyến với quỹ đạo)."
+            },
+            {
+              "key": "B",
+              "text": "Vận tốc trung bình là đại lượng vô hướng không có chiều; còn vận tốc tức thời mới là đại lượng vectơ."
+            },
+            {
+              "key": "C",
+              "text": "Vận tốc trung bình luôn lớn hơn vận tốc tức thời trên mọi đoạn đường cong."
+            },
+            {
+              "key": "D",
+              "text": "Vận tốc tức thời luôn hướng vuông góc với đường quỹ đạo, còn vận tốc trung bình hướng dọc theo quỹ đạo. →"
+            }
+          ],
+          "answer": "A",
+          "standard": "Vận tốc trung bình và vận tốc tức thời",
+          "explanation": "Vận tốc trung bình v_tb = Δr/Δt đặc trưng cho sự biến đổi vị trí trên một khoảng thời gian hữu hạn. Vận tốc tức thời v = dr/dt đặc trưng cho trạng thái chuyển động tại một thời điểm xác định và luôn có phương tiếp tuyến với quỹ đạo tại điểm đó.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655654-3",
+          "label": "Câu 3",
+          "text": "[Từ ptcđ r→ pt quỹ đạo và gọi tên dạng quỹ đạo]: Để tìm được phương trình quỹ đạo từ phương trình chuyển động của chất điểm và gọi tên dạng quỹ đạo đó, bước quan trọng nhất cần thực hiện là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cho vận tốc của chất điểm bằng không để tìm điểm dừng của quỹ đạo."
+            },
+            {
+              "key": "B",
+              "text": "Đạo hàm hai vế của phương trình chuyển động theo biến số không gian."
+            },
+            {
+              "key": "C",
+              "text": "Khử tham số thời gian t giữa các phương trình tọa độ để thu được mối liên hệ trực tiếp giữa các tọa độ không gian (ví dụ x và y)."
+            },
+            {
+              "key": "D",
+              "text": "Thay giá trị gia tốc trọng trường vào phương trình tọa độ ban đầu. →"
+            }
+          ],
+          "answer": "C",
+          "standard": "Phương trình quỹ đạo",
+          "explanation": "Phương trình quỹ đạo là mối liên hệ giữa các tọa độ không gian (x, y, z) không phụ thuộc vào thời gian. Do đó, ta cần khử tham số t từ các phương trình tọa độ x(t), y(t), z(t) để tìm mối quan hệ giữa x, y, z.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655654-4",
+          "label": "Câu 4",
+          "text": "[Từ ptcđ r→ pt vận tốc và tính tốc độ tại thời điểm t bất kỳ]: Mối quan hệ giữa phương trình chuyển động, phương trình vận tốc và tốc độ của chất điểm tại một thời điểm bất kỳ được phát biểu đúng là: Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 1 of 11",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vận tốc là đạo hàm bậc hai của tọa độ theo thời gian; tốc độ là giá trị âm của vận tốc."
+            },
+            {
+              "key": "B",
+              "text": "Tốc độ là vectơ chỉ hướng đi, còn vận tốc chỉ là độ lớn quãng đường đi được trong một giây."
+            },
+            {
+              "key": "C",
+              "text": "Phương trình vận tốc là nguyên hàm của phương trình chuyển động theo thời gian."
+            },
+            {
+              "key": "D",
+              "text": "Vận tốc là đạo hàm bậc nhất của vectơ vị trí theo thời gian; còn tốc độ chính là độ lớn (môđun) của vectơ vận tốc tại thời điểm đó. →"
+            }
+          ],
+          "answer": "D",
+          "standard": "Định nghĩa vận tốc và tốc độ",
+          "explanation": "Vectơ vận tốc v = dr/dt (đạo hàm bậc nhất của vectơ vị trí theo thời gian). Tốc độ là độ lớn của vectơ vận tốc, ký hiệu là v = |v|.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655655-5",
+          "label": "Câu 5",
+          "text": "[Từ ptcđ r→ pt gia tốc và tính gia tốc tại thời điểm t bất kỳ]: Trong động học chất điểm, khi đã có phương trình chuyển động theo thời gian, ta tìm phương trình gia tốc bằng cách nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lấy đạo hàm bậc nhất của phương trình vận tốc (tức là đạo hàm bậc hai của phương trình tọa độ) theo thời gian."
+            },
+            {
+              "key": "B",
+              "text": "Chia trực tiếp tọa độ của chất điểm cho bình phương thời gian chuyển động."
+            },
+            {
+              "key": "C",
+              "text": "Lấy tổng đại số của các thành phần vận tốc theo ba trục tọa độ."
+            },
+            {
+              "key": "D",
+              "text": "Khử tham số thời gian giữa vận tốc và quãng đường đi được."
+            }
+          ],
+          "answer": "A",
+          "standard": "Định nghĩa gia tốc",
+          "explanation": "Gia tốc là đạo hàm bậc nhất của vận tốc theo thời gian (a = dv/dt). Vì vận tốc là đạo hàm bậc nhất của tọa độ (v = dr/dt), nên gia tốc là đạo hàm bậc hai của tọa độ theo thời gian (a = d²r/dt²).",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655655-6",
+          "label": "Câu 6",
+          "text": "[Đặc điểm của gia tốc tiếp tuyến và gia tốc pháp tuyến]: Khi phân tích gia tốc toàn phần thành gia tốc tiếp tuyến và gia tốc pháp tuyến, đặc điểm đúng của hai thành phần này là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gia tốc tiếp tuyến đặc trưng cho sự thay đổi hướng của vận tốc; gia tốc pháp tuyến đặc trưng cho sự thay đổi độ lớn vận tốc."
+            },
+            {
+              "key": "B",
+              "text": "Gia tốc tiếp tuyến nằm trên phương tiếp tuyến và đặc trưng cho sự biến đổi độ lớn vận tốc; gia tốc pháp tuyến hướng vào tâm cong và đặc trưng cho sự biến đổi phương (hướng) của vận tốc."
+            },
+            {
+              "key": "C",
+              "text": "Hai vectơ gia tốc tiếp tuyến và gia tốc pháp tuyến luôn cùng phương, cùng chiều với nhau trên mọi quỹ đạo cong."
+            },
+            {
+              "key": "D",
+              "text": "Trong chuyển động tròn đều, gia tốc pháp tuyến luôn bằng không còn gia tốc tiếp tuyến khác không."
+            }
+          ],
+          "answer": "B",
+          "standard": "Gia tốc tiếp tuyến và pháp tuyến",
+          "explanation": "Gia tốc tiếp tuyến (a_t) đặc trưng cho sự thay đổi độ lớn vận tốc (nằm trên tiếp tuyến). Gia tốc pháp tuyến (a_n) đặc trưng cho sự thay đổi hướng của vận tốc (hướng vào tâm cong).",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655655-7",
+          "label": "Câu 7",
+          "text": "[Các pt đặc trưng của cđ thẳng biến đổi đều → a, v, S, t]: Đặc điểm nhận dạng của chuyển động thẳng biến đổi đều là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quỹ đạo là đường thẳng và vận tốc luôn không đổi theo thời gian."
+            },
+            {
+              "key": "B",
+              "text": "Quỹ đạo là đường thẳng và gia tốc có độ lớn tăng đều theo thời gian."
+            },
+            {
+              "key": "C",
+              "text": "Quỹ đạo là đường thẳng và vectơ gia tốc không đổi (vận tốc tăng đều hoặc giảm đều theo bậc nhất của thời gian)."
+            },
+            {
+              "key": "D",
+              "text": "Quỹ đạo là đường thẳng và quãng đường đi được luôn tỉ lệ thuận với thời gian."
+            }
+          ],
+          "answer": "C",
+          "standard": "Chuyển động thẳng biến đổi đều",
+          "explanation": "Chuyển động thẳng biến đổi đều có quỹ đạo là đường thẳng và gia tốc a là hằng số (không đổi). Vận tốc biến thiên theo thời gian theo công thức v = v0 + at.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655655-8",
+          "label": "Câu 8",
+          "text": "[Các pt đặc trưng của cđ tròn biến đổi đều → β, ω, φ, t, số vòng quay n]: Trong chuyển động tròn biến đổi đều, phát biểu nào sau đây là đúng về gia tốc góc β, vận tốc góc ω, góc quay φ và số vòng quay n?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gia tốc góc β là hằng số; vận tốc góc biến thiên bậc nhất theo thời gian; mỗi vòng quay trọn vẹn ứng với góc quay bằng 2π radian."
+            },
+            {
+              "key": "B",
+              "text": "Gia tốc góc β luôn bằng không vì vật chỉ quay quanh một tâm cố định."
+            },
+            {
+              "key": "C",
+              "text": "Khi vật quay chậm dần đều thì gia tốc góc β cùng chiều với vectơ vận tốc góc ω."
+            },
+            {
+              "key": "D",
+              "text": "Số vòng quay n luôn bằng góc quay φ chia cho 180 radian. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 2 of 11"
+            }
+          ],
+          "answer": "A",
+          "standard": "Chuyển động tròn biến đổi đều",
+          "explanation": "Trong chuyển động tròn biến đổi đều, gia tốc góc β là hằng số, vận tốc góc ω = ω0 + βt (biến thiên bậc nhất). Một vòng quay tương ứng với góc quay 2π radian.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655655-9",
+          "label": "Câu 9",
+          "text": "[Các pt đặc trưng của cđ rơi tự do → v, h, t]: Về mặt bản chất động học, sự rơi tự do của các vật (khi bỏ qua sức cản không khí) là dạng chuyển động nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chuyển động thẳng nhanh dần đều theo phương thẳng đứng, chiều từ trên xuống dưới, không vận tốc đầu và có gia tốc bằng gia tốc trọng trường g."
+            },
+            {
+              "key": "B",
+              "text": "Chuyển động thẳng đều từ trên xuống dưới với vận tốc không đổi ngay từ lúc thả."
+            },
+            {
+              "key": "C",
+              "text": "Chuyển động thẳng chậm dần đều khi vật càng tiến gần về phía mặt đất."
+            },
+            {
+              "key": "D",
+              "text": "Chuyển động mà vật nặng luôn rơi nhanh hơn vật nhẹ ở cùng một nơi trên Trái Đất."
+            }
+          ],
+          "answer": "A",
+          "standard": "Định nghĩa rơi tự do",
+          "explanation": "Rơi tự do là chuyển động chỉ dưới tác dụng của trọng lực. Về mặt động học, đây là chuyển động thẳng nhanh dần đều theo phương thẳng đứng, chiều từ trên xuống, không vận tốc đầu với gia tốc bằng gia tốc trọng trường g.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655655-10",
+          "label": "Câu 10",
+          "text": "[Cđ ném từ độ cao h → độ cao cực đại hmax, thời gian lên độ cao cực đại tS]: Khi ném một vật xiên lên trên từ độ cao h, tại thời điểm vật đạt tới độ cao cực đại hmax (đỉnh quỹ đạo) thì đặc điểm vận tốc của vật như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Toàn bộ vận tốc của vật triệt tiêu bằng không (vật dừng hẳn lại trên không)."
+            },
+            {
+              "key": "B",
+              "text": "Thành phần vận tốc thẳng đứng bằng không, còn thành phần vận tốc nằm ngang vẫn giữ nguyên như lúc đầu."
+            },
+            {
+              "key": "C",
+              "text": "Thành phần vận tốc nằm ngang bằng không, còn thành phần vận tốc thẳng đứng đạt giá trị lớn nhất."
+            },
+            {
+              "key": "D",
+              "text": "Gia tốc của vật tại đỉnh quỹ đạo bằng không."
+            }
+          ],
+          "answer": "B",
+          "standard": "Chuyển động ném xiên",
+          "explanation": "Khi ném xiên, vận tốc được phân tích thành thành phần ngang (vx = v0.cosα, không đổi) và thành phần đứng (vy = v0.sinα - gt). Tại đỉnh quỹ đạo, vật đạt độ cao cực đại nên vy = 0, chỉ còn lại thành phần vận tốc nằm ngang.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655655-11",
+          "label": "Câu 11",
+          "text": "[Cđ ném từ độ cao h → thời gian chạm đất tC, vận tốc chạm đất vC]: Nếu ném xiên một vật lên cao từ độ cao h > 0 so với mặt đất (bỏ qua sức cản không khí), so sánh thời gian vật đi lên đến đỉnh tS và thời gian vật rơi từ đỉnh xuống chạm đất ta thấy:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thời gian rơi từ đỉnh xuống chạm đất dài hơn thời gian đi lên đến đỉnh, vì quãng đường rơi xuống dài hơn quãng đường đi lên thêm một đoạn bằng độ cao ban đầu h."
+            },
+            {
+              "key": "B",
+              "text": "Thời gian đi lên và thời gian rơi xuống luôn bằng nhau bất kể độ cao ban đầu h là bao nhiêu."
+            },
+            {
+              "key": "C",
+              "text": "Thời gian đi lên luôn dài hơn thời gian rơi xuống vì lúc đi lên vật chịu lực cản lớn hơn."
+            },
+            {
+              "key": "D",
+              "text": "Khi chạm đất, vận tốc của vật luôn hướng thẳng đứng vuông góc với mặt đất."
+            }
+          ],
+          "answer": "A",
+          "standard": "Chuyển động ném xiên từ độ cao h",
+          "explanation": "Khi ném từ độ cao h, vật đi lên đến đỉnh rồi rơi xuống. Quãng đường rơi xuống bằng độ cao cực đại hmax cộng với độ cao ban đầu h. Vì quãng đường rơi lớn hơn quãng đường đi lên, nên thời gian rơi xuống sẽ dài hơn thời gian đi lên.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655655-12",
+          "label": "Câu 12",
+          "text": "[Cđ ném ngang từ độ cao h → tC, vC, tầm xa L = xC]: Khi ném ngang một vật từ độ cao h, nếu tăng vận tốc ném ban đầu theo phương ngang (giữ nguyên độ cao h và bỏ qua sức cản không khí) thì thời gian rơi chạm đất tC và tầm bay xa L thay đổi thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thời gian chạm đất tăng lên và tầm bay xa tăng lên."
+            },
+            {
+              "key": "B",
+              "text": "Thời gian chạm đất giảm đi nhưng tầm bay xa tăng lên."
+            },
+            {
+              "key": "C",
+              "text": "Cả thời gian chạm đất và tầm bay xa đều không đổi."
+            },
+            {
+              "key": "D",
+              "text": "Thời gian chạm đất không đổi (vì chỉ phụ thuộc độ cao h), còn tầm bay xa L tăng tỉ lệ thuận với vận tốc ném ban đầu."
+            }
+          ],
+          "answer": "D",
+          "standard": "Chuyển động ném ngang",
+          "explanation": "Thời gian rơi t = sqrt(2h/g) chỉ phụ thuộc vào độ cao h và g. Tầm xa L = v0.t. Do đó, nếu tăng v0 thì L tăng tỉ lệ thuận, còn t không đổi.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655655-13",
+          "label": "Câu 13",
+          "text": "[Tầm xa L = xC, góc ném α để tầm xa đạt cực đại]: Khi ném xiên một vật từ mặt đất với cùng một độ lớn vận tốc ban đầu (bỏ qua lực cản không khí), góc ném α bằng bao nhiêu độ so với phương ngang thì tầm bay xa L đạt cực đại?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Góc ném α = 30°."
+            },
+            {
+              "key": "B",
+              "text": "Góc ném α = 45° (và hai góc ném phụ nhau như 30° với 60° sẽ cho cùng một tầm xa)."
+            },
+            {
+              "key": "C",
+              "text": "Góc ném α = 60°."
+            },
+            {
+              "key": "D",
+              "text": "Góc ném α = 90°. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 3 of 11 CHƯƠNG II: ĐỘNG LỰC HỌC CHẤT ĐIỂM (CÂU 14 – CÂU 22)"
+            }
+          ],
+          "answer": "B",
+          "standard": "Tầm xa cực đại",
+          "explanation": "Công thức tầm xa L = (v0^2.sin(2α))/g. Để L đạt cực đại, sin(2α) phải bằng 1, tức là 2α = 90°, suy ra α = 45°.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655655-14",
+          "label": "Câu 14",
+          "text": "[Hiểu rõ nội dung 3 định luật Newton]: Trong 3 định luật Newton, cặp lực và phản lực ở Định luật III Newton có đặc điểm nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cùng phương, ngược chiều, cùng độ lớn, xuất hiện và mất đi đồng thời, nhưng đặt vào hai vật khác nhau nên không triệt tiêu nhau."
+            },
+            {
+              "key": "B",
+              "text": "Cùng đặt vào một vật nên luôn cân bằng và triệt tiêu nhau."
+            },
+            {
+              "key": "C",
+              "text": "Lực tác dụng bao giờ cũng xuất hiện trước rồi phản lực mới xuất hiện sau."
+            },
+            {
+              "key": "D",
+              "text": "Vật nào có khối lượng lớn hơn thì tác dụng lực có độ lớn lớn hơn vật kia."
+            }
+          ],
+          "answer": "A",
+          "standard": "Định luật III Newton",
+          "explanation": "Cặp lực và phản lực luôn cùng phương, ngược chiều, cùng độ lớn, xuất hiện và mất đi đồng thời. Điểm quan trọng là chúng đặt vào hai vật khác nhau nên không thể triệt tiêu nhau.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655655-15",
+          "label": "Câu 15",
+          "text": "[Vận dụng 3 định luật Newton giải thích hiện tượng tự nhiên]: Hành khách đang đứng trên xe buýt chuyển động thẳng đều; khi xe buýt đột ngột rẽ ngoặt sang bên phải thì hành khách có xu hướng bị nghiêng người về phía nào và vì sao?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nghiêng về phía bên phải vì lực ly tâm kéo hành khách vào tâm đường vòng."
+            },
+            {
+              "key": "B",
+              "text": "Ngã về phía trước vì xe buýt tăng tốc đột ngột."
+            },
+            {
+              "key": "C",
+              "text": "Nghiêng về phía bên trái vì theo quán tính (Định luật I Newton), phần thân trên vẫn có xu hướng giữ nguyên hướng chuyển động thẳng cũ trong khi chân đã rẽ phải theo sàn xe."
+            },
+            {
+              "key": "D",
+              "text": "Ngã ngửa ra phía sau vì lực ma sát ở đế giày biến mất."
+            }
+          ],
+          "answer": "C",
+          "standard": "Định luật I Newton (Quán tính)",
+          "explanation": "Theo quán tính, hành khách có xu hướng bảo toàn trạng thái chuyển động thẳng cũ. Khi xe rẽ phải, phần thân trên vẫn muốn đi thẳng, dẫn đến việc hành khách bị nghiêng về phía bên trái so với sàn xe.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655656-16",
+          "label": "Câu 16",
+          "text": "[Đặc điểm của các loại lực cơ học]: Phát biểu nào sau đây nêu đúng đặc điểm của các lực cơ học (trọng lực, lực ma sát trượt, lực đàn hồi, lực căng dây)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lực ma sát trượt luôn ngược chiều chuyển động trượt tương đối và có độ lớn tỉ lệ với áp lực vuông góc lên mặt tiếp xúc, không phụ thuộc diện tích tiếp xúc."
+            },
+            {
+              "key": "B",
+              "text": "Diện tích tiếp xúc càng lớn thì lực ma sát trượt càng tăng tỉ lệ thuận."
+            },
+            {
+              "key": "C",
+              "text": "Lực đàn hồi của lò xo chỉ xuất hiện khi lò xo bị kéo dãn, không xuất hiện khi lò xo bị nén."
+            },
+            {
+              "key": "D",
+              "text": "Lực căng dây có thể đẩy vật đi chứ không chỉ kéo vật."
+            }
+          ],
+          "answer": "A",
+          "standard": "Lực ma sát trượt",
+          "explanation": "Lực ma sát trượt Fms = μ.N, trong đó N là áp lực vuông góc. Độ lớn này không phụ thuộc vào diện tích tiếp xúc hay vận tốc của vật, chỉ phụ thuộc vào bản chất bề mặt và áp lực.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655656-17",
+          "label": "Câu 17",
+          "text": "[Bài 1a: Kéo vật nhỏ m theo phương ngang]: Khi kéo một vật nhỏ m trượt trên mặt phẳng ngang có ma sát bằng một lực kéo nằm ngang không đổi, để vật chuyển động nhanh dần đều thì độ lớn lực kéo phải thỏa mãn điều kiện nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lực kéo phải lớn hơn trọng lực tác dụng lên vật."
+            },
+            {
+              "key": "B",
+              "text": "Lực kéo chỉ cần bằng đúng lực ma sát trượt là vật sẽ tăng tốc dần đều."
+            },
+            {
+              "key": "C",
+              "text": "Lực kéo phải nhỏ hơn lực ma sát trượt để tránh vật bị lật."
+            },
+            {
+              "key": "D",
+              "text": "Lực kéo phải lớn hơn lực ma sát trượt (khi đó hợp lực hướng theo chiều chuyển động sinh ra gia tốc cùng chiều vận tốc)."
+            }
+          ],
+          "answer": "D",
+          "standard": "Định luật II Newton",
+          "explanation": "Theo định luật II Newton, gia tốc a = (F_kéo - F_ms) / m. Để vật chuyển động nhanh dần đều, gia tốc a phải dương, tức là F_kéo > F_ms.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655656-18",
+          "label": "Câu 18",
+          "text": "[Bài 1b: Kéo vật nhỏ m lệch phương ngang góc α]: Tại sao khi kéo một thùng hàng nặng trên mặt sàn ngang có ma sát, người ta thường kéo dây chếch lên trên một góc α so với phương ngang thay vì kéo nằm ngang hoặc ấn chếch xuống dưới? Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 4 of 11",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vì thành phần lực kéo hướng lên làm giảm áp lực (phản lực N) đè xuống mặt sàn, từ đó làm giảm lực ma sát trượt cản trở chuyển động."
+            },
+            {
+              "key": "B",
+              "text": "Vì kéo chếch lên trên làm tăng trọng lượng của thùng hàng giúp bám đường tốt hơn."
+            },
+            {
+              "key": "C",
+              "text": "Vì kéo chếch lên trên làm toàn bộ lực kéo dồn hết vào phương ngang."
+            },
+            {
+              "key": "D",
+              "text": "Vì kéo chếch lên trên làm hệ số ma sát trượt μ của mặt sàn giảm về bằng không."
+            }
+          ],
+          "answer": "A",
+          "standard": "Lực ma sát trượt F_ms = μN",
+          "explanation": "Khi kéo chếch lên một góc α, thành phần lực kéo F_y = F.sin(α) hướng lên làm giảm phản lực N = P - F.sin(α). Vì F_ms = μN, nên khi N giảm thì lực ma sát cản trở cũng giảm.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655658-19",
+          "label": "Câu 19",
+          "text": "[Bài 2: Một vật nhỏ m trượt trên mặt phẳng nghiêng]: Khi một vật nhỏ m trượt xuống trên mặt phẳng nghiêng góc α so với phương ngang (có ma sát), độ lớn của phản lực pháp tuyến N do mặt phẳng nghiêng tác dụng lên vật có đặc điểm gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Luôn bằng đúng trọng lượng P của vật bất kể góc nghiêng α bằng bao nhiêu."
+            },
+            {
+              "key": "B",
+              "text": "Nhỏ hơn trọng lượng P của vật (chỉ cân bằng với thành phần trọng lực vuông góc với mặt nghiêng; góc α càng dốc thì phản lực N càng nhỏ)."
+            },
+            {
+              "key": "C",
+              "text": "Lớn hơn trọng lượng P của vật vì mặt nghiêng nâng đỡ vật."
+            },
+            {
+              "key": "D",
+              "text": "Hướng thẳng đứng từ dưới lên trên ngược chiều với trọng lực P."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832655659-20",
+          "label": "Câu 20",
+          "text": "[Bài 3: Thả tự do hai vật m1, m2 nối dây qua ròng rọc nhẹ]: Trong bài toán thả tự do hai vật m1 và m2 (với m1 > m2) nối nhau bằng sợi dây nhẹ không co dãn vắt qua ròng rọc có khối lượng không đáng kể, nhận xét nào sau đây là đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vật m1 đi xuống nhanh dần đều, vật m2 đi lên nhanh dần đều với cùng độ lớn gia tốc; lực căng dây ở hai nhánh dây bằng nhau và có độ lớn nằm giữa hai trọng lượng P2 và P1."
+            },
+            {
+              "key": "B",
+              "text": "Lực căng dây ở nhánh nối với vật nặng m1 lớn hơn lực căng dây ở nhánh nối với vật nhẹ m2."
+            },
+            {
+              "key": "C",
+              "text": "Vật m1 rơi tự do xuống dưới với gia tốc đúng bằng gia tốc trọng trường g."
+            },
+            {
+              "key": "D",
+              "text": "Lực căng dây luôn bằng đúng tổng trọng lượng của cả hai vật m1 và m2."
+            }
+          ],
+          "answer": "C",
+          "standard": "Động lực học hệ vật qua ròng rọc",
+          "explanation": "ExistingAnswer C sai vì gia tốc của hệ a = g(m1-m2)/(m1+m2) < g. Đáp án A đúng vì hai vật nối bằng dây không dãn nên có cùng độ lớn gia tốc, lực căng dây T = 2m1m2g/(m1+m2) luôn nằm giữa P2 và P1.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-21",
+          "label": "Câu 21",
+          "text": "[Bài 4a: Kéo hai vật m1, m2 trên mặt ngang với lực theo phương ngang]: Hai vật m1 và m2 được nối với nhau bằng một sợi dây nhẹ không co dãn, cùng trượt trên mặt phẳng ngang dưới tác dụng của lực kéo F đặt vào vật phía trước. Tính chất động học của hai vật là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hai vật chuyển động cùng vận tốc và cùng độ lớn gia tốc; lực căng sợi dây nối ở hai đầu dây có độ lớn bằng nhau."
+            },
+            {
+              "key": "B",
+              "text": "Vật phía trước chuyển động với gia tốc lớn hơn vật phía sau vì chịu lực kéo trực tiếp."
+            },
+            {
+              "key": "C",
+              "text": "Lực căng sợi dây nối hai vật bằng đúng độ lớn của lực kéo F."
+            },
+            {
+              "key": "D",
+              "text": "Nếu mặt ngang không có ma sát thì lực căng dây nối giữa hai vật bằng không."
+            }
+          ],
+          "answer": "A",
+          "standard": "Động lực học hệ vật",
+          "explanation": "Vì dây không dãn và nối hai vật, chúng chuyển động như một hệ thống với cùng vận tốc và gia tốc. Lực căng dây tại hai đầu dây nối (theo định luật III Newton) có độ lớn bằng nhau.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-22",
+          "label": "Câu 22",
+          "text": "[Bài 4b: Kéo hai vật m1, m2 trên mặt ngang với lực lệch phương ngang góc α]: Khi kéo hệ hai vật m1, m2 nối dây trên mặt ngang có ma sát bằng lực kéo F hợp với phương ngang góc α hướng lên đặt vào vật thứ nhất, lực kéo F làm giảm áp lực đè lên mặt sàn của vật nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Làm giảm đồng đều áp lực của cả hai vật xuống mặt sàn."
+            },
+            {
+              "key": "B",
+              "text": "Chỉ làm giảm áp lực của vật phía sau còn vật phía trước không đổi."
+            },
+            {
+              "key": "C",
+              "text": "Không làm thay đổi áp lực của bất kỳ vật nào xuống mặt sàn."
+            },
+            {
+              "key": "D",
+              "text": "Chỉ làm giảm áp lực xuống mặt sàn của vật thứ nhất (vật chịu trực tiếp lực kéo xiên), còn áp lực của vật thứ hai vẫn bằng trọng lượng của nó (vì dây nối nằm ngang). Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 5 of 11 CHƯƠNG III: ĐỘNG LỰC HỌC HỆ CHẤT ĐIỂM – ĐỘNG LỰC HỌC VẬT RẮN (CÂU 23 – CÂU 37)"
+            }
+          ],
+          "answer": "D",
+          "standard": "Phân tích lực tác dụng",
+          "explanation": "Lực kéo F chỉ đặt vào vật thứ nhất, nên chỉ thành phần lực của F làm thay đổi phản lực N của vật thứ nhất. Vật thứ hai chỉ chịu tác dụng của trọng lực và lực căng dây nằm ngang, không chịu ảnh hưởng trực tiếp từ thành phần thẳng đứng của F.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-23",
+          "label": "Câu 23",
+          "text": "[Xác định tọa độ khối tâm G của hệ chất điểm trong hệ tọa độ Descartes]: Nhận định nào sau đây là đúng về vị trí và tính chất của khối tâm G của một hệ chất điểm hay một vật rắn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khối tâm G luôn nằm lệch về phía các chất điểm có khối lượng lớn hơn; đối với vật đồng chất có tâm đối xứng thì khối tâm trùng với tâm đối xứng (và có thể nằm ngoài phần vật chất như chiếc nhẫn)."
+            },
+            {
+              "key": "B",
+              "text": "Khối tâm G luôn là trung bình cộng tọa độ hình học, không phụ thuộc vào khối lượng của các chất điểm."
+            },
+            {
+              "key": "C",
+              "text": "Khối tâm G bắt buộc phải nằm bên trong phần vật chất đặc của vật thể."
+            },
+            {
+              "key": "D",
+              "text": "Nếu hệ cô lập chịu nội lực tương tác rất mạnh thì khối tâm G của hệ sẽ tự dịch chuyển có gia tốc."
+            }
+          ],
+          "answer": "A",
+          "standard": "Định nghĩa khối tâm",
+          "explanation": "Khối tâm G được xác định bởi công thức r_G = (Σm_i*r_i) / Σm_i. Nó phụ thuộc vào phân bố khối lượng. Đối với vật đối xứng, G trùng tâm đối xứng và không nhất thiết phải nằm trong phần vật chất (ví dụ: hình vành khăn).",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-24",
+          "label": "Câu 24",
+          "text": "[Va chạm xuyên tâm: va chạm mềm và va chạm đàn hồi]: Khi xét bài toán hai vật nhỏ va chạm xuyên tâm trong một hệ cô lập, điểm khác biệt cơ bản giữa va chạm mềm và va chạm đàn hồi là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trong va chạm mềm chỉ bảo toàn động năng; trong va chạm đàn hồi chỉ bảo toàn động lượng."
+            },
+            {
+              "key": "B",
+              "text": "Cả hai loại va chạm đều bảo toàn tổng động lượng của hệ, nhưng va chạm mềm làm hai vật dính vào nhau (động năng giảm do chuyển hóa thành nhiệt/biến dạng), còn va chạm đàn hồi bảo toàn cả động năng."
+            },
+            {
+              "key": "C",
+              "text": "Va chạm đàn hồi chỉ bảo toàn động lượng khi hai vật có khối lượng bằng nhau."
+            },
+            {
+              "key": "D",
+              "text": "Sau va chạm mềm, hai vật luôn bật ngược trở lại với vận tốc lớn hơn lúc đầu."
+            }
+          ],
+          "answer": "B",
+          "standard": "Định luật bảo toàn trong va chạm",
+          "explanation": "Trong mọi va chạm (hệ cô lập), động lượng luôn được bảo toàn. Điểm khác biệt là va chạm đàn hồi bảo toàn thêm động năng, còn va chạm mềm (vật dính vào nhau) có động năng bị hao hụt do biến dạng hoặc nhiệt.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-25",
+          "label": "Câu 25",
+          "text": "[Nhận ra chuyển động tịnh tiến, quay qua hiện tượng thực tế]: Trong các chuyển động thực tế dưới đây, chuyển động nào là chuyển động tịnh tiến của vật rắn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cánh quạt trần đang quay đều khi bật công tắc."
+            },
+            {
+              "key": "B",
+              "text": "Kim đồng hồ đang chạy trên mặt số."
+            },
+            {
+              "key": "C",
+              "text": "Cabin của chiếc đu quay khổng lồ (vòng quay Mặt Trời) khi đu quay đang vận hành (sàn cabin luôn giữ phương nằm ngang)."
+            },
+            {
+              "key": "D",
+              "text": "Bánh xe đạp đang lăn trên đường thẳng."
+            }
+          ],
+          "answer": "C",
+          "standard": "Định nghĩa chuyển động tịnh tiến",
+          "explanation": "Chuyển động tịnh tiến là chuyển động mà đường nối hai điểm bất kỳ của vật luôn song song với chính nó. Trong trường hợp cabin đu quay, vì sàn luôn giữ phương nằm ngang, mọi điểm trên cabin đều vạch ra các quỹ đạo giống hệt nhau (đường tròn) và đoạn thẳng nối hai điểm bất kỳ luôn song song với vị trí ban đầu, thỏa mãn điều kiện tịnh tiến.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-26",
+          "label": "Câu 26",
+          "text": "[Tính mômen quán tính của hệ chất điểm theo CT định nghĩa]: Về mặt vật lý, mômen quán tính I của một vật rắn hay hệ chất điểm đối với một trục quay đặc trưng cho điều gì và phụ thuộc vào yếu tố nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đặc trưng cho mức quán tính trong chuyển động tịnh tiến, chỉ phụ thuộc vào tổng khối lượng của vật."
+            },
+            {
+              "key": "B",
+              "text": "Đặc trưng cho tốc độ quay nhanh hay chậm của vật quanh trục quay."
+            },
+            {
+              "key": "C",
+              "text": "Đặc trưng cho mức quán tính trong chuyển động quay; phụ thuộc không chỉ vào khối lượng mà còn phụ thuộc rất mạnh vào sự phân bố khối lượng (bình phương khoảng cách tới trục quay)."
+            },
+            {
+              "key": "D",
+              "text": "Mômen quán tính của một vật là hằng số duy nhất, không thay đổi khi ta đổi sang trục quay khác."
+            }
+          ],
+          "answer": "C",
+          "standard": "Định nghĩa mômen quán tính",
+          "explanation": "Mômen quán tính I = Σ(mi * ri^2) đặc trưng cho mức quán tính của vật trong chuyển động quay. Nó phụ thuộc vào khối lượng và cách phân bố khối lượng đó so với trục quay (bình phương khoảng cách ri tới trục).",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-27",
+          "label": "Câu 27",
+          "text": "[Mômen quán tính qua G: thanh AB, đĩa tròn đặc – trụ tròn đặc]: So sánh mômen quán tính đối với trục đối xứng qua khối tâm G của hai vật đồng chất có cùng khối lượng m và cùng bán kính R là đĩa tròn đặc và trụ tròn đặc (chiều cao h), ta có kết luận nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trụ tròn đặc có mômen quán tính lớn gấp đôi đĩa tròn đặc vì có thêm chiều cao h."
+            },
+            {
+              "key": "B",
+              "text": "Hai vật có mômen quán tính hoàn toàn bằng nhau, vì sự phân bố khối lượng theo khoảng cách vuông góc tới trục đối xứng là như nhau (không phụ thuộc chiều cao trục)."
+            },
+            {
+              "key": "C",
+              "text": "Đĩa tròn đặc có mômen quán tính lớn hơn vì khối lượng tập trung trên một mặt phẳng mỏng."
+            },
+            {
+              "key": "D",
+              "text": "Cả hai vật đều có mômen quán tính bằng với thanh thẳng dài R quay quanh tâm. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 6 of 11"
+            }
+          ],
+          "answer": "B",
+          "standard": "Công thức mômen quán tính",
+          "explanation": "Đối với đĩa tròn đặc (I = 1/2 * m * R^2) và trụ tròn đặc (I = 1/2 * m * R^2), mômen quán tính chỉ phụ thuộc vào khối lượng m và bán kính R. Chiều cao h không ảnh hưởng vì các phần tử khối lượng được phân bố theo bán kính R đối với trục đối xứng.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-28",
+          "label": "Câu 28",
+          "text": "[Mômen quán tính qua G: vành tròn – trụ rỗng, vành khăn]: Cho một đĩa tròn đặc và một vành tròn mỏng (trụ rỗng) có cùng khối lượng m và cùng bán kính ngoài R quay quanh trục đối xứng qua tâm G. Vật nào có mômen quán tính lớn hơn và vì sao?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đĩa tròn đặc lớn hơn vì bên trong đĩa chứa đầy vật chất."
+            },
+            {
+              "key": "B",
+              "text": "Hai vật có mômen quán tính bằng nhau vì có cùng khối lượng và bán kính."
+            },
+            {
+              "key": "C",
+              "text": "Mômen quán tính của vành tròn bằng một nửa mômen quán tính của đĩa tròn đặc."
+            },
+            {
+              "key": "D",
+              "text": "Vành tròn mỏng (trụ rỗng) có mômen quán tính lớn gấp đôi đĩa tròn đặc, vì toàn bộ khối lượng của vành tập trung ở rìa ngoài xa trục quay nhất."
+            }
+          ],
+          "answer": "D",
+          "standard": "So sánh mômen quán tính",
+          "explanation": "Mômen quán tính của đĩa đặc là I = 1/2 * m * R^2, trong khi vành tròn mỏng là I = m * R^2. Vành tròn có I lớn gấp đôi vì toàn bộ khối lượng tập trung ở khoảng cách R so với trục, trong khi đĩa đặc có khối lượng phân bố từ 0 đến R.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-29",
+          "label": "Câu 29",
+          "text": "[Mômen quán tính qua G: khối cầu đặc, khối cầu rỗng]: Tương tự, nếu có một khối cầu đặc và một khối cầu rỗng thành mỏng có cùng khối lượng m và cùng bán kính R quay quanh trục đi qua tâm G thì:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khối cầu rỗng có mômen quán tính lớn hơn khối cầu đặc, vì toàn bộ khối lượng của cầu rỗng nằm ở lớp vỏ ngoài cùng cách xa tâm quay nhất."
+            },
+            {
+              "key": "B",
+              "text": "Khối cầu đặc có mômen quán tính lớn hơn khối cầu rỗng."
+            },
+            {
+              "key": "C",
+              "text": "Hai khối cầu có mômen quán tính bằng nhau."
+            },
+            {
+              "key": "D",
+              "text": "Khối cầu rỗng có mômen quán tính bằng không vì bên trong rỗng."
+            }
+          ],
+          "answer": "A",
+          "standard": "So sánh mômen quán tính",
+          "explanation": "Khối cầu đặc có I = 2/5 * m * R^2, khối cầu rỗng thành mỏng có I = 2/3 * m * R^2. Vì 2/3 > 2/5, khối cầu rỗng có mômen quán tính lớn hơn do khối lượng tập trung xa tâm quay hơn.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-30",
+          "label": "Câu 30",
+          "text": "[Mômen quán tính qua G: khối hộp chữ nhật – khối hình lập phương]: Đối với một khối hộp chữ nhật đồng chất có ba kích thước khác nhau (dài > rộng > dày), mômen quán tính đối với trục đi qua khối tâm G sẽ đạt giá trị lớn nhất khi trục quay song song với cạnh nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Song song với cạnh dài nhất (vì khi đó hai cạnh còn lại ngắn nhất)."
+            },
+            {
+              "key": "B",
+              "text": "Song song với cạnh ngắn nhất (cạnh dày), vì khi đó phần lớn khối lượng trải rộng ra hai chiều dài và rộng ở xa trục quay nhất."
+            },
+            {
+              "key": "C",
+              "text": "Mômen quán tính đối với ba trục qua tâm G của khối hộp chữ nhật luôn bằng nhau."
+            },
+            {
+              "key": "D",
+              "text": "Chỉ phụ thuộc vào chiều dài của chính cạnh song song với trục quay."
+            }
+          ],
+          "answer": "B",
+          "standard": "Phân bố khối lượng và mômen quán tính",
+          "explanation": "Mômen quán tính đối với một trục tỉ lệ với bình phương khoảng cách từ các phần tử khối lượng đến trục. Khi trục quay song song với cạnh ngắn nhất (cạnh dày), các phần tử khối lượng còn lại (dài và rộng) sẽ nằm xa trục quay nhất, làm cho I đạt giá trị lớn nhất.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-31",
+          "label": "Câu 31",
+          "text": "[Tính mômen quán tính quay quanh trục không đi qua khối tâm G]: Theo định lý dời trục song song (Huygens– Steiner), khi dời trục quay ra khỏi khối tâm G đến một trục mới song song với trục qua G thì mômen quán tính của vật rắn thay đổi như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Luôn giảm đi một lượng tỉ lệ thuận với khoảng cách giữa hai trục."
+            },
+            {
+              "key": "B",
+              "text": "Không thay đổi vì khối lượng và hình dạng của vật rắn giữ nguyên."
+            },
+            {
+              "key": "C",
+              "text": "Luôn tăng lên một lượng bằng tích khối lượng vật với bình phương khoảng cách giữa hai trục (do đó trục qua khối tâm G luôn cho mômen quán tính nhỏ nhất trong họ các trục song song)."
+            },
+            {
+              "key": "D",
+              "text": "Có thể tăng hoặc giảm tùy theo vật quay cùng chiều hay ngược chiều kim đồng hồ. → →"
+            }
+          ],
+          "answer": "C",
+          "standard": "Định lý Huygens-Steiner",
+          "explanation": "Định lý Huygens-Steiner phát biểu: I = IG + m * d^2, trong đó IG là mômen quán tính qua khối tâm, m là khối lượng, d là khoảng cách giữa hai trục. Do m * d^2 luôn dương, I luôn tăng khi dời trục ra xa khối tâm.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-32",
+          "label": "Câu 32",
+          "text": "[Phương trình cơ bản động lực học vật rắn quay M= I ]β : Trong chuyển động quay của vật rắn quanh một trục cố định, đại lượng nào đóng vai trò tương tự như lực và đại lượng nào đóng vai trò tương tự như khối lượng trong Định luật II Newton?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mômen ngoại lực đối với trục quay đóng vai trò như lực; còn mômen quán tính đối với trục quay đóng vai trò như khối lượng (mức quán tính)."
+            },
+            {
+              "key": "B",
+              "text": "Gia tốc góc đóng vai trò như lực; còn vận tốc góc đóng vai trò như khối lượng."
+            },
+            {
+              "key": "C",
+              "text": "Động năng quay đóng vai trò như lực; còn bán kính vật rắn đóng vai trò như khối lượng."
+            },
+            {
+              "key": "D",
+              "text": "Áp lực lên ổ trục đóng vai trò như lực; còn góc quay đóng vai trò như khối lượng. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 7 of 11"
+            }
+          ],
+          "answer": "A",
+          "standard": "Phương trình cơ bản động lực học vật rắn quay",
+          "explanation": "Phương trình M = I * β tương ứng với F = m * a. Trong đó, mômen ngoại lực (M) đóng vai trò như lực (F), mômen quán tính (I) đóng vai trò như khối lượng (m), và gia tốc góc (β) đóng vai trò như gia tốc (a).",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-33",
+          "label": "Câu 33",
+          "text": "[Bài 1: Kéo xuyên tâm các vật rắn lăn không trượt trên mặt ngang]: Khi kéo xuyên tâm (lực ngang đi qua khối tâm G) một vật rắn tròn đặt trên mặt ngang có ma sát để vật vừa tịnh tiến vừa lăn không trượt về phía trước, lực ma sát nghỉ tại điểm tiếp xúc với mặt sàn hướng về phía nào và có tác dụng gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hướng về phía trước (cùng chiều lực kéo) để đẩy vật tiến nhanh hơn."
+            },
+            {
+              "key": "B",
+              "text": "Hướng về phía sau (ngược chiều lực kéo); lực này vừa cản trở chuyển động tịnh tiến, vừa tạo ra mômen lực làm vật quay lăn không trượt về phía trước."
+            },
+            {
+              "key": "C",
+              "text": "Bằng không vì vật lăn không trượt nên không cần đến ma sát."
+            },
+            {
+              "key": "D",
+              "text": "Hướng thẳng đứng lên trên để nâng đỡ trọng lượng của vật."
+            }
+          ],
+          "answer": "B",
+          "standard": "Động lực học vật rắn lăn không trượt",
+          "explanation": "Khi kéo xuyên tâm, lực kéo F không tạo mômen đối với khối tâm G. Để vật lăn không trượt, cần có mômen lực làm vật quay. Lực ma sát nghỉ tại điểm tiếp xúc hướng về phía sau tạo ra mômen quay ngược chiều kim đồng hồ (nếu vật lăn sang phải), giúp vật lăn không trượt và đồng thời cản trở chuyển động tịnh tiến.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-34",
+          "label": "Câu 34",
+          "text": "[Bài 1 mở rộng: So sánh đĩa tròn, trụ tròn, quả cầu đặc, quả cầu rỗng]: Nếu cùng tác dụng một lực kéo ngang xuyên tâm F như nhau lên bốn vật rắn có cùng khối lượng m và cùng bán kính R: quả cầu đặc, đĩa tròn đặc, quả cầu rỗng, vành tròn mỏng đặt trên mặt ngang lăn không trượt, vật nào sẽ có gia tốc tịnh tiến lớn nhất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quả cầu đặc (vì có mômen quán tính nhỏ nhất nên tốn ít năng lượng cho chuyển động quay nhất, phần lớn tác dụng dồn vào tịnh tiến)."
+            },
+            {
+              "key": "B",
+              "text": "Vành tròn mỏng (vì có mômen quán tính lớn nhất nên lăn khỏe nhất)."
+            },
+            {
+              "key": "C",
+              "text": "Cả bốn vật đều có gia tốc tịnh tiến bằng nhau vì có cùng khối lượng m và chịu cùng lực F."
+            },
+            {
+              "key": "D",
+              "text": "Quả cầu rỗng vì bên trong rỗng nên nhẹ hơn khi lăn."
+            }
+          ],
+          "answer": "A",
+          "standard": "Gia tốc tịnh tiến vật lăn: a = F / (m + I/R^2)",
+          "explanation": "Gia tốc tịnh tiến được tính bằng a = F / (m + I/R^2). Để a lớn nhất, mẫu số (m + I/R^2) phải nhỏ nhất, tức là mômen quán tính I phải nhỏ nhất. Trong các vật cùng khối lượng và bán kính, quả cầu đặc có I nhỏ nhất (I = 2/5 mR^2), do đó gia tốc tịnh tiến là lớn nhất.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-35",
+          "label": "Câu 35",
+          "text": "[Bài 2: Tác dụng lực theo phương tiếp tuyến đỉnh trên của vật rắn]: So sánh hai trường hợp cùng kéo một trụ tròn đặc trên mặt ngang lăn không trượt bằng cùng một lực ngang F: trường hợp 1 kéo xuyên tâm (Bài 1) và trường hợp 2 kéo tiếp tuyến ở đỉnh cao nhất (Bài 2), nhận xét nào sau đây là đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kéo xuyên tâm tạo ra gia tốc lớn gấp đôi so với kéo tiếp tuyến ở đỉnh trên."
+            },
+            {
+              "key": "B",
+              "text": "Hai cách kéo cho gia tốc hoàn toàn giống nhau vì lực kéo đều nằm ngang."
+            },
+            {
+              "key": "C",
+              "text": "Kéo tiếp tuyến ở đỉnh trên tạo ra gia tốc lớn gấp đôi so với kéo xuyên tâm (và khi kéo tiếp tuyến ở đỉnh trên, lực ma sát nghỉ lại hướng về phía trước cùng chiều lực kéo)."
+            },
+            {
+              "key": "D",
+              "text": "Khi kéo tiếp tuyến ở đỉnh trên, vật chỉ quay tại chỗ chứ không thể chuyển động tịnh tiến."
+            }
+          ],
+          "answer": "C",
+          "standard": "So sánh kéo xuyên tâm và kéo tiếp tuyến đỉnh",
+          "explanation": "Khi kéo xuyên tâm, a1 = F / (m + I/R^2) = F / (1.5m) = 2F/3m. Khi kéo tiếp tuyến ở đỉnh, phương trình chuyển động cho a2 = (F + Fms)/m và mômen cho (F - Fms)R = I*alpha. Với điều kiện lăn không trượt a = alpha*R, ta tính được a2 = 4F/3m. Vậy a2 = 2*a1.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655659-36",
+          "label": "Câu 36",
+          "text": "[Bài 3: Quấn dây quanh đĩa tròn/trụ tròn, giữ đầu dây cố định và thả tự do]: Quấn sợi dây quanh một đĩa tròn đặc (như con quay yo-yo), giữ đầu dây cố định rồi thả cho đĩa rơi tự do xuống dưới. So với một vật rơi tự do thông thường, gia tốc rơi xuống của tâm đĩa sẽ như thế nào và vì sao?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhỏ hơn gia tốc trọng trường g (chỉ bằng 2/3 g), vì lực căng dây hướng lên làm giảm hợp lực kéo xuống đồng thời tạo mômen làm đĩa quay (một phần thế năng chuyển thành động năng quay)."
+            },
+            {
+              "key": "B",
+              "text": "Bằng đúng gia tốc trọng trường g vì đĩa đang rơi tự do trong trọng trường."
+            },
+            {
+              "key": "C",
+              "text": "Lớn hơn gia tốc trọng trường g vì đĩa vừa rơi vừa tự xoay tít làm tăng tốc độ."
+            },
+            {
+              "key": "D",
+              "text": "Bằng không vì lực căng dây luôn cân bằng hoàn toàn với trọng lực của đĩa."
+            }
+          ],
+          "answer": "A",
+          "standard": "Chuyển động của vật rắn có dây quấn",
+          "explanation": "Khi đĩa rơi, trọng lực kéo xuống và lực căng dây T kéo lên. Phương trình: mg - T = ma và TR = I*alpha. Với I = 1/2 mR^2 và a = alpha*R, ta có T = 1/2 ma. Thay vào phương trình đầu: mg - 1/2 ma = ma => a = 2/3 g. Gia tốc nhỏ hơn g vì một phần thế năng chuyển thành động năng quay.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-37",
+          "label": "Câu 37",
+          "text": "[Bài 4: Thả tự do hai vật m1, m2 qua ròng rọc có khối lượng m]: Trong bài toán thả tự do hai vật m1 > m2 nối dây qua ròng rọc dạng đĩa tròn/trụ tròn có khối lượng m đáng kể (dây không trượt trên ròng rọc), điều gì khác biệt so với trường hợp ròng rọc nhẹ không khối lượng (Chương II)? Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 8 of 11",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gia tốc của hệ tăng lên nhờ có thêm khối lượng của ròng rọc hỗ trợ quay."
+            },
+            {
+              "key": "B",
+              "text": "Lực căng dây ở hai nhánh vẫn bằng nhau như khi ròng rọc không khối lượng."
+            },
+            {
+              "key": "C",
+              "text": "Khối lượng của ròng rọc không ảnh hưởng gì tới gia tốc chuyển động của hai vật."
+            },
+            {
+              "key": "D",
+              "text": "Lực căng dây ở hai nhánh không còn bằng nhau (nhánh nối vật nặng m1 có lực căng lớn hơn để tạo mômen làm ròng rọc quay), và gia tốc của hệ nhỏ hơn so với khi ròng rọc nhẹ. CHƯƠNG IV + V: NGUYÊN LÝ I VÀ II NHIỆT ĐỘNG HỌC (CÂU 38 – CÂU 48)"
+            }
+          ],
+          "answer": "D",
+          "standard": "Động lực học hệ vật có ròng rọc khối lượng đáng kể",
+          "explanation": "Khi ròng rọc có khối lượng, nó có mômen quán tính. Để ròng rọc quay, lực căng dây ở hai nhánh phải khác nhau (T1 - T2 = I*alpha/R). Điều này làm giảm gia tốc của hệ so với trường hợp ròng rọc lý tưởng (không khối lượng) vì một phần lực kéo phải dùng để thắng mômen quán tính của ròng rọc.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-38",
+          "label": "Câu 38",
+          "text": "[Đặc điểm nội năng U, nhiệt lượng Q, công A trong Nguyên lý I]: Theo Nguyên lý I nhiệt động lực học, phát biểu nào sau đây là đúng về nội năng U, công A và nhiệt lượng Q của một khối khí lý tưởng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nội năng U là hàm trạng thái, chỉ phụ thuộc vào nhiệt độ tuyệt đối T (không phụ thuộc thể tích hay áp suất); còn công A và nhiệt lượng Q là hàm quá trình, phụ thuộc vào cách thức biến đổi."
+            },
+            {
+              "key": "B",
+              "text": "Công A và nhiệt lượng Q cũng là các hàm trạng thái chỉ phụ thuộc điểm đầu và điểm cuối."
+            },
+            {
+              "key": "C",
+              "text": "Nội năng của khí lý tưởng phụ thuộc chủ yếu vào thế năng tương tác giữa các phân tử khí."
+            },
+            {
+              "key": "D",
+              "text": "Nếu một khối khí không trao đổi nhiệt với bên ngoài thì nội năng của nó chắc chắn không thay đổi."
+            }
+          ],
+          "answer": "A",
+          "standard": "Nguyên lý I nhiệt động lực học",
+          "explanation": "Nội năng U là hàm trạng thái (phụ thuộc T đối với khí lý tưởng). Công A và nhiệt lượng Q là các hàm quá trình, giá trị của chúng phụ thuộc vào con đường biến đổi từ trạng thái này sang trạng thái khác.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-39",
+          "label": "Câu 39",
+          "text": "[Quá trình đẳng tích: p, V, T, t, A, Q, ΔU, ΔS]: Khi đun nóng một lượng khí lý tưởng trong bình kín có thể tích không đổi (quá trình đẳng tích), khẳng định nào sau đây là đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khí không sinh công và không nhận công (A = 0); toàn bộ nhiệt lượng khí nhận vào dùng để làm tăng nội năng (tăng nhiệt độ) và entropy của khí tăng lên."
+            },
+            {
+              "key": "B",
+              "text": "Áp suất của khí giảm tỉ lệ nghịch với nhiệt độ tuyệt đối."
+            },
+            {
+              "key": "C",
+              "text": "Khí sinh ra một công rất lớn đẩy nắp bình nên nội năng không đổi."
+            },
+            {
+              "key": "D",
+              "text": "Entropy của khí luôn bằng không trong suốt quá trình đun nóng đẳng tích."
+            }
+          ],
+          "answer": "A",
+          "standard": "Quá trình đẳng tích (V = const)",
+          "explanation": "Trong quá trình đẳng tích, độ dời dV = 0 nên công A = p*dV = 0. Theo Nguyên lý I: dU = dQ + dA, vì dA = 0 nên dU = dQ. Nhiệt lượng cung cấp làm tăng nội năng (tăng T) và do đó entropy S tăng.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-40",
+          "label": "Câu 40",
+          "text": "[Quá trình đẳng áp: p, V, T, t, A, Q, ΔU, ΔS]: Khi làm nóng một khối khí lý tưởng cho dãn nở đẳng áp (áp suất không đổi), nhiệt lượng Q mà khí nhận được sẽ chuyển hóa như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Toàn bộ nhiệt lượng Q chuyển hết thành công đẩy pít-tông, nội năng không đổi."
+            },
+            {
+              "key": "B",
+              "text": "Một phần nhiệt lượng Q dùng để làm tăng nội năng (tăng nhiệt độ của khí), phần còn lại biến thành công mà khí sinh ra khi dãn nở; vì thế nhiệt dung mol đẳng áp luôn lớn hơn nhiệt dung mol đẳng tích."
+            },
+            {
+              "key": "C",
+              "text": "Toàn bộ nhiệt lượng Q dùng để tăng nội năng, khí không sinh công vì áp suất giữ nguyên."
+            },
+            {
+              "key": "D",
+              "text": "Khi dãn nở đẳng áp thì nhiệt độ tuyệt đối của khối khí giảm đi."
+            }
+          ],
+          "answer": "B",
+          "standard": "Quá trình đẳng áp (p = const)",
+          "explanation": "Trong quá trình đẳng áp, nhiệt lượng cung cấp Q = ΔU + A. Một phần nhiệt lượng làm tăng nội năng (tăng nhiệt độ), phần còn lại chuyển thành công sinh ra do khí dãn nở. Vì nhiệt dung đẳng áp Cp bao gồm cả phần năng lượng để sinh công, nên Cp luôn lớn hơn Cv.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-41",
+          "label": "Câu 41",
+          "text": "[Quá trình đẳng nhiệt: p, V, T, t, A, Q, ΔU, ΔS]: Trong quá trình đẳng nhiệt của một lượng khí lý tưởng xác định, nhận xét nào sau đây là đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khi nén khí đẳng nhiệt, áp suất tăng lên nên nội năng của khí cũng tăng lên."
+            },
+            {
+              "key": "B",
+              "text": "Khi dãn khí đẳng nhiệt, entropy của khối khí giảm đi do mật độ phân tử thưa hơn."
+            },
+            {
+              "key": "C",
+              "text": "Nội năng của khí hoàn toàn không đổi (ΔU = 0); nếu khí dãn nở sinh công thì nó phải nhận một nhiệt lượng đúng bằng công sinh ra, đồng thời entropy của khí tăng lên."
+            },
+            {
+              "key": "D",
+              "text": "Áp suất và thể tích của khí tỉ lệ thuận với nhau trong suốt quá trình. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 9 of 11"
+            }
+          ],
+          "answer": "C",
+          "standard": "Nguyên lý I Nhiệt động lực học",
+          "explanation": "Đối với khí lý tưởng, nội năng U chỉ phụ thuộc vào nhiệt độ T. Trong quá trình đẳng nhiệt (T không đổi), ΔU = 0. Theo định luật I (Q = ΔU + A), nếu khí dãn nở (A > 0) thì Q = A (khí nhận nhiệt). Entropy S của khí lý tưởng tăng khi thể tích tăng (ΔS = nRln(V2/V1) > 0).",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-42",
+          "label": "Câu 42",
+          "text": "[Quá trình đoạn nhiệt: p, V, T, t, A, Q, ΔU, ΔS]: Khi một khối khí lý tưởng dãn nở đoạn nhiệt thuận nghịch (cách nhiệt hoàn toàn với môi trường bên ngoài), các thông số của khí biến đổi như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Không trao đổi nhiệt (Q = 0); khí sinh công bằng chính nguồn nội năng của mình nên nhiệt độ giảm xuống, áp suất giảm nhanh hơn đẳng nhiệt và biến thiên entropy bằng không (ΔS = 0)."
+            },
+            {
+              "key": "B",
+              "text": "Nhiệt độ của khí giữ nguyên không đổi vì không có nhiệt truyền ra ngoài."
+            },
+            {
+              "key": "C",
+              "text": "Khi dãn nở đoạn nhiệt thì nhiệt độ của khí tăng vọt lên rất cao."
+            },
+            {
+              "key": "D",
+              "text": "Entropy của khí tăng rất mạnh trong quá trình đoạn nhiệt thuận nghịch."
+            }
+          ],
+          "answer": "A",
+          "standard": "Quá trình đoạn nhiệt",
+          "explanation": "Quá trình đoạn nhiệt thuận nghịch có Q = 0 và ΔS = 0 (đẳng entropy). Theo định luật I, Q = ΔU + A => 0 = ΔU + A => A = -ΔU. Khi khí dãn nở (A > 0), nội năng ΔU giảm, dẫn đến nhiệt độ giảm. Áp suất giảm nhanh hơn quá trình đẳng nhiệt do có thêm sự giảm nhiệt độ.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-43",
+          "label": "Câu 43",
+          "text": "[Ý nghĩa vật lý và tính chất của hàm Entropy ΔS]: Về mặt vật lý, đại lượng entropy S đặc trưng cho tính chất gì và có đặc điểm biến thiên như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Entropy là hàm quá trình, giá trị biến thiên phụ thuộc vào đường đi giữa hai trạng thái."
+            },
+            {
+              "key": "B",
+              "text": "Entropy là hàm trạng thái đặc trưng cho mức độ hỗn loạn của hệ; trong một hệ cô lập, entropy chỉ có thể không đổi (quá trình thuận nghịch) hoặc tăng lên (quá trình không thuận nghịch), không bao giờ giảm."
+            },
+            {
+              "key": "C",
+              "text": "Entropy luôn giảm dần về bằng không trong mọi quá trình tự nhiên xảy ra ở hệ cô lập."
+            },
+            {
+              "key": "D",
+              "text": "Entropy chỉ tồn tại đối với chất rắn kết tinh, không xác định được cho chất khí."
+            }
+          ],
+          "answer": "B",
+          "standard": "Nguyên lý II Nhiệt động lực học",
+          "explanation": "Entropy là hàm trạng thái đo lường mức độ hỗn loạn của hệ. Theo Nguyên lý II, trong hệ cô lập, entropy của các quá trình tự nhiên (không thuận nghịch) luôn tăng, và không đổi trong quá trình thuận nghịch (ΔS ≥ 0).",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-44",
+          "label": "Câu 44",
+          "text": "[Động cơ nhiệt: nguyên tắc hoạt động với Q1, A', Q2']: Trong một chu trình hoạt động của động cơ nhiệt, mối quan hệ về năng lượng giữa nhiệt lượng Q1 nhận từ nguồn nóng, công có ích A' sinh ra và nhiệt lượng Q2' nhả cho nguồn lạnh là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sau một chu trình khép kín, độ biến thiên nội năng bằng không nên phần nhiệt nhận từ nguồn nóng được chia thành hai phần: một phần biến thành công có ích A', phần còn lại bắt buộc phải nhả cho nguồn lạnh Q2'."
+            },
+            {
+              "key": "B",
+              "text": "Động cơ nhiệt có thể biến toàn bộ nhiệt lượng nhận từ nguồn nóng thành công cơ học mà không cần nhả nhiệt cho nguồn lạnh."
+            },
+            {
+              "key": "C",
+              "text": "Nhiệt lượng nhả cho nguồn lạnh bao giờ cũng lớn hơn nhiệt lượng nhận từ nguồn nóng."
+            },
+            {
+              "key": "D",
+              "text": "Động cơ nhiệt chỉ cần tiếp xúc với một nguồn nhiệt duy nhất là có thể hoạt động liên tục theo chu trình."
+            }
+          ],
+          "answer": "A",
+          "standard": "Nguyên lý II Nhiệt động lực học",
+          "explanation": "Theo định luật bảo toàn năng lượng cho một chu trình (ΔU = 0), nhiệt lượng nhận vào Q1 phải bằng tổng công sinh ra A' và nhiệt lượng nhả ra Q2'. Không thể biến toàn bộ Q1 thành công (vi phạm Nguyên lý II).",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-45",
+          "label": "Câu 45",
+          "text": "[Động cơ nhiệt: ý nghĩa của hiệu suất η]: Hiệu suất nhiệt η của một động cơ nhiệt biểu thị tỉ số nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tỉ số giữa nhiệt lượng nhả cho nguồn lạnh và nhiệt lượng nhận từ nguồn nóng."
+            },
+            {
+              "key": "B",
+              "text": "Tỉ số giữa nhiệt lượng nhận từ nguồn nóng và công có ích sinh ra."
+            },
+            {
+              "key": "C",
+              "text": "Tỉ số giữa phần công cơ học có ích mà động cơ sinh ra so với tổng nhiệt lượng mà động cơ đã nhận vào từ nguồn nóng."
+            },
+            {
+              "key": "D",
+              "text": "Tỉ số giữa công có ích sinh ra và nhiệt lượng tỏa ra nguồn lạnh."
+            }
+          ],
+          "answer": "C",
+          "standard": "Hiệu suất động cơ nhiệt",
+          "explanation": "Hiệu suất nhiệt η được định nghĩa là tỉ số giữa công có ích (A') thu được và nhiệt lượng (Q1) cung cấp từ nguồn nóng: η = A'/Q1.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-46",
+          "label": "Câu 46",
+          "text": "[Chu trình Carnot: cấu tạo và hiệu suất ηC]: Một chu trình Carnot thuận nghịch gồm những quá trình nào và hiệu suất của động cơ Carnot phụ thuộc vào yếu tố gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gồm hai quá trình đẳng tích và hai quá trình đẳng áp; hiệu suất phụ thuộc vào bản chất chất khí sử dụng."
+            },
+            {
+              "key": "B",
+              "text": "Gồm một quá trình đẳng nhiệt và ba quá trình đoạn nhiệt; hiệu suất luôn bằng 100%."
+            },
+            {
+              "key": "C",
+              "text": "Gồm hai quá trình đẳng áp và hai quá trình đoạn nhiệt; hiệu suất chỉ phụ thuộc vào thể tích xi-lanh."
+            },
+            {
+              "key": "D",
+              "text": "Gồm hai quá trình đẳng nhiệt và hai quá trình đoạn nhiệt xen kẽ nhau; hiệu suất chỉ phụ thuộc vào nhiệt độ tuyệt đối của nguồn nóng và nguồn lạnh, không phụ thuộc chất tác nhân. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 10 of 11"
+            }
+          ],
+          "answer": "D",
+          "standard": "Chu trình Carnot",
+          "explanation": "Chu trình Carnot gồm 4 giai đoạn: 2 quá trình đẳng nhiệt (nhận nhiệt và nhả nhiệt) và 2 quá trình đoạn nhiệt. Hiệu suất Carnot η = 1 - T2/T1 chỉ phụ thuộc vào nhiệt độ của hai nguồn nhiệt.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-47",
+          "label": "Câu 47",
+          "text": "[Định lý Carnot: so sánh hiệu suất động cơ thực η và Carnot ηC]: Theo Định lý Carnot (hệ quả của Nguyên lý II nhiệt động lực học), khi hoạt động giữa cùng hai nguồn nhiệt có nhiệt độ xác định thì hiệu suất của các động cơ nhiệt thỏa mãn điều kiện nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Động cơ thực tế không thuận nghịch có thể đạt hiệu suất cao hơn động cơ Carnot nếu dùng nhiên liệu tốt."
+            },
+            {
+              "key": "B",
+              "text": "Mọi động cơ thuận nghịch chạy giữa hai nguồn nhiệt đó đều có hiệu suất bằng nhau (bằng hiệu suất Carnot), còn mọi động cơ không thuận nghịch thực tế luôn có hiệu suất nhỏ hơn hiệu suất Carnot."
+            },
+            {
+              "key": "C",
+              "text": "Động cơ Carnot thuận nghịch có hiệu suất bằng 100% khi nguồn nóng có nhiệt độ đủ cao."
+            },
+            {
+              "key": "D",
+              "text": "Hiệu suất động cơ Carnot luôn nhỏ hơn hiệu suất của động cơ hơi nước thông thường."
+            }
+          ],
+          "answer": "B",
+          "standard": "Định lý Carnot",
+          "explanation": "Định lý Carnot khẳng định hiệu suất của mọi động cơ thuận nghịch hoạt động giữa hai nguồn nhiệt là như nhau và là tối đa. Mọi động cơ không thuận nghịch thực tế đều có hiệu suất nhỏ hơn hiệu suất Carnot.",
+          "solvedByAI": true
+        },
+        {
+          "id": "q-1796832655660-48",
+          "label": "Câu 48",
+          "text": "[Đơn vị và quy ước nhiệt độ t (°C) và T (K) trong Nhiệt động lực học]: Khi tính toán các thông số nhiệt động học và hiệu suất động cơ nhiệt theo các công thức của Chương IV + V, lưu ý quan trọng nhất về đơn vị nhiệt độ là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mọi đại lượng nhiệt độ T trong phương trình trạng thái, nội năng, entropy và hiệu suất Carnot đều bắt buộc phải đổi sang nhiệt độ tuyệt đối Kelvin (K) bằng cách lấy độ Celsius (°C) cộng thêm 273."
+            },
+            {
+              "key": "B",
+              "text": "Có thể thay trực tiếp nhiệt độ độ C (°C) vào công thức tính hiệu suất Carnot mà kết quả vẫn không đổi."
+            },
+            {
+              "key": "C",
+              "text": "Chỉ cần đổi sang độ Kelvin (K) khi tính độ biến thiên nhiệt độ ΔT, còn khi tính tỉ số nhiệt độ thì dùng độ C (°C)."
+            },
+            {
+              "key": "D",
+              "text": "Muốn đổi từ độ Celsius (°C) sang độ Kelvin (K) thì lấy độ Celsius trừ đi 273."
+            }
+          ],
+          "answer": "A",
+          "standard": "Thang nhiệt độ tuyệt đối",
+          "explanation": "Trong các công thức nhiệt động lực học (như phương trình trạng thái khí lý tưởng, hiệu suất Carnot), nhiệt độ phải được tính theo thang Kelvin (T = t + 273,15) để đảm bảo tính đúng đắn về mặt vật lý.",
+          "solvedByAI": true
+        }
+      ]
+    }
+  ]
 }
