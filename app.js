@@ -50,7 +50,15 @@
       editingExamId: null,
       questions: [],
       isSolving: false,
-      lastPdfFile: null
+      lastPdfFile: null,
+      filter: 'all',
+      compact: false
+    },
+
+    // UI Preferences
+    ui: {
+      autoNext: localStorage.getItem('ederzota_auto_next') === '1',
+      fontScaleIdx: Math.min(3, Math.max(0, parseInt(localStorage.getItem('ederzota_font_idx') || '1', 10) || 1))
     }
   };
 
@@ -408,6 +416,79 @@
     }
 
     window.scrollTo({ top: 0, behavior: 'instant' });
+    setTimeout(updateScrollDock, 60);
+  }
+
+  // =========================================================================
+  // Floating Quick-Scroll Dock & Exam Comfort Controls
+  // =========================================================================
+  const FONT_SCALES = [
+    { cls: 'font-sm', label: '90%' },
+    { cls: '', label: '100%' },
+    { cls: 'font-lg', label: '115%' },
+    { cls: 'font-xl', label: '130%' }
+  ];
+
+  function applyExamFontScale() {
+    const container = $('questionsContainer');
+    const resetBtn = $('fontResetBtn');
+    const scale = FONT_SCALES[state.ui.fontScaleIdx] || FONT_SCALES[1];
+    if (container) {
+      container.classList.remove('font-sm', 'font-lg', 'font-xl');
+      if (scale.cls) container.classList.add(scale.cls);
+    }
+    if (resetBtn) {
+      resetBtn.textContent = scale.label;
+    }
+    localStorage.setItem('ederzota_font_idx', String(state.ui.fontScaleIdx));
+  }
+
+  function updateScrollDock() {
+    const dock = $('scrollDock');
+    if (!dock) return;
+
+    const docEl = document.documentElement;
+    const maxScroll = Math.max(0, docEl.scrollHeight - window.innerHeight);
+    const isLongPage = maxScroll > 200;
+
+    dock.classList.toggle('hidden', !isLongPage);
+    if (!isLongPage) return;
+
+    const pct = maxScroll > 0 ? Math.min(100, Math.max(0, Math.round((window.scrollY / maxScroll) * 100))) : 0;
+    $('scrollDockPct').textContent = `${pct}%`;
+
+    const isTakingExam = state.activeView === 'exam' && state.session.mode === 'taking';
+    $('jumpNextUnansweredBtn').classList.toggle('hidden', !isTakingExam);
+  }
+
+  function jumpToNextUnansweredQuestion() {
+    const qs = state.session.questions || [];
+    if (!qs.length) return;
+
+    // Find first unanswered question below current viewport top, otherwise wrap to first unanswered
+    let firstUnanswered = null;
+    let nextBelow = null;
+
+    for (const q of qs) {
+      if (state.session.answers[q.id]) continue;
+      if (!firstUnanswered) firstUnanswered = q;
+      const el = document.getElementById(`qcard-${q.id}`);
+      if (el && el.getBoundingClientRect().top > 110) {
+        nextBelow = q;
+        break;
+      }
+    }
+
+    const targetQ = nextBelow || firstUnanswered;
+    if (!targetQ) {
+      showToast('Tuyệt vời! Bạn đã chọn đáp án cho tất cả các câu hỏi.', 'fa-solid fa-circle-check');
+      return;
+    }
+
+    const card = document.getElementById(`qcard-${targetQ.id}`);
+    if (card) {
+      card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   }
 
   // =========================================================================
@@ -776,6 +857,9 @@
     }
 
     $('toggleAllExplanations').checked = s.showExplanations;
+    $('autoNextWrap').classList.toggle('hidden', !isTaking);
+    $('autoNextQuestionCheck').checked = state.ui.autoNext;
+    applyExamFontScale();
 
     // Update filter pills visibility
     document.querySelectorAll('#reviewFilterPills .filter-pill').forEach((btn) => {
@@ -792,6 +876,7 @@
     updateExamProgressUI();
     renderQuestionsList();
     renderPalette();
+    setTimeout(updateScrollDock, 60);
   }
 
   function renderQuestionsList() {
@@ -1230,6 +1315,8 @@
     state.editor.editingExamId = null;
     state.editor.questions = [];
     state.editor.lastPdfFile = null;
+    state.editor.filter = 'all';
+    state.editor.compact = false;
     $('editorHeading').textContent = 'Tạo đề thi mới từ File Word (.docx), PDF (.pdf) & Gemini AI';
     $('saveExamBtnText').textContent = 'Lưu & Xuất bản đề thi';
     $('edExamTitle').value = '';
@@ -1294,19 +1381,58 @@
     }
 
     const listEl = $('editorQuestionsList');
+    const toolsBar = $('editorToolsBar');
+    const stickyCount = $('editorStickyCount');
+    if (stickyCount) {
+      stickyCount.textContent = `${total} câu hỏi (${total - missingAns} có đáp án)`;
+    }
+    if (toolsBar) {
+      toolsBar.classList.toggle('hidden', total === 0);
+      document.querySelectorAll('#editorFilterPills .filter-pill').forEach((p) => {
+        p.classList.toggle('active', p.dataset.edFilter === state.editor.filter);
+      });
+      const compactBtn = $('editorToggleCompactBtn');
+      if (compactBtn) {
+        compactBtn.innerHTML = state.editor.compact
+          ? `<i class="fa-solid fa-expand"></i><span>Mở rộng tất cả</span>`
+          : `<i class="fa-solid fa-compress"></i><span>Thu gọn danh sách</span>`;
+      }
+    }
+
     if (total === 0) {
       listEl.innerHTML = `
         <div class="empty-state" style="border:1px dashed var(--border-strong);border-radius:14px;">
           <i class="fa-regular fa-file-lines"></i>
           <h4>Chưa có câu hỏi để xem trước</h4>
-          <p>Tải lên file Word (.docx) ở Bước 2 hoặc bấm "Tải đề mẫu .docx" để trải nghiệm ngay.</p>
+          <p>Tải lên file Word (.docx) hoặc PDF (.pdf) ở Bước 2, hoặc tải đề mẫu để trải nghiệm ngay.</p>
         </div>`;
+      setTimeout(updateScrollDock, 60);
       return;
     }
 
-    listEl.innerHTML = qs
-      .map((q, idx) => {
+    const filteredEntries = qs
+      .map((q, idx) => ({ q, idx }))
+      .filter(({ q }) => {
+        if (state.editor.filter === 'missing') return !q.answer;
+        if (state.editor.filter === 'answered') return Boolean(q.answer);
+        return true;
+      });
+
+    if (!filteredEntries.length) {
+      listEl.innerHTML = `
+        <div class="empty-state" style="border:1px dashed var(--border-strong);border-radius:14px;">
+          <i class="fa-solid fa-filter"></i>
+          <h4>Không có câu hỏi nào thuộc bộ lọc này</h4>
+          <p>Chọn "Tất cả" để xem toàn bộ danh sách câu hỏi.</p>
+        </div>`;
+      setTimeout(updateScrollDock, 60);
+      return;
+    }
+
+    listEl.innerHTML = filteredEntries
+      .map(({ q, idx }) => {
         const missingCls = !q.answer ? 'missing-answer' : '';
+        const compactCls = state.editor.compact ? 'compact' : '';
         const statusBadge = q.answer
           ? `<span class="badge badge-green"><i class="fa-solid fa-check"></i> Đáp án đúng: ${escapeHtml(q.answer)}</span>`
           : `<span class="badge badge-amber"><i class="fa-solid fa-circle-exclamation"></i> Chưa có đáp án</span>`;
@@ -1333,7 +1459,7 @@
           .join('');
 
         return `
-          <div class="ed-q-card ${missingCls}" data-ed-index="${idx}">
+          <div class="ed-q-card ${missingCls} ${compactCls}" data-ed-index="${idx}">
             <div class="ed-q-head">
               <div class="ed-q-title-row">
                 <span class="question-label">${escapeHtml(q.label || `Câu ${idx + 1}`)}</span>
@@ -1351,7 +1477,7 @@
             </div>
 
             <div class="form-group">
-              <textarea rows="2" data-ed-field="${idx}:text" placeholder="Nhập nội dung câu hỏi...">${escapeHtml(q.text)}</textarea>
+              <textarea rows="${state.editor.compact ? '1' : '2'}" data-ed-field="${idx}:text" placeholder="Nhập nội dung câu hỏi...">${escapeHtml(q.text)}</textarea>
             </div>
 
             <div class="ed-q-options-grid">${optsHtml}</div>
@@ -1369,6 +1495,8 @@
           </div>`;
       })
       .join('');
+
+    setTimeout(updateScrollDock, 60);
   }
 
   async function handlePdfVisionExtraction(file) {
@@ -1906,10 +2034,23 @@
       if (optBtn && state.session.mode === 'taking') {
         const qId = optBtn.dataset.qId;
         const optKey = optBtn.dataset.optKey;
+        const wasUnanswered = !state.session.answers[qId];
         state.session.answers[qId] = optKey;
         updateExamProgressUI();
         renderQuestionsList();
         renderPalette();
+
+        // Auto-scroll gently to next question when enabled (and not instant-check mode)
+        if (state.ui.autoNext && !state.session.instantCheck && wasUnanswered) {
+          const curIdx = state.session.questions.findIndex((item) => item.id === qId);
+          const nextQ = state.session.questions[curIdx + 1];
+          if (nextQ) {
+            setTimeout(() => {
+              const nextEl = document.getElementById(`qcard-${nextQ.id}`);
+              if (nextEl) nextEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 220);
+          }
+        }
         return;
       }
 
@@ -1979,6 +2120,50 @@
       state.session.showExplanations = e.target.checked;
       renderQuestionsList();
     });
+
+    // Exam Comfort Controls (Auto-Next & Font Scale)
+    $('autoNextQuestionCheck').addEventListener('change', (e) => {
+      state.ui.autoNext = e.target.checked;
+      localStorage.setItem('ederzota_auto_next', state.ui.autoNext ? '1' : '0');
+    });
+
+    $('fontDecreaseBtn').addEventListener('click', () => {
+      state.ui.fontScaleIdx = Math.max(0, state.ui.fontScaleIdx - 1);
+      applyExamFontScale();
+    });
+    $('fontResetBtn').addEventListener('click', () => {
+      state.ui.fontScaleIdx = 1;
+      applyExamFontScale();
+    });
+    $('fontIncreaseBtn').addEventListener('click', () => {
+      state.ui.fontScaleIdx = Math.min(FONT_SCALES.length - 1, state.ui.fontScaleIdx + 1);
+      applyExamFontScale();
+    });
+
+    // Long-Exam Editor Filters & Compact Toggle
+    $('editorFilterPills').addEventListener('click', (e) => {
+      const pill = e.target.closest('[data-ed-filter]');
+      if (!pill) return;
+      state.editor.filter = pill.dataset.edFilter;
+      renderEditorQuestions();
+    });
+
+    $('editorToggleCompactBtn').addEventListener('click', () => {
+      state.editor.compact = !state.editor.compact;
+      renderEditorQuestions();
+    });
+
+    // Floating Quick-Scroll Dock Events
+    $('scrollTopBtn').addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    $('scrollBottomBtn').addEventListener('click', () => {
+      window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+    });
+    $('jumpNextUnansweredBtn').addEventListener('click', jumpToNextUnansweredQuestion);
+
+    window.addEventListener('scroll', updateScrollDock, { passive: true });
+    window.addEventListener('resize', updateScrollDock, { passive: true });
 
     // Admin Login Gate
     $('adminLoginForm').addEventListener('submit', (e) => {

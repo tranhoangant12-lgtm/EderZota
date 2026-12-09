@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="styles.css?v=20261209-cloud" />
+  <link rel="stylesheet" href="styles.css?v=20261209-ux2" />
 </head>
 <body>
   <div class="app-shell" id="appShell">
@@ -111,9 +111,9 @@
               <i class="fa-solid fa-wand-magic-sparkles"></i>
               <span id="topbarAiBadgeText">Gemini AI</span>
             </button>
-            <button type="button" class="btn btn-outline btn-sm" id="topbarAdminBtn">
-              <i class="fa-solid fa-shield-halved"></i>
-              <span>Admin</span>
+            <button type="button" class="btn btn-primary btn-sm" id="topbarAdminBtn">
+              <i class="fa-solid fa-plus"></i>
+              <span>Tạo đề / Admin</span>
             </button>
             <button type="button" class="btn btn-primary btn-sm hidden" id="topbarSubmitBtn">
               <i class="fa-solid fa-paper-plane"></i>
@@ -316,6 +316,24 @@
                     <p class="sheet-subtitle" id="sheetSubtitle">Chọn 01 đáp án đúng nhất cho mỗi câu hỏi dưới đây.</p>
                   </div>
                   <div class="sheet-code-box" id="sheetCodeBox">Mã đề 135</div>
+                </div>
+                <div class="sheet-ux-bar" id="sheetUxBar">
+                  <div class="sheet-ux-left">
+                    <label class="checkbox-label compact-toggle" id="autoNextWrap">
+                      <input type="checkbox" id="autoNextQuestionCheck" />
+                      <span>Tự cuộn sang câu tiếp theo khi chọn</span>
+                    </label>
+                  </div>
+                  <div class="sheet-ux-right">
+                    <span class="ux-label">Cỡ chữ:</span>
+                    <button type="button" class="btn btn-outline btn-xs" id="fontDecreaseBtn" title="Thu nhỏ chữ">
+                      <i class="fa-solid fa-minus"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline btn-xs" id="fontResetBtn" title="Cỡ chữ mặc định">100%</button>
+                    <button type="button" class="btn btn-outline btn-xs" id="fontIncreaseBtn" title="Phóng to chữ">
+                      <i class="fa-solid fa-plus"></i>
+                    </button>
+                  </div>
                 </div>
               </div>
               <div class="questions-container" id="questionsContainer"></div>
@@ -737,19 +755,37 @@
                     </div>
                   </div>
 
+                  <!-- Long-Exam Editor Toolbar (Filter + Collapse/Expand) -->
+                  <div class="editor-tools-bar hidden" id="editorToolsBar">
+                    <div class="filter-pills" id="editorFilterPills">
+                      <button type="button" class="filter-pill active" data-ed-filter="all">Tất cả</button>
+                      <button type="button" class="filter-pill" data-ed-filter="missing">Thiếu đáp án</button>
+                      <button type="button" class="filter-pill" data-ed-filter="answered">Đã có đáp án</button>
+                    </div>
+                    <div class="action-group">
+                      <button type="button" class="btn btn-outline btn-xs" id="editorToggleCompactBtn">
+                        <i class="fa-solid fa-compress"></i>
+                        <span>Thu gọn danh sách</span>
+                      </button>
+                    </div>
+                  </div>
+
                   <!-- Editable Question Cards -->
                   <div class="editor-questions-list" id="editorQuestionsList"></div>
                 </div>
 
                 <!-- Sticky Save Bar -->
-                <div class="editor-footer-bar">
+                <div class="editor-footer-bar sticky-editor-bar">
                   <div class="form-error hidden" id="editorFormError"></div>
-                  <div class="editor-footer-actions">
-                    <button type="button" class="btn btn-ghost" id="editorCancelBtn">Hủy bỏ</button>
-                    <button type="button" class="btn btn-primary btn-lg" id="saveExamBtn">
-                      <i class="fa-solid fa-floppy-disk"></i>
-                      <span id="saveExamBtnText">Lưu &amp; Xuất bản đề thi</span>
-                    </button>
+                  <div class="editor-footer-row">
+                    <span class="editor-sticky-count" id="editorStickyCount">0 câu hỏi</span>
+                    <div class="editor-footer-actions">
+                      <button type="button" class="btn btn-ghost" id="editorCancelBtn">Hủy bỏ</button>
+                      <button type="button" class="btn btn-primary btn-lg" id="saveExamBtn">
+                        <i class="fa-solid fa-floppy-disk"></i>
+                        <span id="saveExamBtnText">Lưu &amp; Xuất bản đề thi</span>
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1100,6 +1136,20 @@
     </div>
   </div>
 
+  <!-- Floating Quick-Scroll Dock (Top / Next Unanswered / Bottom for Long Exams) -->
+  <div class="scroll-dock hidden" id="scrollDock" aria-label="Điều hướng nhanh đầu và cuối trang">
+    <button type="button" class="scroll-dock-btn" id="scrollTopBtn" title="Lên đầu trang ngay" aria-label="Lên đầu trang ngay">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <button type="button" class="scroll-dock-btn accent hidden" id="jumpNextUnansweredBtn" title="Nhảy tới câu chưa làm tiếp theo" aria-label="Nhảy tới câu chưa làm tiếp theo">
+      <i class="fa-solid fa-forward-step"></i>
+    </button>
+    <span class="scroll-dock-pct" id="scrollDockPct" title="Vị trí cuộn trang">0%</span>
+    <button type="button" class="scroll-dock-btn" id="scrollBottomBtn" title="Xuống cuối trang ngay" aria-label="Xuống cuối trang ngay">
+      <i class="fa-solid fa-arrow-down"></i>
+    </button>
+  </div>
+
   <!-- Toast Notification -->
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
 
@@ -1109,10 +1159,10 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
   <!-- EderZota Application Scripts -->
-  <script src="data.js?v=20261209-cloud"></script>
-  <script src="cloud-sync.js?v=20261209-cloud"></script>
-  <script src="docx-parser.js?v=20261209-cloud"></script>
-  <script src="gemini-ai.js?v=20261209-cloud"></script>
-  <script src="app.js?v=20261209-cloud"></script>
+  <script src="data.js?v=20261209-ux"></script>
+  <script src="cloud-sync.js?v=20261209-ux"></script>
+  <script src="docx-parser.js?v=20261209-ux"></script>
+  <script src="gemini-ai.js?v=20261209-ux"></script>
+  <script src="app.js?v=20261209-ux"></script>
 </body>
 </html>
