@@ -324,24 +324,31 @@
   // AI Status Indicators & Navigation
   // =========================================================================
   function updateAiStatusIndicators() {
-    const configured = window.EderZotaAI.isConfigured();
-    const model = window.EderZotaAI.getModel();
+    const status = window.EderZotaAI.getDisplayStatus
+      ? window.EderZotaAI.getDisplayStatus()
+      : {
+          configured: window.EderZotaAI.isConfigured(),
+          sidebarText: window.EderZotaAI.isConfigured()
+            ? `AI: Sẵn sàng (${window.EderZotaAI.getModel()})`
+            : 'AI: Chưa cài API Key',
+          topbarText: window.EderZotaAI.isConfigured() ? 'AI: Sẵn sàng' : 'Cài đặt AI'
+        };
 
     const sideBox = $('sidebarAiStatus');
     const sideText = $('sidebarAiStatusText');
     const topBtn = $('topbarAiBadge');
     const topText = $('topbarAiBadgeText');
 
-    if (configured) {
+    if (status.configured) {
       sideBox.classList.add('connected');
-      sideText.textContent = `Gemini AI: Sẵn sàng (${model})`;
+      sideText.textContent = status.sidebarText;
       topBtn.classList.add('ready');
-      topText.textContent = 'Gemini AI: Sẵn sàng';
+      topText.textContent = status.topbarText;
     } else {
       sideBox.classList.remove('connected');
-      sideText.textContent = 'Gemini AI: Chưa cài API Key';
+      sideText.textContent = status.sidebarText;
       topBtn.classList.remove('ready');
-      topText.textContent = 'Cài đặt Gemini AI';
+      topText.textContent = status.topbarText;
     }
 
     const histBadge = $('navHistoryCount');
@@ -1106,7 +1113,12 @@
       }
 
       renderExamSession();
-      showToast(`Gemini AI đã giải xong ${q.label || 'câu hỏi'} (Đáp án: ${q.answer})`, 'fa-solid fa-wand-magic-sparkles');
+      updateAiStatusIndicators();
+      const modelTag = solved.modelName ? ` · ${solved.modelName}` : '';
+      showToast(
+        `AI đã giải xong ${q.label || 'câu hỏi'} (Đáp án: ${q.answer}${modelTag})`,
+        'fa-solid fa-wand-magic-sparkles'
+      );
     } catch (err) {
       showToast(err.message || 'Lỗi gọi Gemini AI', 'fa-solid fa-triangle-exclamation');
       triggerBtn.disabled = false;
@@ -1127,7 +1139,7 @@
     btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>Đang nhờ Gemini AI giải đề...</span>`;
 
     try {
-      const { updatedCount } = await window.EderZotaAI.solveQuestions(state.session.questions, {
+      const { updatedCount, usedModels } = await window.EderZotaAI.solveQuestions(state.session.questions, {
         subject: state.session.exam.subject || 'Tổng hợp',
         mode: 'missing',
         onProgress: (p) => {
@@ -1151,7 +1163,9 @@
       }
 
       renderExamSession();
-      showToast(`Gemini AI đã giải và cập nhật ${updatedCount} câu hỏi!`, 'fa-solid fa-wand-magic-sparkles');
+      updateAiStatusIndicators();
+      const modelInfo = usedModels && usedModels.length ? ` (${usedModels.join(', ')})` : '';
+      showToast(`AI đã giải và cập nhật ${updatedCount} câu hỏi${modelInfo}!`, 'fa-solid fa-wand-magic-sparkles');
     } catch (err) {
       showToast(err.message || 'Không thể giải bằng Gemini AI', 'fa-solid fa-triangle-exclamation');
     } finally {
@@ -1295,13 +1309,15 @@
     btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Đang giải...`;
 
     try {
-      const { updatedCount } = await window.EderZotaAI.solveQuestions(exam.questions, {
+      const { updatedCount, usedModels } = await window.EderZotaAI.solveQuestions(exam.questions, {
         subject: exam.subject || 'Tổng hợp',
         mode: 'missing'
       });
       saveExams();
       renderAdminExamsTab();
-      showToast(`Gemini AI đã giải xong ${updatedCount} câu cho "${exam.title}"!`, 'fa-solid fa-wand-magic-sparkles');
+      updateAiStatusIndicators();
+      const modelInfo = usedModels && usedModels.length ? ` (${usedModels.join(', ')})` : '';
+      showToast(`AI đã giải xong ${updatedCount} câu cho "${exam.title}"${modelInfo}!`, 'fa-solid fa-wand-magic-sparkles');
       syncToCloud({ commitMessage: `AI giải đề: ${exam.title}`, silentIfUnconfigured: true });
     } catch (err) {
       showToast(err.message || 'Lỗi khi gọi Gemini AI', 'fa-solid fa-triangle-exclamation');
@@ -1645,7 +1661,7 @@
 
     try {
       const subject = $('edExamSubject').value.trim() || 'Tổng hợp';
-      const { updatedCount } = await window.EderZotaAI.solveQuestions(state.editor.questions, {
+      const { updatedCount, usedModels } = await window.EderZotaAI.solveQuestions(state.editor.questions, {
         subject,
         mode,
         onProgress: ({ current, total, message }) => {
@@ -1658,7 +1674,9 @@
 
       progressBar.style.width = '100%';
       progressPct.textContent = '100%';
-      showToast(`Gemini AI đã giải thành công ${updatedCount} câu hỏi!`, 'fa-solid fa-wand-magic-sparkles');
+      updateAiStatusIndicators();
+      const modelInfo = usedModels && usedModels.length ? ` (${usedModels.join(', ')})` : '';
+      showToast(`AI đã giải thành công ${updatedCount} câu hỏi${modelInfo}!`, 'fa-solid fa-wand-magic-sparkles');
     } catch (err) {
       showToast(err.message || 'Lỗi khi gọi Gemini AI', 'fa-solid fa-triangle-exclamation');
     } finally {
@@ -1690,7 +1708,9 @@
       q.explanation = solved.explanation || q.explanation;
       q.solvedByAI = true;
       renderEditorQuestions();
-      showToast(`Đã giải xong ${q.label || `Câu ${index + 1}`} — Đáp án ${q.answer}`, 'fa-solid fa-wand-magic-sparkles');
+      updateAiStatusIndicators();
+      const modelTag = solved.modelName ? ` · ${solved.modelName}` : '';
+      showToast(`Đã giải xong ${q.label || `Câu ${index + 1}`} — Đáp án ${q.answer}${modelTag}`, 'fa-solid fa-wand-magic-sparkles');
     } catch (err) {
       showToast(err.message || 'Lỗi gọi Gemini AI', 'fa-solid fa-triangle-exclamation');
       btn.disabled = false;
@@ -1879,15 +1899,64 @@
     showToast('Đã xuất tệp bảng điểm CSV!', 'fa-solid fa-file-csv');
   }
 
-  // --- ADMIN TAB 4: SETTINGS & GEMINI AI ---
+  // --- ADMIN TAB 4: SETTINGS & AI ---
+  function syncAutoModelControlUi() {
+    const autoCheck = $('aiAutoModelToggle');
+    const select = $('geminiModelSelect');
+    const hint = $('modelSelectHint');
+    if (!autoCheck || !select) return;
+
+    const isAuto = autoCheck.checked;
+    if (isAuto) {
+      select.value = window.EderZotaAI.AUTO_MODEL_ID;
+      select.disabled = true;
+      if (hint) {
+        hint.textContent =
+          'Đang bật chế độ Auto: hệ thống tự chọn model mạnh nhất phù hợp từng đề và tự chuyển dự phòng khi gặp giới hạn 429/503.';
+      }
+    } else {
+      select.disabled = false;
+      if (select.value === window.EderZotaAI.AUTO_MODEL_ID) {
+        const firstManual = window.EderZotaAI.MODELS.find((m) => m.id !== window.EderZotaAI.AUTO_MODEL_ID);
+        if (firstManual) select.value = firstManual.id;
+      }
+      if (hint) {
+        hint.textContent =
+          'Chế độ thủ công: hệ thống ưu tiên model bạn chọn và vẫn tự động dự phòng nếu model đó quá tải.';
+      }
+    }
+  }
+
   function renderAdminSettingsTab() {
     const select = $('geminiModelSelect');
-    select.innerHTML = window.EderZotaAI.MODELS.map(
-      (m) => `<option value="${escapeHtml(m.id)}">${escapeHtml(m.label)}</option>`
-    ).join('');
+    const groups = [
+      { key: 'auto', label: 'Tự động thông minh (Auto)' },
+      { key: 'gemini', label: 'Google Gemini (Free · Hỗ trợ PDF)' },
+      { key: 'groq', label: 'Groq Cloud (Free · Siêu nhanh)' },
+      { key: 'openrouter', label: 'OpenRouter (:free · Dự phòng)' }
+    ];
 
-    $('geminiApiKeyInput').value = window.EderZotaAI.getApiKey();
-    select.value = window.EderZotaAI.getModel();
+    select.innerHTML = groups
+      .map((g) => {
+        const items = window.EderZotaAI.MODELS.filter((m) => m.provider === g.key);
+        if (!items.length) return '';
+        const opts = items
+          .map((m) => `<option value="${escapeHtml(m.id)}">${escapeHtml(m.label)}</option>`)
+          .join('');
+        return `<optgroup label="${escapeHtml(g.label)}">${opts}</optgroup>`;
+      })
+      .join('');
+
+    $('geminiApiKeyInput').value = window.EderZotaAI.getProviderKey('gemini');
+    if ($('groqApiKeyInput')) $('groqApiKeyInput').value = window.EderZotaAI.getProviderKey('groq');
+    if ($('openrouterApiKeyInput')) $('openrouterApiKeyInput').value = window.EderZotaAI.getProviderKey('openrouter');
+
+    const savedModel = window.EderZotaAI.getModel();
+    select.value = savedModel;
+    if ($('aiAutoModelToggle')) {
+      $('aiAutoModelToggle').checked = savedModel === window.EderZotaAI.AUTO_MODEL_ID;
+      syncAutoModelControlUi();
+    }
     $('geminiTestStatus').classList.add('hidden');
 
     if (window.EderZotaCloud) {
@@ -2452,59 +2521,117 @@
     $('exportCsvBtn').addEventListener('click', exportResultsToCsv);
 
     // Admin Tab 4: Settings
-    $('toggleApiKeyVisBtn').addEventListener('click', () => {
-      const inp = $('geminiApiKeyInput');
-      const icon = $('toggleApiKeyVisBtn').querySelector('i');
-      if (inp.type === 'password') {
-        inp.type = 'text';
-        icon.className = 'fa-regular fa-eye-slash';
-      } else {
-        inp.type = 'password';
-        icon.className = 'fa-regular fa-eye';
+    function bindPasswordToggle(btnId, inputId) {
+      const btn = $(btnId);
+      const inp = $(inputId);
+      if (!btn || !inp) return;
+      btn.addEventListener('click', () => {
+        const icon = btn.querySelector('i');
+        if (inp.type === 'password') {
+          inp.type = 'text';
+          if (icon) icon.className = 'fa-regular fa-eye-slash';
+        } else {
+          inp.type = 'password';
+          if (icon) icon.className = 'fa-regular fa-eye';
+        }
+      });
+    }
+
+    bindPasswordToggle('toggleApiKeyVisBtn', 'geminiApiKeyInput');
+    bindPasswordToggle('toggleGroqKeyVisBtn', 'groqApiKeyInput');
+    bindPasswordToggle('toggleOpenRouterKeyVisBtn', 'openrouterApiKeyInput');
+
+    if ($('aiAutoModelToggle')) {
+      $('aiAutoModelToggle').addEventListener('change', () => {
+        syncAutoModelControlUi();
+      });
+    }
+
+    $('geminiModelSelect').addEventListener('change', () => {
+      if ($('aiAutoModelToggle')) {
+        $('aiAutoModelToggle').checked = $('geminiModelSelect').value === window.EderZotaAI.AUTO_MODEL_ID;
+        syncAutoModelControlUi();
       }
     });
 
+    function collectSettingsKeys() {
+      return {
+        gemini: ($('geminiApiKeyInput')?.value || '').trim(),
+        groq: ($('groqApiKeyInput')?.value || '').trim(),
+        openrouter: ($('openrouterApiKeyInput')?.value || '').trim()
+      };
+    }
+
+    function resolveSelectedSettingsModel() {
+      if ($('aiAutoModelToggle')?.checked) {
+        return window.EderZotaAI.AUTO_MODEL_ID;
+      }
+      return $('geminiModelSelect').value || window.EderZotaAI.AUTO_MODEL_ID;
+    }
+
     $('geminiSettingsForm').addEventListener('submit', (e) => {
       e.preventDefault();
-      window.EderZotaAI.setApiKey($('geminiApiKeyInput').value);
-      window.EderZotaAI.setModel($('geminiModelSelect').value);
+      const keys = collectSettingsKeys();
+      window.EderZotaAI.setProviderKey('gemini', keys.gemini);
+      window.EderZotaAI.setProviderKey('groq', keys.groq);
+      window.EderZotaAI.setProviderKey('openrouter', keys.openrouter);
+      window.EderZotaAI.setModel(resolveSelectedSettingsModel());
       updateAiStatusIndicators();
-      showToast('Đã lưu cấu hình Google Gemini AI trên trình duyệt!', 'fa-solid fa-circle-check');
+      const modeText = window.EderZotaAI.isAutoMode() ? 'Chế độ Auto chọn model' : 'Cấu hình AI';
+      showToast(`Đã lưu ${modeText} trên trình duyệt!`, 'fa-solid fa-circle-check');
     });
 
     $('clearGeminiKeyBtn').addEventListener('click', () => {
-      window.EderZotaAI.setApiKey('');
+      window.EderZotaAI.setProviderKey('gemini', '');
+      window.EderZotaAI.setProviderKey('groq', '');
+      window.EderZotaAI.setProviderKey('openrouter', '');
       $('geminiApiKeyInput').value = '';
+      if ($('groqApiKeyInput')) $('groqApiKeyInput').value = '';
+      if ($('openrouterApiKeyInput')) $('openrouterApiKeyInput').value = '';
       $('geminiTestStatus').classList.add('hidden');
       updateAiStatusIndicators();
-      showToast('Đã xóa Gemini API Key khỏi trình duyệt.', 'fa-regular fa-trash-can');
+      showToast('Đã xóa toàn bộ API Key khỏi trình duyệt.', 'fa-regular fa-trash-can');
     });
 
     $('testGeminiBtn').addEventListener('click', async () => {
-      const key = $('geminiApiKeyInput').value.trim();
-      const model = $('geminiModelSelect').value;
+      const keys = collectSettingsKeys();
+      const model = resolveSelectedSettingsModel();
       const statusEl = $('geminiTestStatus');
       const btn = $('testGeminiBtn');
 
-      if (!key) {
+      const hasAnyKey = Object.values(keys).some((k) => k.length >= 10);
+      if (!hasAnyKey) {
         statusEl.className = 'settings-status err';
-        statusEl.innerHTML = `<i class="fa-solid fa-triangle-exclamation"></i> Vui lòng dán Gemini API Key vào ô phía trên trước.`;
+        statusEl.innerHTML = `<i class="fa-solid fa-triangle-exclamation"></i> Vui lòng dán ít nhất 1 API Key miễn phí (Gemini, Groq hoặc OpenRouter) trước.`;
         statusEl.classList.remove('hidden');
         return;
       }
 
       btn.disabled = true;
       statusEl.className = 'settings-status';
-      statusEl.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Đang kiểm tra kết nối tới ${escapeHtml(model)}...`;
+      statusEl.innerHTML =
+        model === window.EderZotaAI.AUTO_MODEL_ID
+          ? `<i class="fa-solid fa-spinner fa-spin"></i> Đang tự động kiểm tra và chọn model miễn phí tốt nhất...`
+          : `<i class="fa-solid fa-spinner fa-spin"></i> Đang kiểm tra kết nối tới ${escapeHtml(model)}...`;
       statusEl.classList.remove('hidden');
 
       try {
-        await window.EderZotaAI.testConnection(key, model);
-        window.EderZotaAI.setApiKey(key);
+        const res = await window.EderZotaAI.testConnection(keys, model);
+        window.EderZotaAI.setProviderKey('gemini', keys.gemini);
+        window.EderZotaAI.setProviderKey('groq', keys.groq);
+        window.EderZotaAI.setProviderKey('openrouter', keys.openrouter);
         window.EderZotaAI.setModel(model);
         updateAiStatusIndicators();
+        const pickedName = res?.usedModel?.shortName || model;
+        const activeProvs = window.EderZotaAI
+          .getConfiguredProviders(keys)
+          .map((p) => window.EderZotaAI.PROVIDERS[p].shortName)
+          .join(', ');
         statusEl.className = 'settings-status ok';
-        statusEl.innerHTML = `<i class="fa-solid fa-circle-check"></i> Kết nối thành công với model <strong>${escapeHtml(model)}</strong>! Khóa API đã được lưu tự động.`;
+        statusEl.innerHTML =
+          model === window.EderZotaAI.AUTO_MODEL_ID
+            ? `<i class="fa-solid fa-circle-check"></i> Auto chọn thành công: <strong>${escapeHtml(pickedName)}</strong> (Đã sẵn sàng: ${escapeHtml(activeProvs)}). Cấu hình đã được lưu tự động!`
+            : `<i class="fa-solid fa-circle-check"></i> Kết nối thành công với model <strong>${escapeHtml(pickedName)}</strong>! Khóa API đã được lưu tự động.`;
       } catch (err) {
         statusEl.className = 'settings-status err';
         statusEl.innerHTML = `<i class="fa-solid fa-circle-xmark"></i> ${escapeHtml(err.message)}`;

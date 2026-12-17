@@ -873,16 +873,40 @@
               <div class="card admin-section-card">
                   <div class="card-head-row">
                     <div>
-                      <h3><i class="fa-solid fa-wand-magic-sparkles text-blue"></i> Cấu hình Google Gemini API</h3>
+                      <h3><i class="fa-solid fa-wand-magic-sparkles text-blue"></i> Cấu hình AI Giải bài (Auto Model &amp; Free API)</h3>
                       <p class="card-sub">
-                        Khóa API chỉ lưu cục bộ trong <code>localStorage</code> trên trình duyệt của bạn, hoàn toàn không đưa lên GitHub.
+                        Chỉ cần nhập ít nhất <strong>1 API Key miễn phí</strong> (Gemini, Groq hoặc OpenRouter). Khóa chỉ lưu trong <code>localStorage</code> trình duyệt của bạn, không gửi lên GitHub.
                       </p>
                     </div>
                   </div>
 
                   <form id="geminiSettingsForm" class="settings-form">
+                    <!-- Smart Auto Model Toggle -->
+                    <div class="ai-auto-box">
+                      <label class="checkbox-label ai-auto-toggle-row">
+                        <input type="checkbox" id="aiAutoModelToggle" checked />
+                        <span>
+                          <strong>Tự động chọn model tối ưu (Auto — Khuyên dùng)</strong>
+                        </span>
+                      </label>
+                      <p class="ai-auto-desc">
+                        Hệ thống tự chọn model mạnh nhất theo môn học (Toán/Lý/Kỹ thuật ưu tiên suy luận, đề dài ưu tiên tốc độ, PDF scan tự dùng Gemini Vision) và <strong>tự động chuyển model/nhà cung cấp khác</strong> nếu gặp lỗi quá tải (429/503).
+                      </p>
+                    </div>
+
+                    <div class="form-group" id="manualModelGroup">
+                      <label for="geminiModelSelect">Chế độ / Model AI sử dụng</label>
+                      <select id="geminiModelSelect" class="select-input full-width"></select>
+                      <small class="form-hint" id="modelSelectHint">
+                        Đang bật chế độ Auto: hệ thống sẽ tự chọn model tốt nhất trong số các API Key bạn đã nhập.
+                      </small>
+                    </div>
+
                     <div class="form-group">
-                      <label for="geminiApiKeyInput">Gemini API Key</label>
+                      <label for="geminiApiKeyInput">
+                        Google Gemini API Key
+                        <span class="ai-provider-tag primary">Khuyên dùng · Hỗ trợ PDF scan</span>
+                      </label>
                       <div class="input-with-btn">
                         <input
                           type="password"
@@ -890,19 +914,61 @@
                           placeholder="AIzaSy..."
                           autocomplete="off"
                         />
-                        <button type="button" class="btn btn-ghost btn-sm" id="toggleApiKeyVisBtn" aria-label="Hiện hoặc ẩn khóa API">
+                        <button type="button" class="btn btn-ghost btn-sm" id="toggleApiKeyVisBtn" aria-label="Hiện hoặc ẩn khóa Gemini API">
                           <i class="fa-regular fa-eye"></i>
                         </button>
                       </div>
                       <small class="form-hint">
-                        Lấy API Key miễn phí tại
-                        <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>.
+                        Miễn phí tại
+                        <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>
+                        (cần có để đọc thẳng file PDF scan/ảnh).
                       </small>
                     </div>
 
                     <div class="form-group">
-                      <label for="geminiModelSelect">Model Gemini sử dụng</label>
-                      <select id="geminiModelSelect" class="select-input full-width"></select>
+                      <label for="groqApiKeyInput">
+                        Groq Cloud API Key
+                        <span class="ai-provider-tag optional">Tùy chọn · Free siêu nhanh</span>
+                      </label>
+                      <div class="input-with-btn">
+                        <input
+                          type="password"
+                          id="groqApiKeyInput"
+                          placeholder="gsk_..."
+                          autocomplete="off"
+                        />
+                        <button type="button" class="btn btn-ghost btn-sm" id="toggleGroqKeyVisBtn" aria-label="Hiện hoặc ẩn khóa Groq API">
+                          <i class="fa-regular fa-eye"></i>
+                        </button>
+                      </div>
+                      <small class="form-hint">
+                        Miễn phí tại
+                        <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">Groq Console</a>
+                        (GPT-OSS 120B, Qwen 3.8 27B — giải đề Word/Text rất nhanh &amp; suy luận tốt).
+                      </small>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="openrouterApiKeyInput">
+                        OpenRouter API Key
+                        <span class="ai-provider-tag optional">Tùy chọn · Dự phòng :free</span>
+                      </label>
+                      <div class="input-with-btn">
+                        <input
+                          type="password"
+                          id="openrouterApiKeyInput"
+                          placeholder="sk-or-v1-..."
+                          autocomplete="off"
+                        />
+                        <button type="button" class="btn btn-ghost btn-sm" id="toggleOpenRouterKeyVisBtn" aria-label="Hiện hoặc ẩn khóa OpenRouter API">
+                          <i class="fa-regular fa-eye"></i>
+                        </button>
+                      </div>
+                      <small class="form-hint">
+                        Miễn phí tại
+                        <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">OpenRouter Keys</a>
+                        (Nemotron 3 Ultra 550B, GLM 5.3, Gemma 4 — làm nguồn dự phòng khi chạm giới hạn).
+                      </small>
                     </div>
 
                     <div class="settings-status hidden" id="geminiTestStatus"></div>
@@ -918,7 +984,7 @@
                       </button>
                       <button type="button" class="btn btn-ghost" id="clearGeminiKeyBtn">
                         <i class="fa-regular fa-trash-can"></i>
-                        <span>Xóa khóa</span>
+                        <span>Xóa tất cả khóa</span>
                       </button>
                     </div>
                   </form>

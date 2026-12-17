@@ -10,6 +10,8 @@ window.EDERZOTA_STORAGE_KEYS = {
   HISTORY: 'ederzota_history_v2',
   ADMIN_PIN: 'ederzota_admin_pin_v2',
   GEMINI_KEY: 'ederzota_gemini_api_key',
+  GROQ_KEY: 'ederzota_groq_api_key',
+  OPENROUTER_KEY: 'ederzota_openrouter_api_key',
   GEMINI_MODEL: 'ederzota_gemini_model'
 };
 
