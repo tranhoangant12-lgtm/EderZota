@@ -2427,6 +2427,34 @@ code {
   text-align: center;
 }
 
+/* KaTeX Mathematical, Physics & Chemistry Typesetting */
+.question-text .katex,
+.option-text .katex,
+.explanation-body .katex,
+.badge .katex {
+  font-size: 1.08em;
+  line-height: 1.35;
+}
+
+.option-text {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 0;
+  max-width: 100%;
+}
+
+.question-text .katex-display,
+.explanation-body .katex-display {
+  margin: 10px 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+}
+
+.option-btn .katex .mfrac .frac-line {
+  border-bottom-width: 0.06em;
+}
+
 .divider {
   border: none;
   border-top: 1px solid var(--border);

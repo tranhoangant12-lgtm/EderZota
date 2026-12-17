@@ -108,111 +108,441 @@
     return `${marker}{${str}}`;
   }
 
-  /**
-   * Safe rich HTML renderer for Math, Physics, and Chemistry formulas.
-   * Converts LaTeX commands (\frac, \sqrt, Greek, arrows), _{...}/^{...}, and
-   * chemical/physics shorthand (K_P, K_C, x^2, 10^-5, Ca^2+) into crisp HTML.
-   */
-  function formatFormulaHtml(rawText) {
-    if (rawText === null || rawText === undefined) return '';
-    let html = escapeHtmlText(String(rawText));
+  const UNICODE_SUB_TO_ASCII = {
+    '₀': '0',
+    '₁': '1',
+    '₂': '2',
+    '₃': '3',
+    '₄': '4',
+    '₅': '5',
+    '₆': '6',
+    '₇': '7',
+    '₈': '8',
+    '₉': '9',
+    '₊': '+',
+    '₋': '-',
+    '₌': '=',
+    '₍': '(',
+    '₎': ')'
+  };
 
-    // Unwrap inline LaTeX delimiters $...$ and \(...\) when balanced (avoid currency like "$5")
-    html = html.replace(/\\\(([\s\S]*?)\\\)/g, '$1');
-    html = html.replace(/\$([^$\n]{1,160}?)\$/g, (match, inner) => {
-      if (/^\d+(?:[.,]\d+)?$/.test(inner.trim())) return match;
-      return inner;
+  const UNICODE_SUP_TO_ASCII = {
+    '⁰': '0',
+    '¹': '1',
+    '²': '2',
+    '³': '3',
+    '⁴': '4',
+    '⁵': '5',
+    '⁶': '6',
+    '⁷': '7',
+    '⁸': '8',
+    '₉': '9',
+    '⁹': '9',
+    '⁺': '+',
+    '⁻': '-',
+    '⁼': '=',
+    '⁽': '(',
+    '⁾': ')',
+    'ⁿ': 'n',
+    'ⁱ': 'i'
+  };
+
+  function convertUnicodeScriptsToLatex(str) {
+    let out = String(str || '');
+    // Contiguous Unicode subscript runs -> _{...}
+    out = out.replace(/[₀-₉₊₋₌₍₎]+/g, (m) => {
+      const ascii = m
+        .split('')
+        .map((c) => UNICODE_SUB_TO_ASCII[c] || c)
+        .join('');
+      return `_{${ascii}}`;
     });
+    // Contiguous Unicode superscript runs -> ^{...}
+    out = out.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱ]+/g, (m) => {
+      const ascii = m
+        .split('')
+        .map((c) => UNICODE_SUP_TO_ASCII[c] || c)
+        .join('');
+      return `^{${ascii}}`;
+    });
+    return out;
+  }
 
-    // Unwrap \text{...} / \mathrm{...} / \mathbf{...}
+  function replaceCommonSymbolsForLatex(str) {
+    return String(str || '')
+      .replace(/°/g, '^{\\circ}')
+      .replace(/⇌|⇄/g, ' \\rightleftharpoons ')
+      .replace(/⟶|→/g, ' \\rightarrow ')
+      .replace(/←/g, ' \\leftarrow ')
+      .replace(/⇒/g, ' \\Rightarrow ')
+      .replace(/⇔/g, ' \\Leftrightarrow ')
+      .replace(/×/g, ' \\times ')
+      .replace(/·/g, ' \\cdot ')
+      .replace(/÷/g, ' \\div ')
+      .replace(/±/g, ' \\pm ')
+      .replace(/≤/g, ' \\le ')
+      .replace(/≥/g, ' \\ge ')
+      .replace(/≠/g, ' \\ne ')
+      .replace(/≈/g, ' \\approx ')
+      .replace(/∞/g, ' \\infty ')
+      .replace(/Δ|∆/g, '\\Delta ')
+      .replace(/α/g, '\\alpha ')
+      .replace(/β/g, '\\beta ')
+      .replace(/γ/g, '\\gamma ')
+      .replace(/λ/g, '\\lambda ')
+      .replace(/μ/g, '\\mu ')
+      .replace(/π/g, '\\pi ')
+      .replace(/ρ/g, '\\rho ')
+      .replace(/σ/g, '\\sigma ')
+      .replace(/θ/g, '\\theta ')
+      .replace(/φ/g, '\\phi ')
+      .replace(/ω/g, '\\omega ')
+      .replace(/Ω/g, '\\Omega ')
+      .replace(/η/g, '\\eta ')
+      .replace(/√\(([^()]+)\)/g, '\\sqrt{$1}')
+      .replace(/√([A-Za-z0-9]+)/g, '\\sqrt{$1}');
+  }
+
+  /**
+   * Wrap multi-letter chemical species inside math formulas (e.g. CO_{2}, Fe_{2}O_{3}, NO, H_{2}O)
+   * with \mathrm{...} so they typeset upright per IUPAC standard.
+   */
+  function stylizeChemTokensInLatex(str) {
+    return String(str || '').replace(
+      /(?<!\\)(?<!\w)((?:(?:Fe|Ca|Cu|Mg|Mn|Na|Cl|Al|Zn|Ag|Au|Ba|Pb|Hg|Cr|Ni|Co|Si|Br|Li|Be|He|Ne|Ar|NH|OH|NO|SO|CO|PO|CH|H|O|N|C|S|P|K|I|F)(?:_\{[0-9]+\})?){1,6}(?:\^\{[0-9]*[+-]\})?)(?![A-Za-z])/g,
+      (match) => {
+        // Leave single math variables like P, K, C, S, N, F, H, O alone unless they carry subscript/charge or are multi-atom
+        if (/^[A-Z]$/.test(match)) return match;
+        if (/^(?:CO|NO|OH|NH|Fe|Ca|Cu|Mg|Mn|Na|Cl|Al|Zn|Ag|Ba|Pb|SO|PO|CH)$/.test(match)) {
+          return `\\mathrm{${match}}`;
+        }
+        if (/_\{[0-9]+\}|\^\{[0-9]*[+-]\}/.test(match) && /[A-Z]/.test(match)) {
+          return `\\mathrm{${match}}`;
+        }
+        return match;
+      }
+    );
+  }
+
+  /**
+   * Strip one pair of redundant outer parentheses from a fraction numerator/denominator
+   * ONLY if the opening '(' matches the final ')' and there is no inner '/' that needs grouping.
+   */
+  function stripRedundantOuterParens(expr) {
+    const s = expr.trim();
+    if (!s.startsWith('(') || !s.endsWith(')')) return s;
+    let depth = 0;
+    for (let i = 0; i < s.length; i++) {
+      if (s[i] === '(') depth++;
+      else if (s[i] === ')') {
+        depth--;
+        if (depth === 0 && i < s.length - 1) return s; // '(' closed before end
+      }
+    }
+    const inner = s.slice(1, -1).trim();
+    if (inner.includes('/')) return s; // keep parens for readability e.g. (P(CO)/P°)
+    return inner;
+  }
+
+  /**
+   * Convert top-level '/' divisions inside a formula segment into real stacked \dfrac{num}{den}.
+   * Examples:
+   *   "(P(CO₂)/P°)³/(P(CO)/P°)³" -> "\dfrac{(P(\mathrm{CO}_{2})/P^{\circ})^{3}}{(P(\mathrm{CO})/P^{\circ})^{3}}"
+   *   "1/2 mv^2" -> "\dfrac{1}{2} mv^2"
+   *   "(v - v_0)/t" -> "\dfrac{v - v_0}{t}"
+   */
+  function convertDivisionsToDfrac(tex) {
+    // First handle simple leading/inline numeric fractions like "1/2 mv^2" or "3/4 x"
+    let s = String(tex || '').replace(
+      /(^|[\s=+\-(])(\d{1,3})\/(\d{1,3})(?=\s*[A-Za-z\\(]|$|\s|[+\-)])/g,
+      '$1\\dfrac{$2}{$3}'
+    );
+
+    // Find a top-level '/' (outside parentheses/brackets/braces)
+    const findTopLevelSlash = (str) => {
+      let pDepth = 0;
+      let bDepth = 0;
+      let cDepth = 0;
+      for (let i = 0; i < str.length; i++) {
+        const ch = str[i];
+        if (ch === '(') pDepth++;
+        else if (ch === ')') pDepth = Math.max(0, pDepth - 1);
+        else if (ch === '[') bDepth++;
+        else if (ch === ']') bDepth = Math.max(0, bDepth - 1);
+        else if (ch === '{') cDepth++;
+        else if (ch === '}') cDepth = Math.max(0, cDepth - 1);
+        else if (ch === '/' && pDepth === 0 && bDepth === 0 && cDepth === 0) {
+          return i;
+        }
+      }
+      return -1;
+    };
+
+    const slashIdx = findTopLevelSlash(s);
+    if (slashIdx > 0 && slashIdx < s.length - 1) {
+      const left = s.slice(0, slashIdx).trim();
+      const right = s.slice(slashIdx + 1).trim();
+      if (left && right && !/[=<>]/.test(left) && !/[=<>]/.test(right)) {
+        return `\\dfrac{${stripRedundantOuterParens(left)}}{${stripRedundantOuterParens(right)}}`;
+      }
+    }
+    return s;
+  }
+
+  /**
+   * Convert a plain math/physics/chemistry formula expression into clean LaTeX for KaTeX.
+   */
+  function plainFormulaToLatex(expr, { isChemReaction = false } = {}) {
+    let s = String(expr || '').trim();
+    if (!s) return '';
+
+    s = convertUnicodeScriptsToLatex(s);
+    s = replaceCommonSymbolsForLatex(s);
+
+    // Normalize shorthand exponents like ^-5, ^2+, ^2, ^n -> ^{-5}, ^{2+}, ^{2}, ^{n}
+    s = s.replace(/\^([+-]?\d+[+-]?|[A-Za-z]|[+-])(?![A-Za-z0-9{])/g, '^{$1}');
+    // Normalize shorthand subscripts like K_P, E_đ, v_0, v_max -> K_{P}, E_{\text{đ}}, v_{0}
+    s = s.replace(/_([A-Za-z0-9đĐ]{1,4})(?![A-Za-z0-9_{])/g, (_, sub) =>
+      /[đĐ]/.test(sub) ? `_{\\text{${sub}}}` : `_{${sub}}`
+    );
+    s = s.replace(/_\{([^{}]*[đĐà-ỹÀ-Ỹ][^{}]*)\}/g, '_{\\text{$1}}');
+
+    if (isChemReaction) {
+      // Render entire chemical reaction cleanly upright (\mathrm) with arrows/plus preserved
+      const parts = s.split(/(\s*(?:\\rightleftharpoons|\\rightarrow|\\leftarrow|\+)\s*)/);
+      return parts
+        .map((part) => {
+          if (/^\s*(?:\\rightleftharpoons|\\rightarrow|\\leftarrow|\+)\s*$/.test(part)) {
+            return part;
+          }
+          const t = part.trim();
+          if (!t) return '';
+          return `\\mathrm{${t}}`;
+        })
+        .join('');
+    }
+
+    // Split on top-level comparison/equals operators so RHS/LHS convert fractions cleanly
+    const relSplit = s.split(/(\s*(?:=|\\le|\\ge|\\ne|\\approx|<|>)\s*)/);
+    const converted = relSplit
+      .map((seg) => {
+        if (/^\s*(?:=|\\le|\\ge|\\ne|\\approx|<|>)\s*$/.test(seg)) return seg;
+        const fracSeg = convertDivisionsToDfrac(seg.trim());
+        return stylizeChemTokensInLatex(fracSeg);
+      })
+      .join('');
+
+    return converted;
+  }
+
+  function renderKatexHtml(tex, displayMode = false) {
+    if (typeof window !== 'undefined' && window.katex && typeof window.katex.renderToString === 'function') {
+      try {
+        return window.katex.renderToString(tex, {
+          displayMode,
+          throwOnError: false,
+          strict: 'ignore',
+          trust: false
+        });
+      } catch (_) {
+        // fall through to fallback
+      }
+    }
+    return null;
+  }
+
+  /**
+   * Fallback HTML formatter (used when KaTeX CDN is offline)
+   */
+  function formatFormulaHtmlFallback(escapedHtml) {
+    let html = escapedHtml;
     html = html.replace(/\\(?:text|mathrm|mathbf|mathit|operatorname)\{([^{}]*)\}/g, '$1');
-
-    // Common LaTeX symbols & arrows
     const latexSymbols = [
       [/\\rightleftharpoons\b/g, '⇌'],
       [/\\leftrightarrow\b/g, '↔'],
       [/\\rightarrow\b|\\to\b/g, '→'],
       [/\\leftarrow\b/g, '←'],
-      [/\\Rightarrow\b/g, '⇒'],
-      [/\\Leftrightarrow\b/g, '⇔'],
       [/\\times\b/g, '×'],
       [/\\cdot\b/g, '·'],
-      [/\\div\b/g, '÷'],
       [/\\pm\b/g, '±'],
-      [/\\mp\b/g, '∓'],
       [/\\le\b|\\leq\b/g, '≤'],
       [/\\ge\b|\\geq\b/g, '≥'],
       [/\\ne\b|\\neq\b/g, '≠'],
       [/\\approx\b/g, '≈'],
-      [/\\equiv\b/g, '≡'],
       [/\\infty\b/g, '∞'],
-      [/\\propto\b/g, '∝'],
       [/\\circ\b/g, '°'],
-      [/\\degree\b/g, '°'],
       [/\\Delta\b/g, 'Δ'],
-      [/\\delta\b/g, 'δ'],
       [/\\alpha\b/g, 'α'],
       [/\\beta\b/g, 'β'],
       [/\\gamma\b/g, 'γ'],
-      [/\\Gamma\b/g, 'Γ'],
-      [/\\lambda\b/g, 'λ'],
-      [/\\Lambda\b/g, 'Λ'],
-      [/\\mu\b/g, 'μ'],
       [/\\pi\b/g, 'π'],
-      [/\\rho\b/g, 'ρ'],
-      [/\\sigma\b/g, 'σ'],
-      [/\\Sigma\b/g, 'Σ'],
-      [/\\theta\b/g, 'θ'],
-      [/\\phi\b|\\varphi\b/g, 'φ'],
-      [/\\Phi\b/g, 'Φ'],
       [/\\omega\b/g, 'ω'],
       [/\\Omega\b/g, 'Ω'],
-      [/\\eta\b/g, 'η'],
-      [/\\varepsilon\b|\\epsilon\b/g, 'ε'],
-      [/\\sum\b/g, '∑'],
-      [/\\int\b/g, '∫'],
-      [/\\partial\b/g, '∂'],
+      [/\\lambda\b/g, 'λ'],
+      [/\\mu\b/g, 'μ'],
+      [/\\rho\b/g, 'ρ'],
+      [/\\theta\b/g, 'θ'],
+      [/\\phi\b/g, 'φ'],
       [/\\left([(\[{|])/g, '$1'],
       [/\\right([)\]}|])/g, '$1']
     ];
     latexSymbols.forEach(([rx, rep]) => {
       html = html.replace(rx, rep);
     });
-
-    // Replace simple nested-free \frac{a}{b} with inline visual fraction
     for (let pass = 0; pass < 2; pass++) {
       html = html.replace(
         /\\d?frac\{([^{}]+)\}\{([^{}]+)\}/g,
         '<span class="math-frac"><span class="math-num">$1</span><span class="math-den">$2</span></span>'
       );
     }
-
-    // Replace \sqrt[n]{x} and \sqrt{x}
     html = html.replace(/\\sqrt\[([^\]]+)\]\{([^{}]+)\}/g, '<sup>$1</sup>√($2)');
     html = html.replace(/\\sqrt\{([^{}]+)\}/g, '√($1)');
-
-    // Degree superscript: ^\circ or ^{°} or ^°
     html = html.replace(/\^\{\s*°\s*\}|\^°/g, '°');
-
-    // Explicit braced subscripts & superscripts: _{...} and ^{...}
     html = html.replace(/_\{([^{}]{1,24})\}/g, '<sub>$1</sub>');
     html = html.replace(/\^\{([^{}]{1,24})\}/g, '<sup>$1</sup>');
-
-    // Shorthand superscripts: x^2, 10^-5, [NO]^2, (P(CO₂)/P°)^3, Ca^2+
     html = html.replace(
       /([A-Za-z0-9\)\]°Δ∆α-ωΑ-Ω₀-₉])\^([+-]?\d+[+-]?|[A-Za-z]|[+-])(?![A-Za-z0-9])/g,
       '$1<sup>$2</sup>'
     );
-
-    // Shorthand subscripts for short physics/chem identifiers (K_P, K_C, K_a, v_0, v_max, ΔG_f, E_đ)
-    // Guarded by negative lookbehind-free boundary so snake_case words like dap_an_hoa are NOT touched.
     html = html.replace(
       /(^|[\s(=+\-*/[,;:])([A-ZΔ∆α-ωΑ-Ω]|[a-z])_([A-Za-z0-9đĐ]{1,4})(?![A-Za-z0-9_])/g,
       '$1$2<sub>$3</sub>'
     );
+    return html;
+  }
 
-    // Preserve line breaks cleanly
-    html = html.replace(/\n/g, '<br />');
+  /**
+   * Safe rich KaTeX + HTML renderer for Math, Physics, and Chemistry formulas.
+   * Renders both explicit LaTeX ($...$, $$...$$, \(...\), \frac, \sqrt) and
+   * auto-detected textbook equations/chemical reactions/formulas via real KaTeX typography.
+   */
+  function formatFormulaHtml(rawText) {
+    if (rawText === null || rawText === undefined) return '';
+    let text = String(rawText);
+    const hasKatex = typeof window !== 'undefined' && window.katex && typeof window.katex.renderToString === 'function';
+
+    if (!hasKatex) {
+      let escaped = escapeHtmlText(text);
+      escaped = escaped.replace(/\\\(([\s\S]*?)\\\)/g, '$1');
+      escaped = escaped.replace(/\$([^$\n]{1,180}?)\$/g, (m, inner) =>
+        /^\d+(?:[.,]\d+)?$/.test(inner.trim()) ? m : inner
+      );
+      return formatFormulaHtmlFallback(escaped).replace(/\n/g, '<br />');
+    }
+
+    const slots = [];
+    const putSlot = (html) => {
+      const idx = slots.length;
+      slots.push(html);
+      return `\uE000EZF_${idx}\uE001`;
+    };
+
+    const renderOrKeep = (original, tex, displayMode = false) => {
+      const normalizedTex = String(tex || '').replace(
+        /_([đĐ])(?![A-Za-z0-9_])/g,
+        '_{\\text{$1}}'
+      );
+      const rendered = renderKatexHtml(normalizedTex, displayMode);
+      return rendered ? putSlot(rendered) : original;
+    };
+
+    // 1. Explicit display math: $$...$$ and \[...\]
+    text = text.replace(/\$\$([\s\S]+?)\$\$/g, (m, inner) => renderOrKeep(m, inner.trim(), true));
+    text = text.replace(/\\\[([\s\S]+?)\\\]/g, (m, inner) => renderOrKeep(m, inner.trim(), true));
+
+    // 2. Explicit inline math: \(...\) and $...$
+    text = text.replace(/\\\(([\s\S]+?)\\\)/g, (m, inner) => renderOrKeep(m, inner.trim(), false));
+    text = text.replace(/\$([^$\n]{1,220}?)\$/g, (m, inner) => {
+      const trimmed = inner.trim();
+      if (!trimmed || /^\d+(?:[.,]\d+)?$/.test(trimmed)) return m;
+      return renderOrKeep(m, trimmed, false);
+    });
+
+    // 3. Bare LaTeX commands without $ delimiters (e.g. \frac{a}{b}, \sqrt{x})
+    text = text.replace(/\\d?frac\{[^{}]+\}\{[^{}]+\}|\\sqrt(?:\[[^\]]+\])?\{[^{}]+\}/g, (m) =>
+      renderOrKeep(m, m, false)
+    );
+
+    // 4. Chemical reaction equations containing ⇌, ⇄, →, ⟶ (e.g. Fe₂O₃(r) + 3CO(k) ⇌ 2Fe(r) + 3CO₂(k))
+    text = text.replace(
+      /(^|[\s:;,(])((?:(?:\d+\s*)?[A-Z][A-Za-z0-9₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻()]*(?:\s*\+\s*(?:\d+\s*)?[A-Z][A-Za-z0-9₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻()]*)*)\s*(?:⇌|⇄|→|⟶)\s*(?:(?:\d+\s*)?[A-Z][A-Za-z0-9₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻()]*(?:\s*\+\s*(?:\d+\s*)?[A-Z][A-Za-z0-9₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻()]*)*))/g,
+      (full, lead, reaction) => {
+        if (reaction.includes('\uE000')) return full;
+        const tex = plainFormulaToLatex(reaction, { isChemReaction: true });
+        return lead + renderOrKeep(reaction, tex, false);
+      }
+    );
+
+    // 5. Full Math / Physics / Chemistry equations & inequalities
+    //    e.g. K_P = (P(CO₂)/P°)³/(P(CO)/P°)³, v = k[NO]²[H₂]², E_đ = 1/2 mv^2, ΔG° < 0, y = x^3 - 3x^2 + 2x - 5
+    const eqChars = 'A-Za-z0-9_^{}()\\[\\]+\\-−*/·×°Δ∆α-ωΑ-Ω₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱ√đĐ';
+    const eqToken = `[${eqChars}]+(?:[.,]\\d+)?`;
+    const eqSide = `${eqToken}(?:\\s+(?![a-zà-ỹđ]{3,}(?![_^(\\[]))${eqToken})*`;
+    const eqRegex = new RegExp(
+      `(^|[\\s:;,(])(${eqSide}\\s*(?:=|≤|≥|≠|≈|<|>)\\s*${eqSide})(?=[.,;:!?](?:\\s|$)|\\s|$)`,
+      'g'
+    );
+    text = text.replace(eqRegex, (full, lead, expr) => {
+      const trimmed = expr.trim();
+      if (!trimmed || trimmed.includes('\uE000')) return full;
+      // Reject prose/non-formulas (multi-letter Vietnamese words without formula structure)
+      if (/(?:^|\s)(?:là|của|và|hoặc|khi|với|cho|có|trong|theo|nếu|thì|từ|gia|tốc|vận|hằng|số|ion|tích|phân|phản|ứng|bằng|dạng)(?:\s|$)/i.test(trimmed)) {
+        return full;
+      }
+      // Require at least one clear mathematical/scientific signal
+      const hasFormulaSignal =
+        /[_^/()[\]₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻°Δ∆α-ωΑ-Ω×·√]/.test(trimmed) ||
+        /\b[A-Za-z]\s*[=<>≤≥≠≈]\s*[\-+]?[A-Za-z0-9]/.test(trimmed);
+      if (!hasFormulaSignal) return full;
+
+      const tex = plainFormulaToLatex(trimmed, { isChemReaction: false });
+      return lead + renderOrKeep(trimmed, tex, false);
+    });
+
+    // 6. Standalone scientific notation (e.g. 1.5 × 10⁻⁵, 10^-5, 10^23)
+    text = text.replace(
+      /(^|[\s(=+\-:,;])((?:\d+(?:[.,]\d+)?\s*[×·*]\s*)?10(?:\^\{?[+-]?\d+\}?|[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]+))(?![A-Za-z0-9_])/g,
+      (full, lead, expr) => {
+        if (expr.includes('\uE000')) return full;
+        const tex = plainFormulaToLatex(expr);
+        return lead + renderOrKeep(expr, tex, false);
+      }
+    );
+
+    // 7. Standalone algebraic polynomials / powered expressions (e.g. 3x^2 - 6x + 2, x^3 - 3x^2 + 2x - 5)
+    text = text.replace(
+      /(^|[\s:;,(])((?:\d*[A-Za-z]\s*(?:\^\{?[+-]?\d+\}?|[²³⁴⁵⁶⁷⁸⁹])(?:\s*[+\-−]\s*(?:\d*[A-Za-z](?:\^\{?[+-]?\d+\}?|[²³⁴⁵⁶⁷⁸⁹])?|\d+))*))(?=[.,;:!?)]?(?:\s|$))/g,
+      (full, lead, expr) => {
+        if (expr.includes('\uE000')) return full;
+        const tex = plainFormulaToLatex(expr);
+        return lead + renderOrKeep(expr, tex, false);
+      }
+    );
+
+    // 8. Standalone chemical formulas & ions with subscripts/charges (Fe₂O₃, CO₂, H₂O, Fe²⁺, SO₄²⁻, Cl⁻, CO₃²⁻)
+    text = text.replace(
+      /(^|[\s(,:;])((?:[A-Z][a-z]?(?:[₀-₉]+)?){1,6}(?:[⁰¹²³⁴⁵⁶⁷⁸⁹]*[⁺⁻]|(?:\^\{?\d*[+-]\}?))?(?:\([rklg]\))?)(?=[.,;:!?)]?(?:\s|$))/g,
+      (full, lead, token) => {
+        if (token.includes('\uE000')) return full;
+        if (!/[₀-₉⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻^]/.test(token)) return full;
+        const tex = `\\mathrm{${convertUnicodeScriptsToLatex(token).replace(/\^(\d*[+-])/g, '^{$1}')}}`;
+        return lead + renderOrKeep(token, tex, false);
+      }
+    );
+
+    // 9. Standalone indexed physics/chemistry symbols (K_P, K_C, K_a, E_đ, v_0, v_max, ΔG°, ΔH°)
+    text = text.replace(
+      /(^|[\s(=+\-*,;:])((?:Δ|∆)?[A-Za-z]_\{?[A-Za-z0-9đĐ]{1,4}\}?°?|(?:Δ|∆)[A-Z]°)(?![A-Za-z0-9_])/g,
+      (full, lead, token) => {
+        if (token.includes('\uE000')) return full;
+        const tex = plainFormulaToLatex(token);
+        return lead + renderOrKeep(token, tex, false);
+      }
+    );
+
+    // Escape remaining plain Vietnamese prose and restore KaTeX HTML slots
+    let html = escapeHtmlText(text).replace(/\n/g, '<br />');
+    html = html.replace(/\uE000EZF_(\d+)\uE001/g, (_, idx) => slots[Number(idx)] || '');
     return html;
   }
 
