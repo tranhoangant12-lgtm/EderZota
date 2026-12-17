@@ -14,12 +14,206 @@
 (function () {
   const OPTION_KEYS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
+  const SUBSCRIPT_MAP = {
+    '0': '₀',
+    '1': '₁',
+    '2': '₂',
+    '3': '₃',
+    '4': '₄',
+    '5': '₅',
+    '6': '₆',
+    '7': '₇',
+    '8': '₈',
+    '9': '₉',
+    '+': '₊',
+    '-': '₋',
+    '−': '₋',
+    '–': '₋',
+    '=': '₌',
+    '(': '₍',
+    ')': '₎'
+  };
+
+  const SUPERSCRIPT_MAP = {
+    '0': '⁰',
+    '1': '¹',
+    '2': '²',
+    '3': '³',
+    '4': '⁴',
+    '5': '⁵',
+    '6': '⁶',
+    '7': '⁷',
+    '8': '⁸',
+    '9': '⁹',
+    '+': '⁺',
+    '-': '⁻',
+    '−': '⁻',
+    '–': '⁻',
+    '=': '⁼',
+    '(': '⁽',
+    ')': '⁾',
+    n: 'ⁿ',
+    '°': '°'
+  };
+
   function cleanText(str) {
     return (str || '')
       .replace(/\u00A0/g, ' ')
       .replace(/\r/g, '')
       .replace(/[ \t]+/g, ' ')
       .trim();
+  }
+
+  function escapeHtmlText(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  /**
+   * Convert a subscript or superscript fragment into clean text:
+   * - Uses native Unicode glyphs for digits/signs (Fe₂O₃, CO₂, Ca²⁺, SO₄²⁻, [NO]², 10⁻⁵)
+   * - Uses clean `_X` / `_{...}` / `^{...}` when containing letters without full Unicode glyphs (K_P, K_C, v_max)
+   */
+  function formatScriptText(raw, type, followedByAlpha = false) {
+    const str = String(raw || '').trim();
+    if (!str) return '';
+
+    // Preserve standalone degree sign cleanly
+    if (type === 'sup' && (str === '°' || str === 'º')) {
+      return '°';
+    }
+
+    const map = type === 'sub' ? SUBSCRIPT_MAP : SUPERSCRIPT_MAP;
+    let allMapped = true;
+    let mapped = '';
+    for (let i = 0; i < str.length; i++) {
+      const ch = str[i];
+      if (Object.prototype.hasOwnProperty.call(map, ch)) {
+        mapped += map[ch];
+      } else {
+        allMapped = false;
+        break;
+      }
+    }
+    if (allMapped) return mapped;
+
+    const marker = type === 'sub' ? '_' : '^';
+    if (str.length === 1 && /[A-Za-z0-9]/.test(str) && !followedByAlpha) {
+      return `${marker}${str}`;
+    }
+    return `${marker}{${str}}`;
+  }
+
+  /**
+   * Safe rich HTML renderer for Math, Physics, and Chemistry formulas.
+   * Converts LaTeX commands (\frac, \sqrt, Greek, arrows), _{...}/^{...}, and
+   * chemical/physics shorthand (K_P, K_C, x^2, 10^-5, Ca^2+) into crisp HTML.
+   */
+  function formatFormulaHtml(rawText) {
+    if (rawText === null || rawText === undefined) return '';
+    let html = escapeHtmlText(String(rawText));
+
+    // Unwrap inline LaTeX delimiters $...$ and \(...\) when balanced (avoid currency like "$5")
+    html = html.replace(/\\\(([\s\S]*?)\\\)/g, '$1');
+    html = html.replace(/\$([^$\n]{1,160}?)\$/g, (match, inner) => {
+      if (/^\d+(?:[.,]\d+)?$/.test(inner.trim())) return match;
+      return inner;
+    });
+
+    // Unwrap \text{...} / \mathrm{...} / \mathbf{...}
+    html = html.replace(/\\(?:text|mathrm|mathbf|mathit|operatorname)\{([^{}]*)\}/g, '$1');
+
+    // Common LaTeX symbols & arrows
+    const latexSymbols = [
+      [/\\rightleftharpoons\b/g, '⇌'],
+      [/\\leftrightarrow\b/g, '↔'],
+      [/\\rightarrow\b|\\to\b/g, '→'],
+      [/\\leftarrow\b/g, '←'],
+      [/\\Rightarrow\b/g, '⇒'],
+      [/\\Leftrightarrow\b/g, '⇔'],
+      [/\\times\b/g, '×'],
+      [/\\cdot\b/g, '·'],
+      [/\\div\b/g, '÷'],
+      [/\\pm\b/g, '±'],
+      [/\\mp\b/g, '∓'],
+      [/\\le\b|\\leq\b/g, '≤'],
+      [/\\ge\b|\\geq\b/g, '≥'],
+      [/\\ne\b|\\neq\b/g, '≠'],
+      [/\\approx\b/g, '≈'],
+      [/\\equiv\b/g, '≡'],
+      [/\\infty\b/g, '∞'],
+      [/\\propto\b/g, '∝'],
+      [/\\circ\b/g, '°'],
+      [/\\degree\b/g, '°'],
+      [/\\Delta\b/g, 'Δ'],
+      [/\\delta\b/g, 'δ'],
+      [/\\alpha\b/g, 'α'],
+      [/\\beta\b/g, 'β'],
+      [/\\gamma\b/g, 'γ'],
+      [/\\Gamma\b/g, 'Γ'],
+      [/\\lambda\b/g, 'λ'],
+      [/\\Lambda\b/g, 'Λ'],
+      [/\\mu\b/g, 'μ'],
+      [/\\pi\b/g, 'π'],
+      [/\\rho\b/g, 'ρ'],
+      [/\\sigma\b/g, 'σ'],
+      [/\\Sigma\b/g, 'Σ'],
+      [/\\theta\b/g, 'θ'],
+      [/\\phi\b|\\varphi\b/g, 'φ'],
+      [/\\Phi\b/g, 'Φ'],
+      [/\\omega\b/g, 'ω'],
+      [/\\Omega\b/g, 'Ω'],
+      [/\\eta\b/g, 'η'],
+      [/\\varepsilon\b|\\epsilon\b/g, 'ε'],
+      [/\\sum\b/g, '∑'],
+      [/\\int\b/g, '∫'],
+      [/\\partial\b/g, '∂'],
+      [/\\left([(\[{|])/g, '$1'],
+      [/\\right([)\]}|])/g, '$1']
+    ];
+    latexSymbols.forEach(([rx, rep]) => {
+      html = html.replace(rx, rep);
+    });
+
+    // Replace simple nested-free \frac{a}{b} with inline visual fraction
+    for (let pass = 0; pass < 2; pass++) {
+      html = html.replace(
+        /\\d?frac\{([^{}]+)\}\{([^{}]+)\}/g,
+        '<span class="math-frac"><span class="math-num">$1</span><span class="math-den">$2</span></span>'
+      );
+    }
+
+    // Replace \sqrt[n]{x} and \sqrt{x}
+    html = html.replace(/\\sqrt\[([^\]]+)\]\{([^{}]+)\}/g, '<sup>$1</sup>√($2)');
+    html = html.replace(/\\sqrt\{([^{}]+)\}/g, '√($1)');
+
+    // Degree superscript: ^\circ or ^{°} or ^°
+    html = html.replace(/\^\{\s*°\s*\}|\^°/g, '°');
+
+    // Explicit braced subscripts & superscripts: _{...} and ^{...}
+    html = html.replace(/_\{([^{}]{1,24})\}/g, '<sub>$1</sub>');
+    html = html.replace(/\^\{([^{}]{1,24})\}/g, '<sup>$1</sup>');
+
+    // Shorthand superscripts: x^2, 10^-5, [NO]^2, (P(CO₂)/P°)^3, Ca^2+
+    html = html.replace(
+      /([A-Za-z0-9\)\]°Δ∆α-ωΑ-Ω₀-₉])\^([+-]?\d+[+-]?|[A-Za-z]|[+-])(?![A-Za-z0-9])/g,
+      '$1<sup>$2</sup>'
+    );
+
+    // Shorthand subscripts for short physics/chem identifiers (K_P, K_C, K_a, v_0, v_max, ΔG_f, E_đ)
+    // Guarded by negative lookbehind-free boundary so snake_case words like dap_an_hoa are NOT touched.
+    html = html.replace(
+      /(^|[\s(=+\-*/[,;:])([A-ZΔ∆α-ωΑ-Ω]|[a-z])_([A-Za-z0-9đĐ]{1,4})(?![A-Za-z0-9_])/g,
+      '$1$2<sub>$3</sub>'
+    );
+
+    // Preserve line breaks cleanly
+    html = html.replace(/\n/g, '<br />');
+    return html;
   }
 
   function isAccentColor(hex) {
@@ -32,8 +226,83 @@
   }
 
   /**
+   * Extract readable text + sub/sup/fractions from an Office Math (<m:oMath>) XML node
+   */
+  function extractOMathText(node) {
+    if (!node) return '';
+    const local = node.localName;
+
+    if (local === 't') {
+      return node.textContent || '';
+    }
+    if (local === 'r') {
+      return Array.from(node.childNodes)
+        .filter((c) => c.localName === 't')
+        .map((c) => c.textContent || '')
+        .join('');
+    }
+    if (local === 'f') {
+      const numNode = Array.from(node.childNodes).find((c) => c.localName === 'num');
+      const denNode = Array.from(node.childNodes).find((c) => c.localName === 'den');
+      const num = cleanText(extractOMathText(numNode));
+      const den = cleanText(extractOMathText(denNode));
+      if (num && den) return `\\frac{${num}}{${den}}`;
+      return num || den;
+    }
+    if (local === 'sSub') {
+      const eNode = Array.from(node.childNodes).find((c) => c.localName === 'e');
+      const subNode = Array.from(node.childNodes).find((c) => c.localName === 'sub');
+      return `${extractOMathText(eNode)}${formatScriptText(extractOMathText(subNode), 'sub')}`;
+    }
+    if (local === 'sSup') {
+      const eNode = Array.from(node.childNodes).find((c) => c.localName === 'e');
+      const supNode = Array.from(node.childNodes).find((c) => c.localName === 'sup');
+      return `${extractOMathText(eNode)}${formatScriptText(extractOMathText(supNode), 'sup')}`;
+    }
+    if (local === 'sSubSup') {
+      const eNode = Array.from(node.childNodes).find((c) => c.localName === 'e');
+      const subNode = Array.from(node.childNodes).find((c) => c.localName === 'sub');
+      const supNode = Array.from(node.childNodes).find((c) => c.localName === 'sup');
+      return `${extractOMathText(eNode)}${formatScriptText(extractOMathText(subNode), 'sub')}${formatScriptText(extractOMathText(supNode), 'sup')}`;
+    }
+    if (local === 'rad') {
+      const degNode = Array.from(node.childNodes).find((c) => c.localName === 'deg');
+      const eNode = Array.from(node.childNodes).find((c) => c.localName === 'e');
+      const deg = cleanText(extractOMathText(degNode));
+      const inner = cleanText(extractOMathText(eNode));
+      return deg ? `${formatScriptText(deg, 'sup')}√(${inner})` : `√(${inner})`;
+    }
+    if (local === 'd') {
+      const dPr = Array.from(node.childNodes).find((c) => c.localName === 'dPr');
+      const begNode = dPr ? Array.from(dPr.childNodes).find((c) => c.localName === 'begChr') : null;
+      const endNode = dPr ? Array.from(dPr.childNodes).find((c) => c.localName === 'endChr') : null;
+      const beg = begNode?.getAttribute('m:val') || begNode?.getAttribute('val') || '(';
+      const end = endNode?.getAttribute('m:val') || endNode?.getAttribute('val') || ')';
+      const inner = Array.from(node.childNodes)
+        .filter((c) => c.localName === 'e')
+        .map((c) => extractOMathText(c))
+        .join(', ');
+      return `${beg}${inner}${end}`;
+    }
+    if (local === 'nary') {
+      const naryPr = Array.from(node.childNodes).find((c) => c.localName === 'naryPr');
+      const chrNode = naryPr ? Array.from(naryPr.childNodes).find((c) => c.localName === 'chr') : null;
+      const sym = chrNode?.getAttribute('m:val') || chrNode?.getAttribute('val') || '∫';
+      const subNode = Array.from(node.childNodes).find((c) => c.localName === 'sub');
+      const supNode = Array.from(node.childNodes).find((c) => c.localName === 'sup');
+      const eNode = Array.from(node.childNodes).find((c) => c.localName === 'e');
+      return `${sym}${formatScriptText(extractOMathText(subNode), 'sub')}${formatScriptText(extractOMathText(supNode), 'sup')}${extractOMathText(eNode)}`;
+    }
+
+    return Array.from(node.childNodes || [])
+      .filter((c) => c.localName !== 'rPr' && c.localName !== 'fPr' && c.localName !== 'sSubPr' && c.localName !== 'sSupPr')
+      .map((c) => extractOMathText(c))
+      .join('');
+  }
+
+  /**
    * Extract structured paragraph records from a .docx File using JSZip + DOMParser
-   * Preserves underline, highlight, and red/accent font color on option markers.
+   * Preserves underline, highlight, red/accent font color, subscripts/superscripts, and Office Math.
    */
   async function extractParagraphsFromDocxXml(arrayBuffer) {
     if (typeof JSZip === 'undefined') {
@@ -52,73 +321,131 @@
     const lines = [];
 
     paragraphs.forEach((p) => {
-      const runs = Array.from(p.getElementsByTagNameNS('*', 'r'));
-      if (!runs.length) return;
+      // Collect ordered tokens from paragraph children (preserving <w:r> and <m:oMath> in order)
+      const tokens = [];
+
+      const collectFromNode = (parent) => {
+        Array.from(parent.childNodes || []).forEach((child) => {
+          const local = child.localName;
+          if (!local || local === 'pPr' || local === 'del') return;
+
+          if (local === 'oMath' || local === 'oMathPara') {
+            const mathText = extractOMathText(child);
+            if (mathText) {
+              tokens.push({
+                text: mathText,
+                vertAlign: null,
+                isUnderlined: false,
+                isHighlighted: false,
+                isColored: false,
+                isBold: false
+              });
+            }
+            return;
+          }
+
+          if (local === 'r') {
+            const rPr = Array.from(child.childNodes).find((c) => c.localName === 'rPr');
+            let isUnderlined = false;
+            let isHighlighted = false;
+            let isColored = false;
+            let isBold = false;
+            let vertAlign = null;
+
+            if (rPr) {
+              const uNode = rPr.getElementsByTagNameNS('*', 'u')[0];
+              if (uNode) {
+                const val = (uNode.getAttribute('w:val') || uNode.getAttribute('val') || 'single').toLowerCase();
+                if (val !== 'none') isUnderlined = true;
+              }
+
+              const hlNode = rPr.getElementsByTagNameNS('*', 'highlight')[0];
+              if (hlNode) {
+                const val = (hlNode.getAttribute('w:val') || hlNode.getAttribute('val') || '').toLowerCase();
+                if (val && val !== 'none') isHighlighted = true;
+              }
+
+              const colorNode = rPr.getElementsByTagNameNS('*', 'color')[0];
+              if (colorNode) {
+                const val = colorNode.getAttribute('w:val') || colorNode.getAttribute('val') || '';
+                if (isAccentColor(val)) isColored = true;
+              }
+
+              const bNode = rPr.getElementsByTagNameNS('*', 'b')[0];
+              if (bNode) {
+                const val = (bNode.getAttribute('w:val') || bNode.getAttribute('val') || 'true').toLowerCase();
+                if (val !== '0' && val !== 'false') isBold = true;
+              }
+
+              const vaNode = rPr.getElementsByTagNameNS('*', 'vertAlign')[0];
+              if (vaNode) {
+                const val = (vaNode.getAttribute('w:val') || vaNode.getAttribute('val') || '').toLowerCase();
+                if (val === 'subscript') vertAlign = 'sub';
+                else if (val === 'superscript') vertAlign = 'sup';
+              }
+            }
+
+            let runText = '';
+            Array.from(child.childNodes).forEach((rc) => {
+              const rl = rc.localName;
+              if (rl === 't') {
+                runText += rc.textContent || '';
+              } else if (rl === 'tab') {
+                runText += '\t';
+              } else if (rl === 'br' || rl === 'cr') {
+                runText += '\n';
+              }
+            });
+
+            if (runText) {
+              tokens.push({
+                text: runText,
+                vertAlign,
+                isUnderlined,
+                isHighlighted,
+                isColored,
+                isBold
+              });
+            }
+            return;
+          }
+
+          // Recurse into wrappers like hyperlink, ins, smartTag, sdtContent
+          if (child.childNodes && child.childNodes.length) {
+            collectFromNode(child);
+          }
+        });
+      };
+
+      collectFromNode(p);
+      if (!tokens.length) return;
 
       let fullText = '';
       const markedSegments = [];
       let totalBoldChars = 0;
       let totalChars = 0;
 
-      runs.forEach((r) => {
-        const rPr = r.getElementsByTagNameNS('*', 'rPr')[0];
-        let isUnderlined = false;
-        let isHighlighted = false;
-        let isColored = false;
-        let isBold = false;
+      tokens.forEach((tok, idx) => {
+        const nextTok = tokens[idx + 1];
+        const nextStartsAlpha = Boolean(nextTok && /^[A-Za-z]/.test(nextTok.text));
+        const rendered = tok.vertAlign
+          ? formatScriptText(tok.text, tok.vertAlign, nextStartsAlpha)
+          : tok.text;
 
-        if (rPr) {
-          const uNode = rPr.getElementsByTagNameNS('*', 'u')[0];
-          if (uNode) {
-            const val = (uNode.getAttribute('w:val') || uNode.getAttribute('val') || 'single').toLowerCase();
-            if (val !== 'none') isUnderlined = true;
-          }
-
-          const hlNode = rPr.getElementsByTagNameNS('*', 'highlight')[0];
-          if (hlNode) {
-            const val = (hlNode.getAttribute('w:val') || hlNode.getAttribute('val') || '').toLowerCase();
-            if (val && val !== 'none') isHighlighted = true;
-          }
-
-          const colorNode = rPr.getElementsByTagNameNS('*', 'color')[0];
-          if (colorNode) {
-            const val = colorNode.getAttribute('w:val') || colorNode.getAttribute('val') || '';
-            if (isAccentColor(val)) isColored = true;
-          }
-
-          const bNode = rPr.getElementsByTagNameNS('*', 'b')[0];
-          if (bNode) {
-            const val = (bNode.getAttribute('w:val') || bNode.getAttribute('val') || 'true').toLowerCase();
-            if (val !== '0' && val !== 'false') isBold = true;
-          }
-        }
-
-        let runText = '';
-        Array.from(r.childNodes).forEach((child) => {
-          const local = child.localName;
-          if (local === 't') {
-            runText += child.textContent || '';
-          } else if (local === 'tab') {
-            runText += '\t';
-          } else if (local === 'br' || local === 'cr') {
-            runText += '\n';
-          }
-        });
-
-        if (!runText) return;
+        if (!rendered) return;
 
         const start = fullText.length;
-        fullText += runText;
-        const trimmedLen = runText.trim().length;
+        fullText += rendered;
+        const trimmedLen = rendered.trim().length;
         totalChars += trimmedLen;
-        if (isBold) totalBoldChars += trimmedLen;
+        if (tok.isBold) totalBoldChars += trimmedLen;
 
-        if (isUnderlined || isHighlighted || isColored) {
+        if (tok.isUnderlined || tok.isHighlighted || tok.isColored) {
           markedSegments.push({
             start,
             end: fullText.length,
-            text: runText,
-            reason: isUnderlined ? 'underline' : isHighlighted ? 'highlight' : 'color'
+            text: rendered,
+            reason: tok.isUnderlined ? 'underline' : tok.isHighlighted ? 'highlight' : 'color'
           });
         }
       });
@@ -190,6 +517,16 @@
     const lines = [];
 
     blocks.forEach((el) => {
+      // Preserve HTML <sub> and <sup> before reading textContent
+      el.querySelectorAll('sub').forEach((subEl) => {
+        const nextChar = subEl.nextSibling?.textContent?.charAt(0) || '';
+        subEl.textContent = formatScriptText(subEl.textContent || '', 'sub', /[A-Za-z]/.test(nextChar));
+      });
+      el.querySelectorAll('sup').forEach((supEl) => {
+        const nextChar = supEl.nextSibling?.textContent?.charAt(0) || '';
+        supEl.textContent = formatScriptText(supEl.textContent || '', 'sup', /[A-Za-z]/.test(nextChar));
+      });
+
       const text = cleanText(el.textContent || '');
       if (!text) return;
 
@@ -489,8 +826,326 @@
   }
 
   /**
+   * Reconstruct visual lines from raw PDF.js textContent items on a single page.
+   * Uses a two-pass baseline + script attachment algorithm so subscripts (Fe₂O₃, CO₂, K_P)
+   * and superscripts ((P(CO₂)/P°)³, [NO]², Ca²⁺, SO₄²⁻) stay attached at their exact X position
+   * instead of detaching onto separate lines or leaking into neighboring options.
+   */
+  function reconstructPdfPageLines(rawItems) {
+    const items = (rawItems || [])
+      .filter((it) => it && typeof it.str === 'string' && it.str.length > 0)
+      .map((it) => {
+        const tx = it.transform || [1, 0, 0, 1, 0, 0];
+        const x = Number(tx[4]) || 0;
+        const y = Number(tx[5]) || 0;
+        const scaleY = Math.hypot(Number(tx[2]) || 0, Number(tx[3]) || 0);
+        const scaleX = Math.hypot(Number(tx[0]) || 0, Number(tx[1]) || 0);
+        const fontSize = scaleY || scaleX || Number(it.height) || 11;
+        const width = Number(it.width) || 0;
+        return {
+          str: it.str,
+          trimmed: it.str.trim(),
+          x,
+          y,
+          width,
+          endX: x + width,
+          fontSize
+        };
+      })
+      .filter((it) => it.trimmed.length > 0 || it.width > 0);
+
+    if (!items.length) return [];
+
+    // 1. Estimate body font size via weighted median (weighted by non-space char length)
+    const sizeSamples = [];
+    items.forEach((it) => {
+      if (it.trimmed.length > 0 && it.fontSize > 2) {
+        sizeSamples.push({ size: it.fontSize, weight: it.trimmed.length });
+      }
+    });
+    sizeSamples.sort((a, b) => a.size - b.size);
+    const totalWeight = sizeSamples.reduce((s, a) => s + a.weight, 0);
+    let acc = 0;
+    let bodyFontSize = 11;
+    for (let i = 0; i < sizeSamples.length; i++) {
+      acc += sizeSamples[i].weight;
+      if (acc >= totalWeight * 0.5) {
+        bodyFontSize = sizeSamples[i].size;
+        break;
+      }
+    }
+
+    // 2. Separate likely subscript/superscript tokens from base body text
+    const isLikelyScriptItem = (it) => {
+      if (!it.trimmed) return false;
+      // Never treat question headers or option labels as script fragments
+      if (/^(?:Câu|Bài|Question)\s*\d/i.test(it.trimmed) || /^\*?[A-F]\s*[.)]/.test(it.trimmed)) {
+        return false;
+      }
+      const isSmaller = it.fontSize <= bodyFontSize * 0.86;
+      const isShort = it.trimmed.length <= 14;
+      return isSmaller && isShort;
+    };
+
+    const baseItems = [];
+    const scriptCandidates = [];
+    items.forEach((it) => {
+      if (isLikelyScriptItem(it)) {
+        scriptCandidates.push(it);
+      } else {
+        baseItems.push(it);
+      }
+    });
+
+    // Helper to group a list of items into baseline rows
+    const groupIntoRows = (list) => {
+      const grouped = [];
+      list.forEach((it) => {
+        const tol = Math.max(2.6, Math.min(4.2, it.fontSize * 0.28));
+        let targetRow = null;
+        let bestDiff = Infinity;
+        for (let r = 0; r < grouped.length; r++) {
+          const diff = Math.abs(grouped[r].y - it.y);
+          if (diff <= tol && diff < bestDiff) {
+            bestDiff = diff;
+            targetRow = grouped[r];
+          }
+        }
+        if (!targetRow) {
+          targetRow = {
+            y: it.y,
+            ySum: it.y * Math.max(1, it.trimmed.length),
+            weightSum: Math.max(1, it.trimmed.length),
+            fontSize: it.fontSize,
+            fsSum: it.fontSize * Math.max(1, it.trimmed.length),
+            chunks: []
+          };
+          grouped.push(targetRow);
+        } else {
+          const w = Math.max(1, it.trimmed.length);
+          targetRow.ySum += it.y * w;
+          targetRow.fsSum += it.fontSize * w;
+          targetRow.weightSum += w;
+          targetRow.y = targetRow.ySum / targetRow.weightSum;
+          targetRow.fontSize = targetRow.fsSum / targetRow.weightSum;
+        }
+        targetRow.chunks.push({ ...it, scriptType: null });
+      });
+      return grouped;
+    };
+
+    const rows = groupIntoRows(baseItems);
+
+    // 3. Attach each script candidate to its true host row using vertical offset + X proximity
+    const unmatchedScripts = [];
+    scriptCandidates.forEach((sc) => {
+      let bestRow = null;
+      let bestType = null;
+      let bestScore = Infinity;
+
+      for (let r = 0; r < rows.length; r++) {
+        const row = rows[r];
+        const fs = row.fontSize || bodyFontSize;
+        if (sc.fontSize > fs * 0.9 && sc.trimmed.length > 6) continue;
+        const dy = sc.y - row.y;
+
+        // Determine script role relative to this host row
+        let role = null;
+        if (dy < -fs * 0.08 && dy >= -fs * 0.68) {
+          role = 'sub';
+        } else if (dy > fs * 0.12 && dy <= fs * 0.88) {
+          role = 'sup';
+        } else if (Math.abs(dy) <= fs * 0.16) {
+          role = null; // same baseline inline small text
+        } else {
+          continue;
+        }
+
+        // Measure horizontal proximity to the nearest base chunk on this row
+        let minHorizDist = Infinity;
+        let hasImmediateLeftBase = false;
+
+        for (let c = 0; c < row.chunks.length; c++) {
+          const ch = row.chunks[c];
+          if (ch.scriptType) continue; // measure against main base tokens
+          const gapFromLeft = sc.x - ch.endX;
+          const overlapX = sc.x <= ch.endX + 1.5 && sc.endX >= ch.x - 1.5;
+
+          if (gapFromLeft >= -fs * 0.5 && gapFromLeft <= fs * 1.45) {
+            const dist = Math.max(0, gapFromLeft);
+            if (dist < minHorizDist) minHorizDist = dist;
+            hasImmediateLeftBase = true;
+          } else if (overlapX) {
+            minHorizDist = 0;
+            hasImmediateLeftBase = true;
+          } else {
+            const rightGap = ch.x - sc.endX;
+            if (rightGap >= -fs * 0.3 && rightGap <= fs * 0.9) {
+              const dist = Math.max(0, rightGap) + 4; // slight preference for attaching after base
+              if (dist < minHorizDist) minHorizDist = dist;
+            }
+          }
+        }
+
+        if (!Number.isFinite(minHorizDist)) continue;
+
+        // Combine vertical fit and horizontal proximity
+        const idealDy = role === 'sub' ? -fs * 0.25 : role === 'sup' ? fs * 0.38 : 0;
+        const vertPenalty = Math.abs(dy - idealDy) / fs;
+        const horizPenalty = minHorizDist / fs;
+        const score = horizPenalty * 2.2 + vertPenalty * 1.4 + (hasImmediateLeftBase ? 0 : 1.5);
+
+        if (score < bestScore) {
+          bestScore = score;
+          bestRow = row;
+          bestType = role;
+        }
+      }
+
+      if (bestRow) {
+        bestRow.chunks.push({ ...sc, scriptType: bestType });
+      } else {
+        unmatchedScripts.push(sc);
+      }
+    });
+
+    // Any small-font items that were genuinely standalone lines (e.g. footnotes, captions)
+    if (unmatchedScripts.length) {
+      const extraRows = groupIntoRows(unmatchedScripts);
+      extraRows.forEach((er) => rows.push(er));
+    }
+
+    // 4. Secondary check: merge rare full-size detached single-script rows into their host row
+    rows.sort((a, b) => b.y - a.y);
+    const mergedIndices = new Set();
+    const scriptOnlyTokenRe = /^[0-9+\-−–()°A-Za-z]{1,4}$/;
+
+    for (let i = 0; i < rows.length; i++) {
+      if (mergedIndices.has(i)) continue;
+      const row = rows[i];
+      if (row.chunks.length === 0 || row.chunks.length > 8) continue;
+      const allShortScripts = row.chunks.every((ch) => scriptOnlyTokenRe.test(ch.trimmed));
+      if (!allShortScripts) continue;
+
+      // Check immediate neighbor rows above/below
+      const neighborIndices = [i - 1, i + 1].filter((n) => n >= 0 && n < rows.length && !mergedIndices.has(n));
+      let hostIdx = -1;
+      let hostRole = null;
+
+      for (const nIdx of neighborIndices) {
+        const host = rows[nIdx];
+        if (host.chunks.length <= row.chunks.length) continue;
+        const fs = host.fontSize || bodyFontSize;
+        const dy = row.y - host.y;
+        let role = null;
+        if (dy < -fs * 0.1 && dy >= -fs * 0.65) role = 'sub';
+        else if (dy > fs * 0.15 && dy <= fs * 0.85) role = 'sup';
+        if (!role) continue;
+
+        // Every chunk in this detached row must sit right next to a base chunk in host
+        const allAlign = row.chunks.every((sc) =>
+          host.chunks.some(
+            (hc) => !hc.scriptType && sc.x >= hc.endX - fs * 0.5 && sc.x <= hc.endX + fs * 1.4
+          )
+        );
+        if (allAlign) {
+          hostIdx = nIdx;
+          hostRole = role;
+          break;
+        }
+      }
+
+      if (hostIdx !== -1) {
+        row.chunks.forEach((ch) => {
+          rows[hostIdx].chunks.push({ ...ch, scriptType: hostRole });
+        });
+        mergedIndices.add(i);
+      }
+    }
+
+    // 5. Render each surviving row in reading order (top-to-bottom, left-to-right; sub before sup at same X)
+    const lines = [];
+    rows.forEach((row, rIdx) => {
+      if (mergedIndices.has(rIdx)) return;
+
+      row.chunks.sort((a, b) => {
+        if (Math.abs(a.x - b.x) <= 2.2) {
+          const rank = (c) => (c.scriptType === null ? 0 : c.scriptType === 'sub' ? 1 : 2);
+          const diff = rank(a) - rank(b);
+          if (diff !== 0) return diff;
+        }
+        return a.x - b.x;
+      });
+
+      const fs = row.fontSize || bodyFontSize;
+      const spaceThreshold = Math.max(1.8, fs * 0.22);
+      const colThreshold = Math.max(16, fs * 1.6);
+
+      let lineStr = '';
+      let prevEnd = null;
+      let prevScriptType = null;
+
+      row.chunks.forEach((ch, idx) => {
+        const nextCh = row.chunks[idx + 1];
+        const nextGap = nextCh ? nextCh.x - ch.endX : Infinity;
+        const nextStartsAlpha = Boolean(
+          nextCh && !nextCh.scriptType && nextGap <= spaceThreshold && /^[A-Za-z]/.test(nextCh.str)
+        );
+
+        const chunkText = ch.scriptType
+          ? formatScriptText(ch.str, ch.scriptType, nextStartsAlpha)
+          : ch.str;
+
+        if (!chunkText) return;
+
+        if (prevEnd !== null) {
+          const gap = ch.x - prevEnd;
+          // Attached subscripts/superscripts do not get a leading space unless far away
+          const isAttachedScript = Boolean(ch.scriptType) && gap < fs * 0.45;
+          const isStackedSupAfterSub = prevScriptType === 'sub' && ch.scriptType === 'sup' && gap < fs * 0.45;
+
+          if ((isAttachedScript || isStackedSupAfterSub) && /[A-Za-z0-9\)\]°Δ∆α-ωΑ-Ω₀-₉] $/.test(lineStr)) {
+            lineStr = lineStr.slice(0, -1);
+          }
+
+          if (
+            !isAttachedScript &&
+            !isStackedSupAfterSub &&
+            gap > spaceThreshold &&
+            !lineStr.endsWith(' ') &&
+            !chunkText.startsWith(' ')
+          ) {
+            lineStr += gap > colThreshold ? '   ' : ' ';
+          }
+        }
+
+        lineStr += chunkText;
+        prevEnd = prevEnd === null ? ch.endX : Math.max(prevEnd, ch.endX);
+        prevScriptType = ch.scriptType;
+      });
+
+      const cleaned = cleanText(lineStr);
+      if (
+        cleaned &&
+        !/^file:\/\/\//i.test(cleaned) &&
+        !/^(?:trang\s*)?\d{1,3}\s*\/\s*\d{1,3}$/i.test(cleaned)
+      ) {
+        lines.push({
+          text: cleaned,
+          raw: lineStr,
+          markedOptionKeys: [],
+          isAllBold: false
+        });
+      }
+    });
+
+    return lines;
+  }
+
+  /**
    * Extract structured line objects from a PDF ArrayBuffer using PDF.js
-   * Groups text items by visual baseline (Y coordinate) and sorts left-to-right (X coordinate).
+   * Groups text items by visual baseline (Y coordinate), re-attaches sub/sup scripts,
+   * and sorts left-to-right (X coordinate).
    */
   async function extractLinesFromPdf(arrayBuffer, onProgress) {
     const pdfjsLib = window.pdfjsLib;
@@ -519,65 +1174,8 @@
 
       const page = await pdf.getPage(pageNum);
       const textContent = await page.getTextContent();
-      const items = (textContent.items || []).filter((it) => it && typeof it.str === 'string');
-
-      // Group items by Y baseline (tolerance 3.5 pt)
-      const rows = [];
-      items.forEach((it) => {
-        const rawStr = it.str;
-        if (!rawStr) return;
-        const tx = it.transform || [1, 0, 0, 1, 0, 0];
-        const x = tx[4] || 0;
-        const y = tx[5] || 0;
-        const width = it.width || 0;
-
-        let targetRow = null;
-        for (let r = 0; r < rows.length; r++) {
-          if (Math.abs(rows[r].y - y) <= 3.5) {
-            targetRow = rows[r];
-            break;
-          }
-        }
-        if (!targetRow) {
-          targetRow = { y, chunks: [] };
-          rows.push(targetRow);
-        }
-        targetRow.chunks.push({ x, width, str: rawStr });
-      });
-
-      // PDF coordinates have Y increasing upward -> sort descending for top-to-bottom reading order
-      rows.sort((a, b) => b.y - a.y);
-
-      rows.forEach((row) => {
-        row.chunks.sort((a, b) => a.x - b.x);
-        let lineStr = '';
-        let prevEnd = null;
-
-        row.chunks.forEach((ch) => {
-          if (prevEnd !== null) {
-            const gap = ch.x - prevEnd;
-            if (gap > 2.5 && !lineStr.endsWith(' ') && !ch.str.startsWith(' ')) {
-              lineStr += gap > 18 ? '   ' : ' ';
-            }
-          }
-          lineStr += ch.str;
-          prevEnd = ch.x + ch.width;
-        });
-
-        const cleaned = cleanText(lineStr);
-        if (
-          cleaned &&
-          !/^file:\/\/\//i.test(cleaned) &&
-          !/^(?:trang\s*)?\d{1,3}\s*\/\s*\d{1,3}$/i.test(cleaned)
-        ) {
-          allLines.push({
-            text: cleaned,
-            raw: lineStr,
-            markedOptionKeys: [],
-            isAllBold: false
-          });
-        }
-      });
+      const pageLines = reconstructPdfPageLines(textContent.items || []);
+      pageLines.forEach((l) => allLines.push(l));
     }
 
     const rawText = allLines.map((l) => l.text).join('\n');
@@ -809,6 +1407,9 @@
   window.EderZotaDocx = {
     parseUploadedFile,
     parseRawText,
-    generateSampleDocxBlob
+    generateSampleDocxBlob,
+    reconstructPdfPageLines,
+    formatScriptText,
+    formatFormulaHtml
   };
 })();

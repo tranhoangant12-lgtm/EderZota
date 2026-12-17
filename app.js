@@ -76,6 +76,13 @@
       .replace(/'/g, '&#039;');
   }
 
+  function formatRichText(str) {
+    if (window.EderZotaDocx && typeof window.EderZotaDocx.formatFormulaHtml === 'function') {
+      return window.EderZotaDocx.formatFormulaHtml(str);
+    }
+    return escapeHtml(str);
+  }
+
   function cloneDeep(obj) {
     return JSON.parse(JSON.stringify(obj));
   }
@@ -938,7 +945,7 @@
             return `
               <button type="button" class="${cls.join(' ')}" data-q-id="${escapeHtml(q.id)}" data-opt-key="${escapeHtml(opt.key)}" ${disabledAttr}>
                 <span class="option-key">${escapeHtml(opt.key)}</span>
-                <span class="option-text">${escapeHtml(opt.text)}</span>
+                <span class="option-text">${formatRichText(opt.text)}</span>
               </button>`;
           })
           .join('');
@@ -953,9 +960,9 @@
               <div class="explanation-box ${aiClass}">
                 <div class="explanation-head">
                   <span class="explanation-title"><i class="${titleIcon}"></i> ${titleLabel}</span>
-                  ${q.standard ? `<span class="badge badge-soft">${escapeHtml(q.standard)}</span>` : ''}
+                  ${q.standard ? `<span class="badge badge-soft">${formatRichText(q.standard)}</span>` : ''}
                 </div>
-                <p class="explanation-body">${escapeHtml(q.explanation)}</p>
+                <p class="explanation-body">${formatRichText(q.explanation)}</p>
               </div>`;
           } else {
             explanationHtml = `
@@ -995,7 +1002,7 @@
                   : ''
               }
             </div>
-            <p class="question-text">${escapeHtml(q.text)}</p>
+            <p class="question-text">${formatRichText(q.text)}</p>
             <div class="options-list">${optionsHtml}</div>
             ${explanationHtml}
             ${aiActionBtn}

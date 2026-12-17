@@ -2376,6 +2376,57 @@ code {
   color: var(--text-secondary);
 }
 
+/* Rich Math / Chemistry / Physics Formula Typography */
+.question-text sub,
+.option-text sub,
+.explanation-body sub,
+.badge sub,
+.question-text sup,
+.option-text sup,
+.explanation-body sup,
+.badge sup {
+  font-size: 0.74em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+  font-weight: inherit;
+}
+
+.question-text sup,
+.option-text sup,
+.explanation-body sup,
+.badge sup {
+  top: -0.42em;
+}
+
+.question-text sub,
+.option-text sub,
+.explanation-body sub,
+.badge sub {
+  bottom: -0.22em;
+}
+
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  line-height: 1.1;
+  font-size: 0.92em;
+}
+
+.math-frac .math-num {
+  padding: 0 4px 1px;
+  border-bottom: 1.2px solid currentColor;
+  text-align: center;
+}
+
+.math-frac .math-den {
+  padding: 1px 4px 0;
+  text-align: center;
+}
+
 .divider {
   border: none;
   border-top: 1px solid var(--border);
