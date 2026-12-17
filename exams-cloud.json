@@ -1,7 +1,3013 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T16:14:57.739Z",
+  "updatedAt": "2026-12-17T13:47:31.177Z",
   "exams": [
+    {
+      "id": "exam-1797314701078",
+      "title": "Đề Thi và Đáp Án Môn Khoa Học Môi Trường",
+      "code": "597",
+      "subject": "CSKH",
+      "durationMinutes": 30,
+      "description": "Đề trắc nghiệm CSKH gồm 40 câu hỏi.",
+      "sourceType": "admin",
+      "createdAt": "2026-12-15T06:05:01.078Z",
+      "questions": [
+        {
+          "id": "q-1797314426155-1",
+          "label": "Câu 1",
+          "text": "Thành phần nào dưới đây KHÔNG phải là một trong 4 chức năng cơ bản của môi trường?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Không gian sống của con người và sinh vật"
+            },
+            {
+              "key": "B",
+              "text": "Khai thác cạn kiệt tài nguyên để phục vụ tăng trưởng nóng"
+            },
+            {
+              "key": "C",
+              "text": "Nơi cung cấp tài nguyên thiên nhiên"
+            },
+            {
+              "key": "D",
+              "text": "Nơi chứa đựng, hấp thụ và đồng hóa chất thải"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-2",
+          "label": "Câu 2",
+          "text": "Tầng nào của khí quyển chứa lớp ozone giúp hấp thụ tia cực tím (UV) bảo vệ sự sống trên Trái Đất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tầng đối lưu"
+            },
+            {
+              "key": "B",
+              "text": "Tầng bình lưu"
+            },
+            {
+              "key": "C",
+              "text": "Tầng trung lưu"
+            },
+            {
+              "key": "D",
+              "text": "Tầng nhiệt quyển"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-3",
+          "label": "Câu 3",
+          "text": "Hiện tượng tảo phát triển bùng nổ ('tảo nở hoa' / 'thủy triều xanh') trong ao hồ thường do dư thừa các nguyên tố nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Carbon và Hydro"
+            },
+            {
+              "key": "B",
+              "text": "Nitơ (N) và Phốt pho (P)"
+            },
+            {
+              "key": "C",
+              "text": "Canxi và Magie"
+            },
+            {
+              "key": "D",
+              "text": "Natri và Clo"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-4",
+          "label": "Câu 4",
+          "text": "Ngày Môi trường Thế giới được tổ chức hàng năm vào ngày nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ngày 5 tháng 6"
+            },
+            {
+              "key": "B",
+              "text": "Ngày 22 tháng 4"
+            },
+            {
+              "key": "C",
+              "text": "Ngày 16 tháng 9"
+            },
+            {
+              "key": "D",
+              "text": "Ngày 5 tháng 5"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-5",
+          "label": "Câu 5",
+          "text": "Điểm khác biệt cơ bản giữa chu trình vật chất và dòng năng lượng trong hệ sinh thái là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vật chất đi theo dòng một chiều, năng lượng tuần hoàn khép kín"
+            },
+            {
+              "key": "B",
+              "text": "Vật chất tuần hoàn khép kín, năng lượng truyền một chiều và giảm dần qua các bậc dinh dưỡng"
+            },
+            {
+              "key": "C",
+              "text": "Cả hai đều tuần hoàn khép kín 100%"
+            },
+            {
+              "key": "D",
+              "text": "Cả hai đều truyền một chiều và không có sự thất thoát"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-6",
+          "label": "Câu 6",
+          "text": "Việc áp dụng công nghệ xử lý nước thải và hệ thống quan trắc tự động thuộc nhóm công cụ nào trong quản lý môi trường?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Công cụ pháp lý"
+            },
+            {
+              "key": "B",
+              "text": "Công cụ kinh tế"
+            },
+            {
+              "key": "C",
+              "text": "Công cụ khoa học - công nghệ"
+            },
+            {
+              "key": "D",
+              "text": "Công cụ giáo dục - truyền thông Đề Thi & Đáp Án Môn Khoa Học Môi Trường Page 1 of 6"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-7",
+          "label": "Câu 7",
+          "text": "Hình thức bảo tồn nào sau đây thuộc loại bảo tồn chuyển vị (ex-situ)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vườn quốc gia"
+            },
+            {
+              "key": "B",
+              "text": "Khu dự trữ sinh quyển"
+            },
+            {
+              "key": "C",
+              "text": "Khu bảo tồn biển"
+            },
+            {
+              "key": "D",
+              "text": "Ngân hàng hạt giống và vườn thú"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-8",
+          "label": "Câu 8",
+          "text": "Hoàn thành nhận định sau: 'Quần xã sinh vật + ... = Hệ sinh thái'.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sinh cảnh (môi trường vô sinh) và năng lượng"
+            },
+            {
+              "key": "B",
+              "text": "Các cá thể cùng loài"
+            },
+            {
+              "key": "C",
+              "text": "Các loài ngoại lai xâm hại"
+            },
+            {
+              "key": "D",
+              "text": "Lớp vỏ địa lý nhân tạo"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-9",
+          "label": "Câu 9",
+          "text": "Đa dạng sinh học bao gồm các cấp độ chủ yếu nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đa dạng di truyền, đa dạng loài và đa dạng hệ sinh thái"
+            },
+            {
+              "key": "B",
+              "text": "Đa dạng sinh cảnh, đa dạng khoáng sản và đa dạng khí hậu"
+            },
+            {
+              "key": "C",
+              "text": "Đa dạng quần thể, đa dạng dân số và đa dạng đô thị"
+            },
+            {
+              "key": "D",
+              "text": "Đa dạng thực vật, đa dạng vi sinh vật và đa dạng đất"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-10",
+          "label": "Câu 10",
+          "text": "Hoạt động nào sau đây thuộc nhóm công cụ giáo dục - thuyết phục trong quản lý môi trường?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thu phí bảo vệ môi trường đối với nước thải"
+            },
+            {
+              "key": "B",
+              "text": "Ban hành quy chuẩn xả thải công nghiệp"
+            },
+            {
+              "key": "C",
+              "text": "Tổ chức chiến dịch truyền thông phân loại rác và dán nhãn sinh thái"
+            },
+            {
+              "key": "D",
+              "text": "Xử phạt vi phạm hành chính về xả chất thải nguy hại"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-11",
+          "label": "Câu 11",
+          "text": "Giải pháp nào có tính bền vững cao nhất trong việc bảo vệ các loài hoang dã và hệ sinh thái tự nhiên?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nuôi nhốt tập trung trong chuồng trại"
+            },
+            {
+              "key": "B",
+              "text": "Thành lập và quản lý hiệu quả các vườn quốc gia, khu bảo tồn thiên nhiên"
+            },
+            {
+              "key": "C",
+              "text": "Thu thập mẫu vật tiêu bản"
+            },
+            {
+              "key": "D",
+              "text": "Di chuyển toàn bộ loài sang vùng khí hậu khác"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-12",
+          "label": "Câu 12",
+          "text": "Dấu chân sinh thái (Ecological Footprint) phản ánh điều gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tổng lượng khí CO2 phát thải từ giao thông đô thị"
+            },
+            {
+              "key": "B",
+              "text": "Diện tích đất và mặt nước có khả năng sinh học cần thiết để cung cấp tài nguyên và hấp thụ chất thải"
+            },
+            {
+              "key": "C",
+              "text": "Mức độ suy giảm diện tích rừng tự nhiên hàng năm"
+            },
+            {
+              "key": "D",
+              "text": "Tốc độ gia tăng dân số cơ học của một địa phương"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-13",
+          "label": "Câu 13",
+          "text": "Ba trụ cột của phát triển bền vững theo quan điểm truyền thống là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kinh tế, Công nghệ và Pháp luật"
+            },
+            {
+              "key": "B",
+              "text": "Kinh tế, Xã hội và Môi trường"
+            },
+            {
+              "key": "C",
+              "text": "Dân số, Tài nguyên và Năng lượng"
+            },
+            {
+              "key": "D",
+              "text": "Nông nghiệp, Công nghiệp và Đô thị hóa Đề Thi & Đáp Án Môn Khoa Học Môi Trường Page 2 of 6"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-14",
+          "label": "Câu 14",
+          "text": "Nhóm khí nào dưới đây đều là các khí nhà kính có vai trò trong hiệu ứng nhà kính?",
+          "options": [
+            {
+              "key": "A",
+              "text": "CO2, CH4, N2O, CFC"
+            },
+            {
+              "key": "B",
+              "text": "O2, N2, Ar, H2"
+            },
+            {
+              "key": "C",
+              "text": "SO2, H2S, NH3, Cl2"
+            },
+            {
+              "key": "D",
+              "text": "CO, O2, Ne, He"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-15",
+          "label": "Câu 15",
+          "text": "Biểu hiện nào sau đây thể hiện tăng trưởng xanh trong lĩnh vực công nghiệp?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mở rộng khai thác than đá thô để xuất khẩu"
+            },
+            {
+              "key": "B",
+              "text": "Áp dụng sản xuất sạch hơn, tiết kiệm năng lượng và sử dụng năng lượng tái tạo"
+            },
+            {
+              "key": "C",
+              "text": "Tăng cường sử dụng bao bì nhựa dùng một lần"
+            },
+            {
+              "key": "D",
+              "text": "Đưa các cơ sở gây ô nhiễm cao vào khu dân cư"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-16",
+          "label": "Câu 16",
+          "text": "Hoạt động nào của con người góp phần làm tăng nồng độ CO2 trong khí quyển mạnh nhất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trồng rừng ngập mặn ven biển"
+            },
+            {
+              "key": "B",
+              "text": "Đốt nhiên liệu hóa thạch (than, dầu, khí) và phá rừng"
+            },
+            {
+              "key": "C",
+              "text": "Sử dụng năng lượng mặt trời mái nhà"
+            },
+            {
+              "key": "D",
+              "text": "Tăng cường sử dụng giao thông công cộng"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426156-17",
+          "label": "Câu 17",
+          "text": "Hậu quả nào sau đây KHÔNG phải là tác động tiêu cực của khai thác khoáng sản thiếu kiểm soát?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Biến dạng địa hình, sạt lở đất và mất thảm thực vật"
+            },
+            {
+              "key": "B",
+              "text": "Ô nhiễm nguồn nước và bụi không khí"
+            },
+            {
+              "key": "C",
+              "text": "Cạn kiệt nguồn tài nguyên không tái tạo"
+            },
+            {
+              "key": "D",
+              "text": "Gia tăng vĩnh viễn trữ lượng khoáng sản tự nhiên"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-18",
+          "label": "Câu 18",
+          "text": "Đâu là một trong những định hướng trọng tâm của Chiến lược quốc gia về tăng trưởng xanh tại Việt Nam?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giảm cường độ phát thải khí nhà kính gắn với tái cơ cấu kinh tế và chuyển dịch năng lượng xanh"
+            },
+            {
+              "key": "B",
+              "text": "Ưu tiên phát triển các ngành tiêu tốn nhiều năng lượng hóa thạch"
+            },
+            {
+              "key": "C",
+              "text": "Giảm diện tích rừng phòng hộ để mở rộng khai thác khoáng sản"
+            },
+            {
+              "key": "D",
+              "text": "Khuyến khích tiêu dùng lãng phí tài nguyên không tái tạo"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-19",
+          "label": "Câu 19",
+          "text": "Việc Nhà nước ban hành Luật Bảo vệ môi trường và các quy chuẩn kỹ thuật môi trường (QCVN) thuộc công cụ nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Công cụ kinh tế"
+            },
+            {
+              "key": "B",
+              "text": "Công cụ pháp lý"
+            },
+            {
+              "key": "C",
+              "text": "Công cụ tự nguyện và thị trường"
+            },
+            {
+              "key": "D",
+              "text": "Công cụ truyền thông cộng đồng"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-20",
+          "label": "Câu 20",
+          "text": "Ozone ở tầng đối lưu (gần mặt đất) có tác động như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bảo vệ sinh vật khỏi tia cực tím từ Mặt Trời"
+            },
+            {
+              "key": "B",
+              "text": "Là chất ô nhiễm thứ cấp gây hại cho hô hấp, cây trồng và góp phần tạo khói mù quang hóa"
+            },
+            {
+              "key": "C",
+              "text": "Giúp tăng lượng oxy hòa tan trong nước ngầm"
+            },
+            {
+              "key": "D",
+              "text": "Hoàn toàn vô hại đối với con người và sinh vật Đề Thi & Đáp Án Môn Khoa Học Môi Trường Page 3 of 6"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-21",
+          "label": "Câu 21",
+          "text": "Đặc điểm phân bố nhiệt độ và thành phần của khí quyển theo chiều thẳng đứng được gọi là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tính đồng nhất tuyệt đối"
+            },
+            {
+              "key": "B",
+              "text": "Tính phân dị theo phương thẳng đứng"
+            },
+            {
+              "key": "C",
+              "text": "Tính bất biến theo mùa"
+            },
+            {
+              "key": "D",
+              "text": "Tính tuần hoàn khép kín"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-22",
+          "label": "Câu 22",
+          "text": "Văn bản quốc tế nào sau đây tập trung vào mục tiêu cắt giảm phát thải khí nhà kính?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nghị định thư Kyoto"
+            },
+            {
+              "key": "B",
+              "text": "Công ước Ramsar"
+            },
+            {
+              "key": "C",
+              "text": "Công ước CITES"
+            },
+            {
+              "key": "D",
+              "text": "Công ước về đa dạng sinh học"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-23",
+          "label": "Câu 23",
+          "text": "Hành động nào sau đây thể hiện tăng trưởng xanh trong lối sống và tiêu dùng hàng ngày?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phân loại rác tại nguồn, tiết kiệm điện nước và hạn chế đồ nhựa dùng một lần"
+            },
+            {
+              "key": "B",
+              "text": "Sử dụng xe cá nhân động cơ đốt trong cho mọi quãng đường ngắn"
+            },
+            {
+              "key": "C",
+              "text": "Vứt rác thải sinh hoạt bừa bãi ra kênh rạch"
+            },
+            {
+              "key": "D",
+              "text": "Mua sắm hàng hóa vượt quá nhu cầu sử dụng"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-24",
+          "label": "Câu 24",
+          "text": "Trong quản lý chất thải rắn, 'giảm thiểu' (reduction) được hiểu là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đốt toàn bộ rác thải để lấy tro"
+            },
+            {
+              "key": "B",
+              "text": "Giảm lượng chất thải phát sinh ngay từ nguồn thông qua thay đổi sản xuất và tiêu dùng"
+            },
+            {
+              "key": "C",
+              "text": "Chôn lấp rác thải tại các hố đất trống"
+            },
+            {
+              "key": "D",
+              "text": "Nghiền nhỏ rác thải mà không phân loại"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-25",
+          "label": "Câu 25",
+          "text": "Thạch quyển bao gồm thành phần nào của Trái Đất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lớp vỏ Trái Đất và phần trên cùng của lớp manti"
+            },
+            {
+              "key": "B",
+              "text": "Toàn bộ lõi trong và lõi ngoài Trái Đất"
+            },
+            {
+              "key": "C",
+              "text": "Chỉ bao gồm tầng đất canh tác nông nghiệp"
+            },
+            {
+              "key": "D",
+              "text": "Các tầng nước ngầm và đại dương"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-26",
+          "label": "Câu 26",
+          "text": "Giải pháp nào sau đây thuộc nhóm giảm nhẹ biến đổi khí hậu (mitigation)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chuyển dịch từ nhiên liệu hóa thạch sang năng lượng tái tạo (điện gió, điện mặt trời)"
+            },
+            {
+              "key": "B",
+              "text": "Xây dựng bờ kè chống sạt lở bờ biển"
+            },
+            {
+              "key": "C",
+              "text": "Chuyển đổi giống lúa chịu mặn tại đồng bằng"
+            },
+            {
+              "key": "D",
+              "text": "Lắp đặt hệ thống cảnh báo lũ sớm"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-27",
+          "label": "Câu 27",
+          "text": "Nhóm nguồn năng lượng nào dưới đây được xếp vào loại năng lượng tái tạo / vô tận?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Than đá, dầu mỏ, khí tự nhiên"
+            },
+            {
+              "key": "B",
+              "text": "Năng lượng mặt trời, năng lượng gió, thủy triều"
+            },
+            {
+              "key": "C",
+              "text": "Dầu mỏ, than bùn, đá phiến dầu"
+            },
+            {
+              "key": "D",
+              "text": "Than đá, năng lượng hạt nhân từ nhiên liệu hóa thạch, khí đốt Đề Thi & Đáp Án Môn Khoa Học Môi Trường Page 4 of 6"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-28",
+          "label": "Câu 28",
+          "text": "Khi con người khai thác thủy sản, gỗ, nước ngọt hoặc dược liệu từ tự nhiên, đó là khai thác dạng dịch vụ hệ sinh thái nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dịch vụ cung cấp (Provisioning services)"
+            },
+            {
+              "key": "B",
+              "text": "Dịch vụ văn hóa (Cultural services)"
+            },
+            {
+              "key": "C",
+              "text": "Dịch vụ điều tiết khí hậu"
+            },
+            {
+              "key": "D",
+              "text": "Dịch vụ thẩm mỹ và tâm linh"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-29",
+          "label": "Câu 29",
+          "text": "Hiện tượng lớp không khí lạnh sát mặt đất bị lớp không khí ấm phía trên đè nén, cản trở sự khuếch tán chất ô nhiễm lên cao gọi là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nghịch nhiệt khí quyển"
+            },
+            {
+              "key": "B",
+              "text": "Thủy triều đỏ"
+            },
+            {
+              "key": "C",
+              "text": "Xâm nhập mặn"
+            },
+            {
+              "key": "D",
+              "text": "Sa mạc hóa"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-30",
+          "label": "Câu 30",
+          "text": "Khái niệm phát triển bền vững nổi tiếng trong Báo cáo Brundtland (1987) nhấn mạnh:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đáp ứng nhu cầu của hiện tại mà không làm tổn hại đến khả năng đáp ứng nhu cầu của các thế hệ tương lai"
+            },
+            {
+              "key": "B",
+              "text": "Tăng trưởng kinh tế bằng mọi giá trước, bảo vệ môi trường tính sau"
+            },
+            {
+              "key": "C",
+              "text": "Ngừng toàn bộ hoạt động khai thác tài nguyên"
+            },
+            {
+              "key": "D",
+              "text": "Chỉ tập trung phát triển ở các đô thị lớn"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-31",
+          "label": "Câu 31",
+          "text": "Hệ sinh thái nào dưới đây có mức độ đa dạng sinh học biển rất cao?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Rạn san hô"
+            },
+            {
+              "key": "B",
+              "text": "Bãi cát trống trọc không thực vật"
+            },
+            {
+              "key": "C",
+              "text": "Vùng nước thải công nghiệp chưa xử lý"
+            },
+            {
+              "key": "D",
+              "text": "Bể chứa nước bê tông kín"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-32",
+          "label": "Câu 32",
+          "text": "Yếu tố nào sau đây KHÔNG phải là nguyên nhân làm suy giảm đa dạng sinh học?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thành lập và bảo vệ tốt các vườn quốc gia, khu bảo tồn"
+            },
+            {
+              "key": "B",
+              "text": "Phá rừng và chuyển đổi mục đích sử dụng đất tự nhiên"
+            },
+            {
+              "key": "C",
+              "text": "Xâm lấn của các loài ngoại lai gây hại"
+            },
+            {
+              "key": "D",
+              "text": "Ô nhiễm môi trường và săn bắt quá mức"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-33",
+          "label": "Câu 33",
+          "text": "Nhóm chất nào từng gây suy giảm nghiêm trọng tầng ozone ở tầng bình lưu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "CFC (Chlorofluorocarbons)"
+            },
+            {
+              "key": "B",
+              "text": "Oxi phân tử (O2)"
+            },
+            {
+              "key": "C",
+              "text": "Nitơ phân tử (N2)"
+            },
+            {
+              "key": "D",
+              "text": "Hơi nước tinh khiết Đề Thi & Đáp Án Môn Khoa Học Môi Trường Page 5 of 6"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-34",
+          "label": "Câu 34",
+          "text": "Trong chuỗi thức ăn, năng lượng truyền qua các bậc dinh dưỡng luôn nhỏ hơn 100% chủ yếu vì:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phần lớn năng lượng bị tiêu hao qua hô hấp, tỏa nhiệt và chất thải ở mỗi bậc dinh dưỡng"
+            },
+            {
+              "key": "B",
+              "text": "Sinh vật bậc sau không tiêu hóa được thức ăn"
+            },
+            {
+              "key": "C",
+              "text": "Năng lượng tự biến mất trong không gian"
+            },
+            {
+              "key": "D",
+              "text": "Sinh vật sản xuất không hấp thụ ánh sáng"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-35",
+          "label": "Câu 35",
+          "text": "Quá trình rừng và thảm thực vật hấp thụ CO2, điều hòa dòng chảy và lọc nước thuộc nhóm dịch vụ hệ sinh thái nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dịch vụ điều tiết (Regulating services)"
+            },
+            {
+              "key": "B",
+              "text": "Dịch vụ cung cấp lương thực"
+            },
+            {
+              "key": "C",
+              "text": "Dịch vụ giải trí du lịch"
+            },
+            {
+              "key": "D",
+              "text": "Dịch vụ xây dựng hạ tầng"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-36",
+          "label": "Câu 36",
+          "text": "Nước mưa được coi là mưa axit khi có giá trị độ pH như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "pH < 5.6"
+            },
+            {
+              "key": "B",
+              "text": "pH = 7.0"
+            },
+            {
+              "key": "C",
+              "text": "pH > 8.0"
+            },
+            {
+              "key": "D",
+              "text": "pH từ 6.5 đến 7.5"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-37",
+          "label": "Câu 37",
+          "text": "Thứ tự giảm dần về tổng lượng nước trên Trái Đất là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đại dương > Băng tuyết > Nước ngầm > Ao, hồ, sông, suối, khí quyển"
+            },
+            {
+              "key": "B",
+              "text": "Nước ngầm > Đại dương > Băng tuyết > Sông hồ"
+            },
+            {
+              "key": "C",
+              "text": "Sông hồ > Đại dương > Băng tuyết > Nước ngầm"
+            },
+            {
+              "key": "D",
+              "text": "Băng tuyết > Đại dương > Nước ngầm > Sông hồ"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-38",
+          "label": "Câu 38",
+          "text": "Khoản tiền người dân và tổ chức đóng góp định kỳ để chi trả cho công tác thu gom, vận chuyển và xử lý rác thải sinh hoạt gọi là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phí dịch vụ thu gom, vận chuyển và xử lý chất thải rắn sinh hoạt"
+            },
+            {
+              "key": "B",
+              "text": "Thuế xuất nhập khẩu"
+            },
+            {
+              "key": "C",
+              "text": "Lệ phí trước bạ"
+            },
+            {
+              "key": "D",
+              "text": "Tiền phạt vi phạm giao thông"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-39",
+          "label": "Câu 39",
+          "text": "Trong quản lý môi trường, phương châm nào được ưu tiên hàng đầu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phòng ngừa tác động xấu và suy thoái môi trường từ sớm"
+            },
+            {
+              "key": "B",
+              "text": "Chỉ xử lý khi ô nhiễm đã gây hậu quả nghiêm trọng"
+            },
+            {
+              "key": "C",
+              "text": "Chờ công nghệ mới rồi mới quản lý"
+            },
+            {
+              "key": "D",
+              "text": "Đẩy toàn bộ trách nhiệm cho thế hệ sau"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797314426157-40",
+          "label": "Câu 40",
+          "text": "Một quốc gia được coi là đang 'thâm hụt sinh thái' khi nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dấu chân sinh thái lớn hơn sức tải sinh học của quốc gia đó"
+            },
+            {
+              "key": "B",
+              "text": "Dấu chân sinh thái nhỏ hơn sức tải sinh học"
+            },
+            {
+              "key": "C",
+              "text": "Diện tích rừng tăng nhanh qua từng năm"
+            },
+            {
+              "key": "D",
+              "text": "Mức tiêu thụ năng lượng tái tạo đạt 100% Đề Thi & Đáp Án Môn Khoa Học Môi Trường Page 6 of 6"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        }
+      ]
+    },
+    {
+      "id": "exam-1797106411684",
+      "title": "Trắc nghiệm Pin nhiên liệu Hình 4.9",
+      "code": "129",
+      "subject": "Tổng hợp",
+      "durationMinutes": 50,
+      "description": "Đề trắc nghiệm Tổng hợp gồm 20 câu hỏi.",
+      "sourceType": "admin",
+      "createdAt": "2026-12-12T20:13:31.684Z",
+      "questions": [
+        {
+          "id": "q-1797106314485-1",
+          "label": "Câu 1",
+          "text": "Theo Hình 4.9, chất điện phân được sử dụng trong pin nhiên liệu của xe buýt hydrogen – oxygen là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dung dịch KOH đặc (30–40%)"
+            },
+            {
+              "key": "B",
+              "text": "Màng trao đổi proton (PEM)"
+            },
+            {
+              "key": "C",
+              "text": "Hỗn hợp NH4Cl và ZnCl2 dạng bột nhão"
+            },
+            {
+              "key": "D",
+              "text": "Dung dịch H2SO4 loãng"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-2",
+          "label": "Câu 2",
+          "text": "Trong sơ đồ nguyên lý hoạt động của pin nhiên liệu (PEM) ở Hình 4.9, quá trình nào xảy ra tại điện cực âm (Anode)? + −",
+          "options": [
+            {
+              "key": "A",
+              "text": "O2 + 4H + 4e → 2H2O − −"
+            },
+            {
+              "key": "B",
+              "text": "2H2 + 4OH → 4H2O + 4e + −"
+            },
+            {
+              "key": "C",
+              "text": "H2 → 2H + 2e + −"
+            },
+            {
+              "key": "D",
+              "text": "2H + 2e → H2"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-3",
+          "label": "Câu 3",
+          "text": "Theo Hình 4.9, sản phẩm duy nhất được thải ra môi trường từ xe buýt chạy bằng pin nhiên liệu hydrogen – oxygen là chất nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khí carbon dioxide (CO2)"
+            },
+            {
+              "key": "B",
+              "text": "Nước (hơi nước H2O)"
+            },
+            {
+              "key": "C",
+              "text": "Khí nitrogen (N2) và bụi mịn"
+            },
+            {
+              "key": "D",
+              "text": "Khí hydrogen (H2) dư"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-4",
+          "label": "Câu 4",
+          "text": "Trong pin nhiên liệu PEM minh họa ở Hình 4.9, hạt mang điện nào di chuyển trực tiếp qua màng trao đổi proton từ Anode sang Cathode? −",
+          "options": [
+            {
+              "key": "A",
+              "text": "Electron (e ) −"
+            },
+            {
+              "key": "B",
+              "text": "Ion hydroxide (OH ) +"
+            },
+            {
+              "key": "C",
+              "text": "Ion hydrogen (H )"
+            },
+            {
+              "key": "D",
+              "text": "Phân tử oxygen (O2) Bài tập Trắc nghiệm Pin nhiên liệu (Hình 4.9) Page 1 of 6"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-5",
+          "label": "Câu 5",
+          "text": "Theo Hình 4.9, nguồn điện năng sinh ra từ pin nhiên liệu H2 – O2 trên xe buýt được cung cấp trực tiếp cho bộ phận nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bình chứa hydrogen để nén khí nhiên liệu"
+            },
+            {
+              "key": "B",
+              "text": "Động cơ điện để vận hành bánh xe"
+            },
+            {
+              "key": "C",
+              "text": "Màng trao đổi proton (PEM) để tách ion"
+            },
+            {
+              "key": "D",
+              "text": "Bộ phận làm ngưng tụ hơi nước thải ra"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-6",
+          "label": "Câu 6",
+          "text": "Dựa vào sơ đồ nguyên lý hoạt động ở Hình 4.9, phản ứng hóa học xảy ra tại điện cực dương (Cathode) của pin nhiên liệu PEM là gì? + −",
+          "options": [
+            {
+              "key": "A",
+              "text": "O2 + 4H + 4e → 2H2O − −"
+            },
+            {
+              "key": "B",
+              "text": "O2 + 2H2O + 4e → 4OH + −"
+            },
+            {
+              "key": "C",
+              "text": "H2 → 2H + 2e + −"
+            },
+            {
+              "key": "D",
+              "text": "2H2O → O2 + 4H + 4e"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-7",
+          "label": "Câu 7",
+          "text": "Đối chiếu với phương tiện sử dụng nhiên liệu hóa thạch ở góc trái Hình 4.9, loại phương tiện truyền thống này thải ra những tác nhân ô nhiễm nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chỉ thải ra hơi nước và nhiệt năng"
+            },
+            {
+              "key": "B",
+              "text": "Khói thải, bụi mịn, NOx, CO2"
+            },
+            {
+              "key": "C",
+              "text": "Khí hydrogen và hơi nước tinh khiết"
+            },
+            {
+              "key": "D",
+              "text": "Khí oxygen và hơi nước"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-8",
+          "label": "Câu 8",
+          "text": "Trong Hình 4.9, hai chất phản ứng đầu vào được cấp cho pin nhiên liệu H2 – O2 trên xe buýt có nguồn gốc từ đâu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cả hydrogen và oxygen đều lấy trực tiếp từ không khí bên ngoài"
+            },
+            {
+              "key": "B",
+              "text": "Cả hydrogen và oxygen đều được nén chung trong một bình chứa"
+            },
+            {
+              "key": "C",
+              "text": "Hydrogen lấy từ bình chứa an toàn trên xe; oxygen lấy từ không khí"
+            },
+            {
+              "key": "D",
+              "text": "Hydrogen sinh ra từ điện phân nước trên xe; oxygen lấy từ bình chứa"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-9",
+          "label": "Câu 9",
+          "text": "Theo mục \"Lợi ích môi trường\" trong Hình 4.9, việc đưa xe buýt pin nhiên liệu vào giao thông đô thị mang lại ý nghĩa nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Loại bỏ hoàn toàn nhu cầu bảo dưỡng động cơ điện"
+            },
+            {
+              "key": "B",
+              "text": "Giảm ô nhiễm không khí, bảo vệ sức khỏe cộng đồng và môi trường đô thị"
+            },
+            {
+              "key": "C",
+              "text": "Tăng lượng khí CO2 có ích cho cây xanh đô thị"
+            },
+            {
+              "key": "D",
+              "text": "Cung cấp nguồn nước uống trực tiếp cho người dân"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-10",
+          "label": "Câu 10",
+          "text": "Kết hợp thông tin từ Hình 4.8 và Hình 4.9, nhận định nào sau đây là chính xác nhất về tác động môi trường của pin nhiên liệu màng trao đổi proton (PEM)? Bài tập Trắc nghiệm Pin nhiên liệu (Hình 4.9) Page 2 of 6",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nước thải ra từ ống xả pin nhiên liệu mặc nhiên dùng làm nước uống trực tiếp"
+            },
+            {
+              "key": "B",
+              "text": "Pin nhiên liệu hoàn toàn không gây bất kỳ tác động môi trường nào ở mọi giai đoạn"
+            },
+            {
+              "key": "C",
+              "text": "Tại chỗ xe chỉ thải ra hơi nước và tiếng ồn thấp, nhưng tác động toàn vòng đời còn phụ thuộc vào nguồn sản xuất, nén và vận chuyển hydrogen"
+            },
+            {
+              "key": "D",
+              "text": "Khi vận hành tại chỗ, xe vẫn phát thải một lượng nhỏ khí NOx do sử dụng không khí"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-11",
+          "label": "Câu 11",
+          "text": "Quan sát sơ đồ cấu tạo xe buýt ở Hình 4.9, bình chứa H2 được bố trí ở vị trí nào trên xe?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ngay phía sau bánh sau cùng của xe buýt"
+            },
+            {
+              "key": "B",
+              "text": "Ở khoang phía trước của xe buýt, dẫn khí sang khối pin nhiên liệu H2 – O2 ở giữa xe"
+            },
+            {
+              "key": "C",
+              "text": "Gắn trên nóc xe ở vị trí số (2) để lấy gió"
+            },
+            {
+              "key": "D",
+              "text": "Nằm chung bên trong động cơ điện ở trục bánh sau −"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-12",
+          "label": "Câu 12",
+          "text": "Trong sơ đồ nguyên lý hoạt động của pin nhiên liệu (PEM) ở Hình 4.9, dòng electron (e ) di chuyển như thế nào khi pin hoạt động?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đi xuyên trực tiếp qua màng trao đổi proton (PEM) từ Cathode sang Anode"
+            },
+            {
+              "key": "B",
+              "text": "Đi theo mạch ngoài qua tải tiêu thụ (bóng đèn) từ Anode (điện cực âm) sang Cathode (điện cực dương)"
+            },
+            {
+              "key": "C",
+              "text": "Đi theo mạch ngoài từ Cathode sang Anode rồi kết hợp với H2"
+            },
+            {
+              "key": "D",
+              "text": "Bị giữ lại hoàn toàn trong bình chứa H2 để duy trì áp suất"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-13",
+          "label": "Câu 13",
+          "text": "Theo sơ đồ nguyên lý hoạt động ở Hình 4.9, phản ứng tổng cộng xảy ra bên trong pin nhiên liệu hydrogen – oxygen trên xe buýt là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "2H2 + O2 → 2H2O"
+            },
+            {
+              "key": "B",
+              "text": "2H2O → 2H2 + O2 − −"
+            },
+            {
+              "key": "C",
+              "text": "H2 + 2OH → 2H2O + 2e"
+            },
+            {
+              "key": "D",
+              "text": "CH4 + 2O2 → CO2 + 2H2O"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314485-14",
+          "label": "Câu 14",
+          "text": "Theo chú thích số (3) của Hình 4.9, vai trò chính của phản ứng kết hợp giữa H2 và O2 trong pin nhiên liệu là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đốt cháy nhiên liệu tạo nhiệt năng làm giãn nở khí đẩy piston"
+            },
+            {
+              "key": "B",
+              "text": "Tạo ra điện năng nhờ quá trình điện hóa qua chất điện phân là màng trao đổi proton (PEM)"
+            },
+            {
+              "key": "C",
+              "text": "Tách khí nitrogen ra khỏi không khí để làm sạch môi trường"
+            },
+            {
+              "key": "D",
+              "text": "Nén hơi nước thành nước lỏng để làm mát bình chứa hydrogen"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314486-15",
+          "label": "Câu 15",
+          "text": "Theo khung thông tin \"Lợi ích môi trường\" ở góc phải bên dưới Hình 4.9, có bao nhiêu lợi ích cốt lõi được liệt kê trực tiếp?",
+          "options": [
+            {
+              "key": "A",
+              "text": "2 lợi ích: Không phát thải khí độc hại và tiết kiệm chi phí nhiên liệu"
+            },
+            {
+              "key": "B",
+              "text": "3 lợi ích: Không phát thải khí độc hại (NOx, CO2, CO, bụi mịn); chỉ thải ra hơi nước; giảm ô nhiễm không khí, bảo vệ sức khỏe cộng đồng và môi trường đô thị"
+            },
+            {
+              "key": "C",
+              "text": "4 lợi ích: Không phát thải khí độc hại, tạo ra nước uống tinh khiết, giảm tiếng ồn và tái tạo nhiên liệu hóa thạch"
+            },
+            {
+              "key": "D",
+              "text": "3 lợi ích: Giảm tiếng ồn động cơ, tăng tốc độ xe buýt và hấp thụ khí CO2 trong đô thị Bài tập Trắc nghiệm Pin nhiên liệu (Hình 4.9) Page 3 of 6"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314486-16",
+          "label": "Câu 16",
+          "text": "So với khí thải của phương tiện nhiên liệu hóa thạch được ghi chú ở góc trên bên trái Hình 4.9, khung \"Lợi ích môi trường\" cho biết pin nhiên liệu không phát thải thêm khí độc hại nào dưới đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khí carbon monoxide (CO)"
+            },
+            {
+              "key": "B",
+              "text": "Khí helium (He)"
+            },
+            {
+              "key": "C",
+              "text": "Khí neon (Ne)"
+            },
+            {
+              "key": "D",
+              "text": "Khí argon (Ar)"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314486-17",
+          "label": "Câu 17",
+          "text": "Trong sơ đồ nguyên lý hoạt động ở Hình 4.9, chất khí dư hoặc sản phẩm thoát ra ở phía điện cực dương (Cathode) gồm những thành phần nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khí H2 chưa phản ứng và khí CO2"
+            },
+            {
+              "key": "B",
+              "text": "Hơi nước (H2O) tạo thành từ phản ứng điện hóa (cùng phần không khí/O2 còn lại)"
+            },
+            {
+              "key": "C",
+              "text": "Khí NOx và hơi nước ngưng tụ"
+            },
+            {
+              "key": "D",
+              "text": "Chỉ có khí O2 tinh khiết thoát ra"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314486-18",
+          "label": "Câu 18",
+          "text": "Kết hợp Hình 4.8 và sơ đồ nguyên lý ở Hình 4.9, lớp xúc tác tiếp xúc trực tiếp với hai mặt của màng trao đổi proton (PEM) ở cả Anode và Cathode thường dùng vật liệu nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thanh than chì bọc lớp MnO2"
+            },
+            {
+              "key": "B",
+              "text": "Lá kẽm (Zn) nguyên chất"
+            },
+            {
+              "key": "C",
+              "text": "Lớp xúc tác Pt/C (platinum trên nền carbon)"
+            },
+            {
+              "key": "D",
+              "text": "Hỗn hợp HgO và bột than"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314486-19",
+          "label": "Câu 19",
+          "text": "Đọc thông điệp chủ đề nằm ngay dưới tiêu đề lớn \"XE BUÝT CHẠY BẰNG PIN NHIÊN LIỆU HYDROGEN – OXYGEN\" trong Hình 4.9, cụm từ nào mô tả định hướng ứng dụng của công nghệ này?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Năng lượng dự phòng cho công nghiệp nặng"
+            },
+            {
+              "key": "B",
+              "text": "Năng lượng sạch cho giao thông đô thị"
+            },
+            {
+              "key": "C",
+              "text": "Nguồn điện sơ cấp dùng một lần cho thiết bị cầm tay"
+            },
+            {
+              "key": "D",
+              "text": "Nhiên liệu hóa thạch cải tiến cho vận tải đường dài"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797106314486-20",
+          "label": "Câu 20",
+          "text": "Đối chiếu pin nhiên liệu PEM trong Hình 4.9 với Ví dụ: Pin oxygen – hydrogen – kiềm ngay bên dưới Hình 4.9 (trang 264), điểm khác biệt cơ bản về chất điện li và bán phản ứng tại Anode là gì? + −",
+          "options": [
+            {
+              "key": "A",
+              "text": "Pin PEM dùng màng trao đổi proton (Anode: H2 → 2H + 2e ), còn pin kiềm dùng dung dịch KOH − − (Anode: 2H2 + 4OH → 4H2O + 4e )"
+            },
+            {
+              "key": "B",
+              "text": "Pin PEM dùng dung dịch KOH (30–40%), còn pin kiềm dùng màng trao đổi proton (PEM) + −"
+            },
+            {
+              "key": "C",
+              "text": "Cả hai loại pin đều dùng dung dịch H2SO4 làm chất điện li và cùng có bán phản ứng H2 → 2H + 2e"
+            },
+            {
+              "key": "D",
+              "text": "Pin PEM tạo ra khí CO2 ở Anode, còn pin kiềm tạo ra hơi nước ở Cathode Bài tập Trắc nghiệm Pin nhiên liệu (Hình 4.9) Page 4 of 6 Phần II. Đáp án và giải thích chi tiết Câu Đáp án Căn cứ theo tài liệu (Hình 4.8 & Hình 4.9) 1 B Chú thích mục (3) Hình 4.9 ghi rõ: \"Chất điện phân là màng trao đổi proton (PEM)\". 2 C Trong sơ đồ nguyên lý hoạt động ở Hình 4.9, tại Anode (điện cực âm) xảy ra quá trình oxi hóa: + − H2 → 2H + 2e . 3 B Chú thích mục (5) và bảng Lợi ích môi trường khẳng định: \"Sản phẩm duy nhất thải ra là nước (hơi nước)\". 4 C Màng trao đổi proton (PEM) chỉ cho các ion H+ (proton) đi xuyên qua từ Anode sang Cathode; − electron (e ) đi theo mạch ngoài. 5 B Chú thích mục (4) Hình 4.9 nêu: \"Điện năng cung cấp cho động cơ điện, vận hành bánh xe\". 6 A Tại Cathode (điện cực dương) trong môi trường màng trao đổi proton, O2 nhận proton và + − electron tạo thành nước: O2 + 4H + 4e → 2H2O. 7 B Góc trên bên trái Hình 4.9 minh họa phương tiện sử dụng nhiên liệu hóa thạch phát thải khói thải, bụi mịn, NOx, CO2. 8 C Mục (1) cho biết hydrogen được lưu trữ trong bình chứa an toàn trên xe; mục (2) cho biết oxygen được lấy trực tiếp từ không khí. 9 B Mục thứ ba trong khung Lợi ích môi trường nêu rõ tác dụng giảm ô nhiễm không khí, bảo vệ sức khỏe cộng đồng và môi trường đô thị. 10 C Đoạn kết dưới Hình 4.8 (trang 263) lưu ý tác động môi trường toàn vòng đời còn phụ thuộc nguồn sản xuất, nén/vận chuyển H2 và vật liệu; nước tạo thành không mặc nhiên là nước uống. 11 B Hình vẽ mặt cắt xe buýt trong Hình 4.9 cho thấy Bình chứa H2 đặt ở khoang phía trước, nối ống dẫn khí H2 tới khối Pin nhiên liệu H2 – O2 nằm ở giữa xe. 12 B Trên sơ đồ nguyên lý Hình 4.9, mũi tên e− đi theo dây dẫn mạch ngoài qua bóng đèn từ Anode (điện cực âm) sang Cathode (điện cực dương). 13 A Cộng hai bán phản ứng tại Anode (2H → 4H+ + 4e−) và Cathode (O + 4H+ + 4e− → 2H O) thu 2 2 2 được phương trình tổng cộng: 2H2 + O2 → 2H2O. 14 B Chú thích (3) ghi rõ: \"Trong pin nhiên liệu, H2 kết hợp với O2 tạo ra điện năng. Chất điện phân là màng trao đổi proton (PEM)\". 15 B Khung Lợi ích môi trường ở góc phải dưới Hình 4.9 trình bày đúng 3 biểu tượng tương ứng 3 ý trên. 16 A Góc trái liệt kê NOx, CO2, bụi mịn, trong khi khung Lợi ích môi trường bổ sung thêm CO vào danh sách khí độc hại không phát thải: (NOx, CO2, CO, bụi mịn). 17 B Tại Cathode, phản ứng O + 4H+ + 4e− → 2H O tạo ra H O (hơi nước) thoát ra ngoài ở mũi tên 2 2 2 góc dưới bên phải sơ đồ. Bài tập Trắc nghiệm Pin nhiên liệu (Hình 4.9) Page 5 of 6 Câu Đáp án Căn cứ theo tài liệu (Hình 4.8 & Hình 4.9) 18 C Hình 4.8 (trang 263) chú thích rõ hai lớp tiếp xúc hai bên màng trao đổi proton (PEM) đều là Lớp xúc tác (Pt/C). 19 B Dòng phụ đề ngay dưới tiêu đề chính của Hình 4.9 ghi nguyên văn: \"Năng lượng sạch cho giao thông đô thị\". 20 A Hình 4.9 minh họa pin PEM dùng màng trao đổi proton (Anode: H → 2H+ + 2e−), trong khi ví 2 dụ ngay dưới Hình 4.9 là pin kiềm dùng dung dịch KOH (30–40%) với bán phản ứng Anode: − − 2H2 + 4OH → 4H2O + 4e . Bài tập Trắc nghiệm Pin nhiên liệu (Hình 4.9) Page 6 of 6"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        }
+      ]
+    },
+    {
+      "id": "exam-1797104198703",
+      "title": "Hoá",
+      "code": "172",
+      "subject": "Tổng hợp",
+      "durationMinutes": 50,
+      "description": "Đề trắc nghiệm Tổng hợp gồm 50 câu hỏi.",
+      "sourceType": "admin",
+      "createdAt": "2026-12-12T19:36:38.703Z",
+      "questions": [
+        {
+          "id": "q-1797103910533-1",
+          "label": "Câu 14",
+          "text": "Tính ΔH° của phản ứng: 298 2Mg(r) + CO (k) → 2MgO(r) + C(than chì) 2 −1 −1 Biết: ΔH° [CO (k)] = −393,5 kJ·mol ; ΔH° [MgO(r)] = −601,8 kJ·mol . 298,tt 2 298,tt",
+          "options": [
+            {
+              "key": "A",
+              "text": "+208,3 kJ"
+            },
+            {
+              "key": "B",
+              "text": "−208,3 kJ"
+            },
+            {
+              "key": "C",
+              "text": "+810,1 kJ"
+            },
+            {
+              "key": "D",
+              "text": "−810,1 kJ"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-2",
+          "label": "Câu 15",
+          "text": "Chọn phương án sai: Các đại lượng dưới đây đều là hàm trạng thái:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Entanpi, nhiệt dung đẳng áp"
+            },
+            {
+              "key": "B",
+              "text": "Nhiệt độ, áp suất"
+            },
+            {
+              "key": "C",
+              "text": "Nhiệt, công"
+            },
+            {
+              "key": "D",
+              "text": "Nội năng, nhiệt dung đẳng tích"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-3",
+          "label": "Câu 16",
+          "text": "Chọn trường hợp đúng: Đại lượng nào sau đây là hàm trạng thái có thuộc tính cường độ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhiệt độ T"
+            },
+            {
+              "key": "B",
+              "text": "Công chống áp suất ngoài A"
+            },
+            {
+              "key": "C",
+              "text": "Nội năng U"
+            },
+            {
+              "key": "D",
+              "text": "Thể tích V"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-4",
+          "label": "Câu 17",
+          "text": "Chọn phương án đúng: NO(k) + ½O (k) → NO (k); ΔH° = −13,5 kcal 2 2 298 Phản ứng được thực hiện trong bình kín có thể tích không đổi, sau phản ứng được đưa về nhiệt độ ban đầu. Hệ như thế là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hệ cô lập"
+            },
+            {
+              "key": "B",
+              "text": "Hệ kín và đồng thể"
+            },
+            {
+              "key": "C",
+              "text": "Hệ kín và dị thể"
+            },
+            {
+              "key": "D",
+              "text": "Hệ cô lập và đồng thể"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-5",
+          "label": "Câu 18",
+          "text": "Chọn phương án sai:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hệ đoạn nhiệt không trao đổi nhiệt với môi trường nhưng vẫn có thể trao đổi công; hệ đoạn nhiệt có thể là hệ kín hoặc hệ hở."
+            },
+            {
+              "key": "B",
+              "text": "Hệ hở có thể trao đổi cả vật chất và năng lượng với môi trường."
+            },
+            {
+              "key": "C",
+              "text": "Hệ cô lập không trao đổi vật chất, nhiệt và công với môi trường."
+            },
+            {
+              "key": "D",
+              "text": "Hệ kín không trao đổi vật chất và cũng không thể trao đổi năng lượng với môi trường."
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-6",
+          "label": "Câu 19",
+          "text": "Chọn phát biểu chính xác và đầy đủ của định luật Hess:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hiệu ứng nhiệt đẳng áp hoặc đẳng tích chỉ phụ thuộc trạng thái đầu và trạng thái cuối, không phụ thuộc đường đi của quá trình."
+            },
+            {
+              "key": "B",
+              "text": "Hiệu ứng nhiệt của mọi quá trình chỉ phụ thuộc bản chất của chất đầu và sản phẩm."
+            },
+            {
+              "key": "C",
+              "text": "Hiệu ứng nhiệt đẳng áp hoặc đẳng tích chỉ phụ thuộc bản chất, không phụ thuộc trạng thái của các chất."
+            },
+            {
+              "key": "D",
+              "text": "Chỉ hiệu ứng nhiệt đẳng áp mới không phụ thuộc đường đi của quá trình."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-7",
+          "label": "Câu 20",
+          "text": "Chọn phương án đúng: ΔH của một quá trình hóa học khi hệ chuyển từ trạng thái thứ nhất (I) sang trạng thái thứ hai (II) bằng những cách khác nhau có đặc điểm:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Có thể cho biết mức độ chuyển hóa của phản ứng."
+            },
+            {
+              "key": "B",
+              "text": "Không phụ thuộc cách tiến hành quá trình giữa cùng hai trạng thái."
+            },
+            {
+              "key": "C",
+              "text": "Luôn cho biết chiều tự diễn biến của quá trình ở nhiệt độ cao."
+            },
+            {
+              "key": "D",
+              "text": "Là thước đo trực tiếp mức độ hỗn loạn của hệ."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-8",
+          "label": "Câu 21",
+          "text": "Chọn phát biểu đúng về ΔH° của một phản ứng hóa học: 298",
+          "options": [
+            {
+              "key": "A",
+              "text": "Không thay đổi khi nhiệt độ thay đổi nhưng vẫn giữ nguyên ký hiệu ΔH° . 298"
+            },
+            {
+              "key": "B",
+              "text": "Phụ thuộc đường đi từ chất đầu đến sản phẩm."
+            },
+            {
+              "key": "C",
+              "text": "Phụ thuộc cách viết và hệ số tỷ lượng của phương trình phản ứng."
+            },
+            {
+              "key": "D",
+              "text": "Không phụ thuộc bản chất và trạng thái của chất đầu, sản phẩm."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-9",
+          "label": "Câu 22",
+          "text": "Chọn phương án đúng: Trong điều kiện đẳng tích, phản ứng phát nhiệt là phản ứng có:",
+          "options": [
+            {
+              "key": "A",
+              "text": "A < 0"
+            },
+            {
+              "key": "B",
+              "text": "ΔU > 0"
+            },
+            {
+              "key": "C",
+              "text": "A > 0"
+            },
+            {
+              "key": "D",
+              "text": "ΔU < 0"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-10",
+          "label": "Câu 25",
+          "text": "Chọn phương án đúng: Trong một chu trình, công hệ nhận là 2 kcal. Tính nhiệt mà hệ trao đổi:",
+          "options": [
+            {
+              "key": "A",
+              "text": "−2 kcal"
+            },
+            {
+              "key": "B",
+              "text": "+4 kcal"
+            },
+            {
+              "key": "C",
+              "text": "+2 kcal"
+            },
+            {
+              "key": "D",
+              "text": "0"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-11",
+          "label": "Câu 26",
+          "text": "Chọn phương án đúng: Một hệ có nội năng giảm (ΔU < 0), khi đi từ trạng thái 1 sang trạng thái 2 trong điều kiện đẳng áp. Biết rằng trong quá trình biến đổi này hệ tỏa nhiệt (ΔH < 0), vậy hệ:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sinh ra công"
+            },
+            {
+              "key": "B",
+              "text": "Nhận công"
+            },
+            {
+              "key": "C",
+              "text": "Không trao đổi công"
+            },
+            {
+              "key": "D",
+              "text": "Không dự đoán được dấu của công"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-12",
+          "label": "Câu 27",
+          "text": "Chọn phương án đúng: Trong điều kiện đẳng áp, ở một nhiệt độ xác định, phản ứng: A(r) + 2B(k) → C(k) + 2D(k) là phản ứng tỏa nhiệt. Vậy:",
+          "options": [
+            {
+              "key": "A",
+              "text": "|ΔU| < |ΔH|"
+            },
+            {
+              "key": "B",
+              "text": "|ΔU| = |ΔH|"
+            },
+            {
+              "key": "C",
+              "text": "|ΔU| > |ΔH|"
+            },
+            {
+              "key": "D",
+              "text": "Chưa đủ dữ liệu để so sánh"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-13",
+          "label": "Câu 33",
+          "text": "Chọn phương án đúng: Phản ứng: Mg(r) + ½O (k) → MgO(r) là phản ứng tỏa nhiệt mạnh. Xét dấu ΔH°, ΔS°, ΔG° của 2 phản ứng này ở 25 °C:",
+          "options": [
+            {
+              "key": "A",
+              "text": "ΔH° < 0; ΔS° < 0; ΔG° < 0"
+            },
+            {
+              "key": "B",
+              "text": "ΔH° > 0; ΔS° > 0; ΔG° > 0"
+            },
+            {
+              "key": "C",
+              "text": "ΔH° < 0; ΔS° > 0; ΔG° > 0"
+            },
+            {
+              "key": "D",
+              "text": "ΔH° > 0; ΔS° > 0; ΔG° < 0"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-14",
+          "label": "Câu 34",
+          "text": "Chọn phương án đúng: Phản ứng H O (l) → H O(l) + ½O (k) tỏa nhiệt, vậy phản ứng này có: 2 2 2 2",
+          "options": [
+            {
+              "key": "A",
+              "text": "ΔH > 0; ΔS < 0; ΔG < 0 ở nhiệt độ thường."
+            },
+            {
+              "key": "B",
+              "text": "ΔH > 0; ΔS > 0; ΔG > 0 ở nhiệt độ thường."
+            },
+            {
+              "key": "C",
+              "text": "ΔH < 0; ΔS > 0; ΔG < 0 ở nhiệt độ thường."
+            },
+            {
+              "key": "D",
+              "text": "ΔH < 0; ΔS > 0; ΔG > 0 ở nhiệt độ thường."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-15",
+          "label": "Câu 35",
+          "text": "Với phản ứng 2A(r) + B(l) → 2C(r) + D(l), chỉ từ trạng thái pha của các chất có thể kết luận gì về ΔS°?",
+          "options": [
+            {
+              "key": "A",
+              "text": "ΔS° = 0"
+            },
+            {
+              "key": "B",
+              "text": "ΔS° > 0"
+            },
+            {
+              "key": "C",
+              "text": "ΔS° < 0"
+            },
+            {
+              "key": "D",
+              "text": "Không đủ dữ kiện; cần biết entropi mol chuẩn của các chất."
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-16",
+          "label": "Câu 36",
+          "text": "Cho phản ứng: 2NO + 2H → N + 2H O 2 2 2 Biết rằng: khi tăng nồng độ NO lên gấp đôi thì tốc độ phản ứng tăng 4 lần, còn khi tăng nồng độ H lên gấp đôi thì tốc độ phản ứng tăng lên 2 lần. Phản ứng trên có phương trình tốc độ là: 2",
+          "options": [
+            {
+              "key": "A",
+              "text": "v = k[NO][H ]"
+            },
+            {
+              "key": "B",
+              "text": "v = k[NO]2[H ]2 2 2 2 2"
+            },
+            {
+              "key": "C",
+              "text": "v = k[NO] [H ]"
+            },
+            {
+              "key": "D",
+              "text": "v = k[NO][H ] 2 2"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-17",
+          "label": "Câu 39",
+          "text": "Chọn câu sai: Tốc độ phản ứng phụ thuộc vào:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Diện tích bề mặt tiếp xúc giữa các chất phản ứng."
+            },
+            {
+              "key": "B",
+              "text": "Nồng độ hoặc hoạt độ của các chất tham gia phản ứng."
+            },
+            {
+              "key": "C",
+              "text": "Thời gian đã trôi qua, như một biến độc lập không thông qua thành phần của hệ."
+            },
+            {
+              "key": "D",
+              "text": "Sự có mặt của chất xúc tác. Phần 2: Cân Bằng Hóa Học"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-18",
+          "label": "Câu 2",
+          "text": "Cho phản ứng: Fe O (r) + 3CO(k) ⇌ 2Fe(r) + 3CO (k); hằng số cân bằng K có dạng: 2 3 2 P 3 3 3 3",
+          "options": [
+            {
+              "key": "A",
+              "text": "K = (P(CO )/P°) (P(CO)/P°)"
+            },
+            {
+              "key": "B",
+              "text": "K = (P(CO )/P°) /(P(CO)/P°) P 2 P 2 3 3 3"
+            },
+            {
+              "key": "C",
+              "text": "K = (P(CO)/P°) /(P(CO )/P°)"
+            },
+            {
+              "key": "D",
+              "text": "K = (P(CO )/P°) /(P(CO)/P°) P 2 P 2"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-19",
+          "label": "Câu 4",
+          "text": "Chọn ý đúng: Tác động nào sẽ làm tăng hiệu suất phản ứng: CaCO (r) ⇌ CaO(r) + 3 CO (k); ΔH° > 0 2",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giảm nhiệt độ"
+            },
+            {
+              "key": "B",
+              "text": "Tăng nhiệt độ"
+            },
+            {
+              "key": "C",
+              "text": "Tăng áp suất"
+            },
+            {
+              "key": "D",
+              "text": "Tăng nồng độ CO 2"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-20",
+          "label": "Câu 5",
+          "text": "Kết luận nào dưới đây là đúng khi một phản ứng thuận nghịch có ΔG° < 0:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hằng số cân bằng của phản ứng bằng 1."
+            },
+            {
+              "key": "B",
+              "text": "Hằng số cân bằng của phản ứng nhỏ hơn 1."
+            },
+            {
+              "key": "C",
+              "text": "Hằng số cân bằng của phản ứng lớn hơn 1."
+            },
+            {
+              "key": "D",
+              "text": "Hằng số cân bằng của phản ứng nhỏ hơn 0."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-21",
+          "label": "Câu 6",
+          "text": "Cho phản ứng thuận nghịch sau: 2SO (k) + O (k) ⇌ 2SO (k); ΔH° = −197,8 kJ 2 2 3 Để tăng hiệu suất phản ứng, thu nhiều SO , biện pháp nào sau đây không nên dùng: 3",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dùng lượng dư không khí"
+            },
+            {
+              "key": "B",
+              "text": "Giảm nồng độ SO 3"
+            },
+            {
+              "key": "C",
+              "text": "Tăng áp suất"
+            },
+            {
+              "key": "D",
+              "text": "Giảm áp suất"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-22",
+          "label": "Câu 7",
+          "text": "Cho phản ứng thuận nghịch sau: H (k) + I (k) ⇌ 2HI(k). Chọn phát biểu đúng: 2 2",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khi tăng áp suất, cân bằng chuyển dịch theo chiều nghịch."
+            },
+            {
+              "key": "B",
+              "text": "Khi giảm áp suất, cân bằng chuyển dịch theo chiều thuận."
+            },
+            {
+              "key": "C",
+              "text": "Thay đổi áp suất không làm chuyển dịch cân bằng này ở nhiệt độ không đổi."
+            },
+            {
+              "key": "D",
+              "text": "Khi tăng áp suất, cân bằng chuyển dịch theo chiều thuận."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-23",
+          "label": "Câu 18",
+          "text": "Cho các phát biểu sau: 1. Khi một hệ đang cân bằng bị biến đổi áp suất, nhiệt độ hoặc hoạt độ của cấu tử, hệ sẽ diễn biến theo chiều làm giảm tác động của biến đổi đó và thiết lập cân bằng mới. 2. Khi tăng nhiệt độ, cân bằng sẽ chuyển dịch theo chiều phản ứng tỏa nhiệt; khi giảm nhiệt độ, cân bằng sẽ chuyển dịch theo chiều phản ứng thu nhiệt. 3. Hằng số cân bằng của một phản ứng là một đại lượng không đổi ở nhiệt độ xác định. 4. Khi tăng hoạt độ của một chất khí hoặc chất tan có mặt trong biểu thức thương số phản ứng, cân bằng chuyển dịch theo chiều tiêu thụ bớt chất đó, nếu các điều kiện khác không đổi.",
+          "options": [
+            {
+              "key": "A",
+              "text": "1 và 3"
+            },
+            {
+              "key": "B",
+              "text": "1 và 4"
+            },
+            {
+              "key": "C",
+              "text": "1 và 2"
+            },
+            {
+              "key": "D",
+              "text": "1, 3 và 4"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-24",
+          "label": "Câu 19",
+          "text": "Chọn giải pháp hợp lý nhất: N (k) + O (k) ⇌ 2NO(k); ΔH > 0 2 2 Để thu được nhiều NO ta có thể dùng các biện pháp:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tăng áp suất và giảm nhiệt độ."
+            },
+            {
+              "key": "B",
+              "text": "Giảm nhiệt độ."
+            },
+            {
+              "key": "C",
+              "text": "Tăng nhiệt độ."
+            },
+            {
+              "key": "D",
+              "text": "Giảm áp suất."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-25",
+          "label": "Câu 20",
+          "text": "Chọn câu đúng: CO(k) + Cl (k) ⇌ COCl (k); ΔH < 0 2 2 Sự thay đổi nào dưới đây dẫn đến cân bằng chuyển dịch theo chiều thuận:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tăng nhiệt độ."
+            },
+            {
+              "key": "B",
+              "text": "Giảm thể tích bình phản ứng bằng cách nén hệ."
+            },
+            {
+              "key": "C",
+              "text": "Giảm áp suất."
+            },
+            {
+              "key": "D",
+              "text": "Tăng nồng độ COCl . 2"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-26",
+          "label": "Câu 21",
+          "text": "Cho các phản ứng: 1. N (k) + O (k) ⇌ 2NO(k) (ΔH° > 0) | 2. N (k) + 3H (k) ⇌ 2NH (k) (ΔH° < 0) | 3. MgCO (r) ⇌ 2 2 2 2 3 3 MgO(r) + CO (k) (ΔH° > 0) 2 Với phản ứng nào ta nên dùng nhiệt độ cao và áp suất thấp để cân bằng chuyển dịch theo chiều thuận?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phản ứng (1)."
+            },
+            {
+              "key": "B",
+              "text": "Phản ứng (3)."
+            },
+            {
+              "key": "C",
+              "text": "Phản ứng (2)."
+            },
+            {
+              "key": "D",
+              "text": "Phản ứng (1) và (2)."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-27",
+          "label": "Câu 22",
+          "text": "Chọn trường hợp đúng: 2NO (k) (nâu) ⇌ N O (k) (không màu); ΔH° = −14 kcal 2 2 4 298 Trong bốn trường hợp dưới, màu nâu của NO sẽ đậm nhất khi: 2",
+          "options": [
+            {
+              "key": "A",
+              "text": "Làm lạnh đến 273 K."
+            },
+            {
+              "key": "B",
+              "text": "Đun nóng đến 373 K."
+            },
+            {
+              "key": "C",
+              "text": "Tăng áp suất."
+            },
+            {
+              "key": "D",
+              "text": "Giữ ở 298 K."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-28",
+          "label": "Câu 23",
+          "text": "Cân bằng tỏa nhiệt 2A(k) + B(k) ⇌ 4D(k) đã được thiết lập. Biện pháp nào làm tăng lượng D ở trạng thái cân bằng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tăng nhiệt độ và giảm thể tích bình."
+            },
+            {
+              "key": "B",
+              "text": "Giảm nhiệt độ và giảm thể tích bình."
+            },
+            {
+              "key": "C",
+              "text": "Giảm nhiệt độ và tăng thể tích bình."
+            },
+            {
+              "key": "D",
+              "text": "Thêm chất xúc tác và tăng nhiệt độ."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-29",
+          "label": "Câu 24",
+          "text": "Xét cân bằng dị thể: SnO (r) + 2H (k) ⇌ Sn(l) + 2H O(k). Các phát biểu nào đúng? 2 2 2 1. Chất rắn tinh khiết và chất lỏng tinh khiết không có mặt trong biểu thức hằng số cân bằng. 2 2 2. K = (P(H O)/P°) /(P(H )/P°) . | 3. K = K vì Δn = 0. P 2 2 P C k",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chỉ (3)."
+            },
+            {
+              "key": "B",
+              "text": "(1), (2)."
+            },
+            {
+              "key": "C",
+              "text": "(2), (3)."
+            },
+            {
+              "key": "D",
+              "text": "(1), (2), (3). 2+ − 2−"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-30",
+          "label": "Câu 25",
+          "text": "Cho phản ứng thuận nghịch: Co(H O) (hồng) + 4Cl ⇌ CoCl (xanh) + 6H O 2 6 4 2 Khi làm lạnh thì màu hồng đậm dần. Chọn phát biểu đúng: 1. Phản ứng theo chiều thuận là thu nhiệt. | 2. Khi thêm một ít NaCl rắn thì màu hồng đậm dần. | 3. Khi đun nóng màu xanh sẽ đậm dần.",
+          "options": [
+            {
+              "key": "A",
+              "text": "1, 2"
+            },
+            {
+              "key": "B",
+              "text": "Tất cả đều sai"
+            },
+            {
+              "key": "C",
+              "text": "2, 3"
+            },
+            {
+              "key": "D",
+              "text": "1, 3"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-31",
+          "label": "Câu 26",
+          "text": "Chọn phương án đúng: CO (k) + H (k) ⇌ CO(k) + H O(k) 2 2 2 Tính K biết khi cân bằng có 0,2 mol CO ; 0,2 mol H ; 0,6 mol CO và 0,6 mol H O trong bình 1 L. C 2 2 2 Nếu nén hệ cho thể tích giảm xuống, cân bằng sẽ chuyển dịch như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "K = 9; cân bằng không chuyển dịch."
+            },
+            {
+              "key": "B",
+              "text": "K = 3; cân bằng chuyển dịch theo chiều C C thuận."
+            },
+            {
+              "key": "C",
+              "text": "K = 3; cân bằng chuyển dịch theo chiều"
+            },
+            {
+              "key": "D",
+              "text": "K = 9; cân bằng chuyển dịch theo chiều C C nghịch. thuận."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-32",
+          "label": "Câu 27",
+          "text": "Chọn phương án đúng: A + B ⇌ C + D (trong dung dịch lỏng) −3 Hằng số cân bằng K = 200. Một hỗn hợp có C = C = 10 M, C = C = 0,01 M. Trạng thái của C A B C D hệ:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hệ đang diễn biến theo chiều thuận."
+            },
+            {
+              "key": "B",
+              "text": "Hệ đang diễn biến theo chiều nghịch."
+            },
+            {
+              "key": "C",
+              "text": "Hệ đang ở trạng thái cân bằng."
+            },
+            {
+              "key": "D",
+              "text": "Không thể dự đoán được chiều diễn biến."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-33",
+          "label": "Câu 30",
+          "text": "Chọn phương án đúng: Chất xúc tác có ảnh hưởng như thế nào đến cân bằng hóa học của phản ứng tỏa nhiệt:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Làm phản ứng xảy ra hoàn toàn."
+            },
+            {
+              "key": "B",
+              "text": "Làm cân bằng chuyển dịch theo chiều thuận."
+            },
+            {
+              "key": "C",
+              "text": "Không làm thay đổi thành phần cân bằng"
+            },
+            {
+              "key": "D",
+              "text": "Làm cân bằng chuyển dịch theo chiều nghịch. hoặc hằng số cân bằng. Phần 3: Dung Dịch & Cân Bằng Ion (Chương 3)"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-34",
+          "label": "Câu 1 (Chương 3)",
+          "text": "Biểu thức V ·C (A) = V ·C (B) cho biết điều nào dưới đây: A N B N",
+          "options": [
+            {
+              "key": "A",
+              "text": "Số mol chất A bằng số mol chất"
+            },
+            {
+              "key": "B",
+              "text": "B. Khối lượng chất A bằng khối lượng chất B."
+            },
+            {
+              "key": "C",
+              "text": "Số miliđương lượng của A bằng số"
+            },
+            {
+              "key": "D",
+              "text": "Phân mol của chất A bằng phân mol của chất miliđương lượng của B. B."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-35",
+          "label": "Câu 22 (Chương 3)",
+          "text": "Chọn phát biểu đúng:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cân bằng hòa tan là cố định trong mọi điều kiện."
+            },
+            {
+              "key": "B",
+              "text": "Cân bằng hòa tan là cân bằng động; dung dịch cân bằng với pha rắn dư là dung dịch bão hòa."
+            },
+            {
+              "key": "C",
+              "text": "Cân bằng hòa tan được thiết lập với bất kỳ lượng chất tan nào, kể cả khi chưa bão hòa."
+            },
+            {
+              "key": "D",
+              "text": "Khi đạt cân bằng hòa tan, có thể thêm vô hạn chất tan mà không làm xuất hiện pha rắn. −5"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910534-36",
+          "label": "Câu 11",
+          "text": "Chọn câu đúng: Trong phản ứng 3Cl + I + 6OH → 6Cl + IO + 3H O 2 3 2 − −",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cl là chất oxy hóa; I là chất bị oxy hóa."
+            },
+            {
+              "key": "B",
+              "text": "Cl là chất khử; I là chất oxy hóa. 2 2 − −"
+            },
+            {
+              "key": "C",
+              "text": "Cl bị oxy hóa; I bị khử."
+            },
+            {
+              "key": "D",
+              "text": "Cl bị khử; I là chất oxy hóa. 2 2"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-37",
+          "label": "Câu 12",
+          "text": "Chọn phương án đúng: K Cr O + FeSO + H SO → Cr (SO ) + Fe (SO ) + K SO + 2 2 7 4 2 4 2 4 3 2 4 3 2 4 H O 2 Nếu hệ số trước K Cr O là 1 thì hệ số đứng trước H SO và Fe (SO ) lần lượt là: 2 2 7 2 4 2 4 3",
+          "options": [
+            {
+              "key": "A",
+              "text": "7 và 6"
+            },
+            {
+              "key": "B",
+              "text": "5 và 3"
+            },
+            {
+              "key": "C",
+              "text": "7 và 3"
+            },
+            {
+              "key": "D",
+              "text": "4 và 5"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-38",
+          "label": "Câu 13",
+          "text": "Chọn nhận xét sai. Cho pin nồng độ gồm điện cực hydrogen chuẩn (1) và điện cực H [P(H ) = 1 bar, Pt] nhúng trong 2 2 dung dịch HCl 0,10 M (2). Ở nhiệt độ không đổi, pin có:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sức điện động giảm khi pha loãng dung dịch ở điện cực (2)."
+            },
+            {
+              "key": "B",
+              "text": "Thế điện cực (2) giảm khi nồng độ HCl giảm."
+            },
+            {
+              "key": "C",
+              "text": "Điện cực (1) là điện cực dương."
+            },
+            {
+              "key": "D",
+              "text": "Quá trình oxy hóa xảy ra trên điện cực (2). 2+ +"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-39",
+          "label": "Câu 14",
+          "text": "Chọn phương án đúng: Zn | Zn (1 M) || Ag (1 M) | Ag 2+ + Sức điện động thay đổi như thế nào khi tăng nồng độ Zn và Ag một số lần như nhau?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Không đổi"
+            },
+            {
+              "key": "B",
+              "text": "Giảm"
+            },
+            {
+              "key": "C",
+              "text": "Tăng"
+            },
+            {
+              "key": "D",
+              "text": "Không xác định được"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-40",
+          "label": "Câu 15",
+          "text": "Chọn đáp án đúng. Nguyên tố Galvani tạo bởi điện cực (1) (Ag nhúng trong AgNO 0,001 N) và điện cực (2) (Ag nhúng 3 trong AgNO 0,1 N): 3",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quá trình oxy hóa xảy ra trên điện cực (2)"
+            },
+            {
+              "key": "B",
+              "text": "Điện cực (2) là anode"
+            },
+            {
+              "key": "C",
+              "text": "Bạc kim loại kết tủa ở điện cực (1)"
+            },
+            {
+              "key": "D",
+              "text": "Sức điện động của pin ở 25 °C là 0,118 V. 2+ 2+"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-41",
+          "label": "Câu 16",
+          "text": "Pin sau được thiết lập ở 25 °C: Sn | Sn (1,00 M) || Pb (0,46 M) | Pb 2+ 2+ Biết φ°(Sn /Sn) = −0,136 V và φ°(Pb /Pb) = −0,126 V. Cho các phát biểu: 1) E ≈ 0,000 V; 2) E ≈ − 0,010 V; 3) e chuyển từ Sn sang Pb ở mạch ngoài; 4) Pb bám ở cathode, Sn tan ở anode.",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1), (3), (4)"
+            },
+            {
+              "key": "B",
+              "text": "(2), (3), (4)"
+            },
+            {
+              "key": "C",
+              "text": "Chỉ (1)"
+            },
+            {
+              "key": "D",
+              "text": "Chỉ (3), (4) Phần 5: Hệ Keo (Hóa Học Chất Keo)"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-42",
+          "label": "Câu 2",
+          "text": "Hiệu ứng Tyndall là hệ quả của hiện tượng nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sự hấp thụ ánh sáng của hạt keo"
+            },
+            {
+              "key": "B",
+              "text": "Sự tán xạ ánh sáng của hạt keo"
+            },
+            {
+              "key": "C",
+              "text": "Sự phản xạ toàn phần"
+            },
+            {
+              "key": "D",
+              "text": "Sự nhiễu xạ của ánh sáng qua khe hẹp"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-43",
+          "label": "Câu 3",
+          "text": "Chuyển động Brown của hạt keo là do:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trọng lực tác dụng lên hạt keo"
+            },
+            {
+              "key": "B",
+              "text": "Lực đẩy tĩnh điện giữa các hạt keo"
+            },
+            {
+              "key": "C",
+              "text": "Va chạm không cân bằng của các phân tử"
+            },
+            {
+              "key": "D",
+              "text": "Sự khuếch tán của chất điện li trong dung dịch môi trường lên hạt keo"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-44",
+          "label": "Câu 4",
+          "text": "So với dung dịch phân tử có cùng nồng độ khối lượng, hệ keo thường có:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Áp suất thẩm thấu lớn hơn và tốc độ khuếch"
+            },
+            {
+              "key": "B",
+              "text": "Áp suất thẩm thấu nhỏ hơn và tốc độ tán lớn hơn khuếch tán nhỏ hơn"
+            },
+            {
+              "key": "C",
+              "text": "Áp suất thẩm thấu nhỏ hơn nhưng tốc độ"
+            },
+            {
+              "key": "D",
+              "text": "Áp suất thẩm thấu và tốc độ khuếch tán đều khuếch tán lớn hơn như nhau"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-45",
+          "label": "Câu 5",
+          "text": "Điều chế keo Fe(OH) bằng cách nhỏ từ từ dung dịch FeCl vào nước đang sôi. Đây là 3 3 phương pháp:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phân tán cơ học"
+            },
+            {
+              "key": "B",
+              "text": "Ngưng tụ bằng phản ứng thủy phân"
+            },
+            {
+              "key": "C",
+              "text": "Ngưng tụ bằng thay thế dung môi"
+            },
+            {
+              "key": "D",
+              "text": "Ngưng tụ bằng hồ quang điện"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-46",
+          "label": "Câu 6",
+          "text": "Cho keo AgI được điều chế từ phản ứng AgNO + KI khi KI lấy dư. Hạt keo thu được 3 mang điện tích: + −",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dương, do hấp phụ ion Ag"
+            },
+            {
+              "key": "B",
+              "text": "Âm, do hấp phụ ion I −"
+            },
+            {
+              "key": "C",
+              "text": "Âm, do hấp phụ ion NO"
+            },
+            {
+              "key": "D",
+              "text": "Trung hòa điện 3 +"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-47",
+          "label": "Câu 7",
+          "text": "Theo quy tắc Schulze – Hardy, khả năng keo tụ một hệ keo âm của các cation Na , 2+ 3+ Mg , Al theo thứ tự tăng dần là: 3+ 2+ + + 2+ 3+",
+          "options": [
+            {
+              "key": "A",
+              "text": "Al < Mg < Na"
+            },
+            {
+              "key": "B",
+              "text": "Na < Mg < Al 2+ + 3+ + 3+ 2+"
+            },
+            {
+              "key": "C",
+              "text": "Mg < Na < Al"
+            },
+            {
+              "key": "D",
+              "text": "Na < Al < Mg"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-48",
+          "label": "Câu 8",
+          "text": "Thế zeta (ζ) của một hệ keo giảm dần về 0 thì:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hệ keo càng bền vững hơn"
+            },
+            {
+              "key": "B",
+              "text": "Hệ keo càng dễ bị keo tụ"
+            },
+            {
+              "key": "C",
+              "text": "Hiệu ứng Tyndall càng mạnh"
+            },
+            {
+              "key": "D",
+              "text": "Chuyển động Brown càng nhanh"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-49",
+          "label": "Câu 9",
+          "text": "Phương pháp nào sau đây KHÔNG dùng để tinh chế dung dịch keo?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thẩm tích"
+            },
+            {
+              "key": "B",
+              "text": "Điện thẩm tích"
+            },
+            {
+              "key": "C",
+              "text": "Siêu lọc"
+            },
+            {
+              "key": "D",
+              "text": "Ly tâm ở tốc độ thấp"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797103910535-50",
+          "label": "Câu 10",
+          "text": "Hiện tượng pha phân tán chuyển động tương đối so với môi trường phân tán dưới tác dụng của điện trường được gọi là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Điện di"
+            },
+            {
+              "key": "B",
+              "text": "Điện thẩm"
+            },
+            {
+              "key": "C",
+              "text": "Thế chảy"
+            },
+            {
+              "key": "D",
+              "text": "Thế sa lắng"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        }
+      ]
+    },
     {
       "id": "exam-1796832693796",
       "title": "Trắc Nghiệm Lý Thuyết Thuần Túy Theo Đề Cương Vật Lý (1)",
@@ -1307,6 +4313,2407 @@
           "standard": "Thang nhiệt độ tuyệt đối",
           "explanation": "Trong các công thức nhiệt động lực học (như phương trình trạng thái khí lý tưởng, hiệu suất Carnot), nhiệt độ phải được tính theo thang Kelvin (T = t + 273,15) để đảm bảo tính đúng đắn về mặt vật lý.",
           "solvedByAI": true
+        }
+      ],
+      "syncedFromCloud": true
+    },
+    {
+      "id": "exam-1796832058336",
+      "title": "Trắc Nghiệm Lý Thuyết Thuần Túy Theo Đề Cương Vật Lý",
+      "code": "207",
+      "subject": "Cơ Nhiệt",
+      "durationMinutes": 50,
+      "description": "Đề trắc nghiệm Cơ Nhiệt gồm 48 câu hỏi.",
+      "sourceType": "admin",
+      "createdAt": "2026-12-09T16:00:58.336Z",
+      "questions": [
+        {
+          "id": "q-1796832037827-1",
+          "label": "Câu 1",
+          "text": "[Từ ptcđ r→ xác định tọa độ tại thời điểm t bất kỳ]: Khi đã biết phương trình chuyển động của chất điểm theo thời gian t, muốn xác định vị trí (tọa độ) của chất điểm tại một thời điểm t0 cụ thể thì ta làm thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lấy đạo hàm bậc nhất các phương trình tọa độ rồi mới thay thời điểm t0 vào."
+            },
+            {
+              "key": "B",
+              "text": "Thay trực tiếp giá trị thời điểm t0 vào các phương trình tọa độ theo thời gian của chất điểm."
+            },
+            {
+              "key": "C",
+              "text": "Khử biến thời gian giữa các tọa độ để lập phương trình quỹ đạo rồi thay t0."
+            },
+            {
+              "key": "D",
+              "text": "Lấy đạo hàm bậc hai các phương trình tọa độ tại thời điểm ban đầu t = 0."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037828-2",
+          "label": "Câu 2",
+          "text": "[Phân biệt vận tốc trung bình, vận tốc tức thời]: Điểm khác nhau cơ bản nhất giữa vận tốc trung bình và vận tốc tức thời của một chất điểm chuyển động là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vận tốc trung bình đặc trưng cho sự nhanh chậm trên cả một khoảng thời gian hữu hạn; còn vận tốc tức thời đặc trưng cho sự nhanh chậm và hướng chuyển động tại đúng một thời điểm (luôn tiếp tuyến với quỹ đạo)."
+            },
+            {
+              "key": "B",
+              "text": "Vận tốc trung bình là đại lượng vô hướng không có chiều; còn vận tốc tức thời mới là đại lượng vectơ."
+            },
+            {
+              "key": "C",
+              "text": "Vận tốc trung bình luôn lớn hơn vận tốc tức thời trên mọi đoạn đường cong."
+            },
+            {
+              "key": "D",
+              "text": "Vận tốc tức thời luôn hướng vuông góc với đường quỹ đạo, còn vận tốc trung bình hướng dọc theo quỹ đạo. →"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037828-3",
+          "label": "Câu 3",
+          "text": "[Từ ptcđ r→ pt quỹ đạo và gọi tên dạng quỹ đạo]: Để tìm được phương trình quỹ đạo từ phương trình chuyển động của chất điểm và gọi tên dạng quỹ đạo đó, bước quan trọng nhất cần thực hiện là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cho vận tốc của chất điểm bằng không để tìm điểm dừng của quỹ đạo."
+            },
+            {
+              "key": "B",
+              "text": "Đạo hàm hai vế của phương trình chuyển động theo biến số không gian."
+            },
+            {
+              "key": "C",
+              "text": "Khử tham số thời gian t giữa các phương trình tọa độ để thu được mối liên hệ trực tiếp giữa các tọa độ không gian (ví dụ x và y)."
+            },
+            {
+              "key": "D",
+              "text": "Thay giá trị gia tốc trọng trường vào phương trình tọa độ ban đầu. →"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037828-4",
+          "label": "Câu 4",
+          "text": "[Từ ptcđ r→ pt vận tốc và tính tốc độ tại thời điểm t bất kỳ]: Mối quan hệ giữa phương trình chuyển động, phương trình vận tốc và tốc độ của chất điểm tại một thời điểm bất kỳ được phát biểu đúng là: Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 1 of 11",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vận tốc là đạo hàm bậc hai của tọa độ theo thời gian; tốc độ là giá trị âm của vận tốc."
+            },
+            {
+              "key": "B",
+              "text": "Tốc độ là vectơ chỉ hướng đi, còn vận tốc chỉ là độ lớn quãng đường đi được trong một giây."
+            },
+            {
+              "key": "C",
+              "text": "Phương trình vận tốc là nguyên hàm của phương trình chuyển động theo thời gian."
+            },
+            {
+              "key": "D",
+              "text": "Vận tốc là đạo hàm bậc nhất của vectơ vị trí theo thời gian; còn tốc độ chính là độ lớn (môđun) của vectơ vận tốc tại thời điểm đó. →"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037828-5",
+          "label": "Câu 5",
+          "text": "[Từ ptcđ r→ pt gia tốc và tính gia tốc tại thời điểm t bất kỳ]: Trong động học chất điểm, khi đã có phương trình chuyển động theo thời gian, ta tìm phương trình gia tốc bằng cách nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lấy đạo hàm bậc nhất của phương trình vận tốc (tức là đạo hàm bậc hai của phương trình tọa độ) theo thời gian."
+            },
+            {
+              "key": "B",
+              "text": "Chia trực tiếp tọa độ của chất điểm cho bình phương thời gian chuyển động."
+            },
+            {
+              "key": "C",
+              "text": "Lấy tổng đại số của các thành phần vận tốc theo ba trục tọa độ."
+            },
+            {
+              "key": "D",
+              "text": "Khử tham số thời gian giữa vận tốc và quãng đường đi được."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037828-6",
+          "label": "Câu 6",
+          "text": "[Đặc điểm của gia tốc tiếp tuyến và gia tốc pháp tuyến]: Khi phân tích gia tốc toàn phần thành gia tốc tiếp tuyến và gia tốc pháp tuyến, đặc điểm đúng của hai thành phần này là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gia tốc tiếp tuyến đặc trưng cho sự thay đổi hướng của vận tốc; gia tốc pháp tuyến đặc trưng cho sự thay đổi độ lớn vận tốc."
+            },
+            {
+              "key": "B",
+              "text": "Gia tốc tiếp tuyến nằm trên phương tiếp tuyến và đặc trưng cho sự biến đổi độ lớn vận tốc; gia tốc pháp tuyến hướng vào tâm cong và đặc trưng cho sự biến đổi phương (hướng) của vận tốc."
+            },
+            {
+              "key": "C",
+              "text": "Hai vectơ gia tốc tiếp tuyến và gia tốc pháp tuyến luôn cùng phương, cùng chiều với nhau trên mọi quỹ đạo cong."
+            },
+            {
+              "key": "D",
+              "text": "Trong chuyển động tròn đều, gia tốc pháp tuyến luôn bằng không còn gia tốc tiếp tuyến khác không."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037828-7",
+          "label": "Câu 7",
+          "text": "[Các pt đặc trưng của cđ thẳng biến đổi đều → a, v, S, t]: Đặc điểm nhận dạng của chuyển động thẳng biến đổi đều là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quỹ đạo là đường thẳng và vận tốc luôn không đổi theo thời gian."
+            },
+            {
+              "key": "B",
+              "text": "Quỹ đạo là đường thẳng và gia tốc có độ lớn tăng đều theo thời gian."
+            },
+            {
+              "key": "C",
+              "text": "Quỹ đạo là đường thẳng và vectơ gia tốc không đổi (vận tốc tăng đều hoặc giảm đều theo bậc nhất của thời gian)."
+            },
+            {
+              "key": "D",
+              "text": "Quỹ đạo là đường thẳng và quãng đường đi được luôn tỉ lệ thuận với thời gian."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-8",
+          "label": "Câu 8",
+          "text": "[Các pt đặc trưng của cđ tròn biến đổi đều → β, ω, φ, t, số vòng quay n]: Trong chuyển động tròn biến đổi đều, phát biểu nào sau đây là đúng về gia tốc góc β, vận tốc góc ω, góc quay φ và số vòng quay n?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gia tốc góc β là hằng số; vận tốc góc biến thiên bậc nhất theo thời gian; mỗi vòng quay trọn vẹn ứng với góc quay bằng 2π radian."
+            },
+            {
+              "key": "B",
+              "text": "Gia tốc góc β luôn bằng không vì vật chỉ quay quanh một tâm cố định."
+            },
+            {
+              "key": "C",
+              "text": "Khi vật quay chậm dần đều thì gia tốc góc β cùng chiều với vectơ vận tốc góc ω."
+            },
+            {
+              "key": "D",
+              "text": "Số vòng quay n luôn bằng góc quay φ chia cho 180 radian. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 2 of 11"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-9",
+          "label": "Câu 9",
+          "text": "[Các pt đặc trưng của cđ rơi tự do → v, h, t]: Về mặt bản chất động học, sự rơi tự do của các vật (khi bỏ qua sức cản không khí) là dạng chuyển động nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chuyển động thẳng nhanh dần đều theo phương thẳng đứng, chiều từ trên xuống dưới, không vận tốc đầu và có gia tốc bằng gia tốc trọng trường g."
+            },
+            {
+              "key": "B",
+              "text": "Chuyển động thẳng đều từ trên xuống dưới với vận tốc không đổi ngay từ lúc thả."
+            },
+            {
+              "key": "C",
+              "text": "Chuyển động thẳng chậm dần đều khi vật càng tiến gần về phía mặt đất."
+            },
+            {
+              "key": "D",
+              "text": "Chuyển động mà vật nặng luôn rơi nhanh hơn vật nhẹ ở cùng một nơi trên Trái Đất."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-10",
+          "label": "Câu 10",
+          "text": "[Cđ ném từ độ cao h → độ cao cực đại hmax, thời gian lên độ cao cực đại tS]: Khi ném một vật xiên lên trên từ độ cao h, tại thời điểm vật đạt tới độ cao cực đại hmax (đỉnh quỹ đạo) thì đặc điểm vận tốc của vật như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Toàn bộ vận tốc của vật triệt tiêu bằng không (vật dừng hẳn lại trên không)."
+            },
+            {
+              "key": "B",
+              "text": "Thành phần vận tốc thẳng đứng bằng không, còn thành phần vận tốc nằm ngang vẫn giữ nguyên như lúc đầu."
+            },
+            {
+              "key": "C",
+              "text": "Thành phần vận tốc nằm ngang bằng không, còn thành phần vận tốc thẳng đứng đạt giá trị lớn nhất."
+            },
+            {
+              "key": "D",
+              "text": "Gia tốc của vật tại đỉnh quỹ đạo bằng không."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-11",
+          "label": "Câu 11",
+          "text": "[Cđ ném từ độ cao h → thời gian chạm đất tC, vận tốc chạm đất vC]: Nếu ném xiên một vật lên cao từ độ cao h > 0 so với mặt đất (bỏ qua sức cản không khí), so sánh thời gian vật đi lên đến đỉnh tS và thời gian vật rơi từ đỉnh xuống chạm đất ta thấy:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thời gian rơi từ đỉnh xuống chạm đất dài hơn thời gian đi lên đến đỉnh, vì quãng đường rơi xuống dài hơn quãng đường đi lên thêm một đoạn bằng độ cao ban đầu h."
+            },
+            {
+              "key": "B",
+              "text": "Thời gian đi lên và thời gian rơi xuống luôn bằng nhau bất kể độ cao ban đầu h là bao nhiêu."
+            },
+            {
+              "key": "C",
+              "text": "Thời gian đi lên luôn dài hơn thời gian rơi xuống vì lúc đi lên vật chịu lực cản lớn hơn."
+            },
+            {
+              "key": "D",
+              "text": "Khi chạm đất, vận tốc của vật luôn hướng thẳng đứng vuông góc với mặt đất."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-12",
+          "label": "Câu 12",
+          "text": "[Cđ ném ngang từ độ cao h → tC, vC, tầm xa L = xC]: Khi ném ngang một vật từ độ cao h, nếu tăng vận tốc ném ban đầu theo phương ngang (giữ nguyên độ cao h và bỏ qua sức cản không khí) thì thời gian rơi chạm đất tC và tầm bay xa L thay đổi thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thời gian chạm đất tăng lên và tầm bay xa tăng lên."
+            },
+            {
+              "key": "B",
+              "text": "Thời gian chạm đất giảm đi nhưng tầm bay xa tăng lên."
+            },
+            {
+              "key": "C",
+              "text": "Cả thời gian chạm đất và tầm bay xa đều không đổi."
+            },
+            {
+              "key": "D",
+              "text": "Thời gian chạm đất không đổi (vì chỉ phụ thuộc độ cao h), còn tầm bay xa L tăng tỉ lệ thuận với vận tốc ném ban đầu."
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-13",
+          "label": "Câu 13",
+          "text": "[Tầm xa L = xC, góc ném α để tầm xa đạt cực đại]: Khi ném xiên một vật từ mặt đất với cùng một độ lớn vận tốc ban đầu (bỏ qua lực cản không khí), góc ném α bằng bao nhiêu độ so với phương ngang thì tầm bay xa L đạt cực đại?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Góc ném α = 30°."
+            },
+            {
+              "key": "B",
+              "text": "Góc ném α = 45° (và hai góc ném phụ nhau như 30° với 60° sẽ cho cùng một tầm xa)."
+            },
+            {
+              "key": "C",
+              "text": "Góc ném α = 60°."
+            },
+            {
+              "key": "D",
+              "text": "Góc ném α = 90°. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 3 of 11 CHƯƠNG II: ĐỘNG LỰC HỌC CHẤT ĐIỂM (CÂU 14 – CÂU 22)"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-14",
+          "label": "Câu 14",
+          "text": "[Hiểu rõ nội dung 3 định luật Newton]: Trong 3 định luật Newton, cặp lực và phản lực ở Định luật III Newton có đặc điểm nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cùng phương, ngược chiều, cùng độ lớn, xuất hiện và mất đi đồng thời, nhưng đặt vào hai vật khác nhau nên không triệt tiêu nhau."
+            },
+            {
+              "key": "B",
+              "text": "Cùng đặt vào một vật nên luôn cân bằng và triệt tiêu nhau."
+            },
+            {
+              "key": "C",
+              "text": "Lực tác dụng bao giờ cũng xuất hiện trước rồi phản lực mới xuất hiện sau."
+            },
+            {
+              "key": "D",
+              "text": "Vật nào có khối lượng lớn hơn thì tác dụng lực có độ lớn lớn hơn vật kia."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-15",
+          "label": "Câu 15",
+          "text": "[Vận dụng 3 định luật Newton giải thích hiện tượng tự nhiên]: Hành khách đang đứng trên xe buýt chuyển động thẳng đều; khi xe buýt đột ngột rẽ ngoặt sang bên phải thì hành khách có xu hướng bị nghiêng người về phía nào và vì sao?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nghiêng về phía bên phải vì lực ly tâm kéo hành khách vào tâm đường vòng."
+            },
+            {
+              "key": "B",
+              "text": "Ngã về phía trước vì xe buýt tăng tốc đột ngột."
+            },
+            {
+              "key": "C",
+              "text": "Nghiêng về phía bên trái vì theo quán tính (Định luật I Newton), phần thân trên vẫn có xu hướng giữ nguyên hướng chuyển động thẳng cũ trong khi chân đã rẽ phải theo sàn xe."
+            },
+            {
+              "key": "D",
+              "text": "Ngã ngửa ra phía sau vì lực ma sát ở đế giày biến mất."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-16",
+          "label": "Câu 16",
+          "text": "[Đặc điểm của các loại lực cơ học]: Phát biểu nào sau đây nêu đúng đặc điểm của các lực cơ học (trọng lực, lực ma sát trượt, lực đàn hồi, lực căng dây)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lực ma sát trượt luôn ngược chiều chuyển động trượt tương đối và có độ lớn tỉ lệ với áp lực vuông góc lên mặt tiếp xúc, không phụ thuộc diện tích tiếp xúc."
+            },
+            {
+              "key": "B",
+              "text": "Diện tích tiếp xúc càng lớn thì lực ma sát trượt càng tăng tỉ lệ thuận."
+            },
+            {
+              "key": "C",
+              "text": "Lực đàn hồi của lò xo chỉ xuất hiện khi lò xo bị kéo dãn, không xuất hiện khi lò xo bị nén."
+            },
+            {
+              "key": "D",
+              "text": "Lực căng dây có thể đẩy vật đi chứ không chỉ kéo vật."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-17",
+          "label": "Câu 17",
+          "text": "[Bài 1a: Kéo vật nhỏ m theo phương ngang]: Khi kéo một vật nhỏ m trượt trên mặt phẳng ngang có ma sát bằng một lực kéo nằm ngang không đổi, để vật chuyển động nhanh dần đều thì độ lớn lực kéo phải thỏa mãn điều kiện nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lực kéo phải lớn hơn trọng lực tác dụng lên vật."
+            },
+            {
+              "key": "B",
+              "text": "Lực kéo chỉ cần bằng đúng lực ma sát trượt là vật sẽ tăng tốc dần đều."
+            },
+            {
+              "key": "C",
+              "text": "Lực kéo phải nhỏ hơn lực ma sát trượt để tránh vật bị lật."
+            },
+            {
+              "key": "D",
+              "text": "Lực kéo phải lớn hơn lực ma sát trượt (khi đó hợp lực hướng theo chiều chuyển động sinh ra gia tốc cùng chiều vận tốc)."
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-18",
+          "label": "Câu 18",
+          "text": "[Bài 1b: Kéo vật nhỏ m lệch phương ngang góc α]: Tại sao khi kéo một thùng hàng nặng trên mặt sàn ngang có ma sát, người ta thường kéo dây chếch lên trên một góc α so với phương ngang thay vì kéo nằm ngang hoặc ấn chếch xuống dưới? Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 4 of 11",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vì thành phần lực kéo hướng lên làm giảm áp lực (phản lực N) đè xuống mặt sàn, từ đó làm giảm lực ma sát trượt cản trở chuyển động."
+            },
+            {
+              "key": "B",
+              "text": "Vì kéo chếch lên trên làm tăng trọng lượng của thùng hàng giúp bám đường tốt hơn."
+            },
+            {
+              "key": "C",
+              "text": "Vì kéo chếch lên trên làm toàn bộ lực kéo dồn hết vào phương ngang."
+            },
+            {
+              "key": "D",
+              "text": "Vì kéo chếch lên trên làm hệ số ma sát trượt μ của mặt sàn giảm về bằng không."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-19",
+          "label": "Câu 19",
+          "text": "[Bài 2: Một vật nhỏ m trượt trên mặt phẳng nghiêng]: Khi một vật nhỏ m trượt xuống trên mặt phẳng nghiêng góc α so với phương ngang (có ma sát), độ lớn của phản lực pháp tuyến N do mặt phẳng nghiêng tác dụng lên vật có đặc điểm gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Luôn bằng đúng trọng lượng P của vật bất kể góc nghiêng α bằng bao nhiêu."
+            },
+            {
+              "key": "B",
+              "text": "Nhỏ hơn trọng lượng P của vật (chỉ cân bằng với thành phần trọng lực vuông góc với mặt nghiêng; góc α càng dốc thì phản lực N càng nhỏ)."
+            },
+            {
+              "key": "C",
+              "text": "Lớn hơn trọng lượng P của vật vì mặt nghiêng nâng đỡ vật."
+            },
+            {
+              "key": "D",
+              "text": "Hướng thẳng đứng từ dưới lên trên ngược chiều với trọng lực P."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-20",
+          "label": "Câu 20",
+          "text": "[Bài 3: Thả tự do hai vật m1, m2 nối dây qua ròng rọc nhẹ]: Trong bài toán thả tự do hai vật m1 và m2 (với m1 > m2) nối nhau bằng sợi dây nhẹ không co dãn vắt qua ròng rọc có khối lượng không đáng kể, nhận xét nào sau đây là đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vật m1 đi xuống nhanh dần đều, vật m2 đi lên nhanh dần đều với cùng độ lớn gia tốc; lực căng dây ở hai nhánh dây bằng nhau và có độ lớn nằm giữa hai trọng lượng P2 và P1."
+            },
+            {
+              "key": "B",
+              "text": "Lực căng dây ở nhánh nối với vật nặng m1 lớn hơn lực căng dây ở nhánh nối với vật nhẹ m2."
+            },
+            {
+              "key": "C",
+              "text": "Vật m1 rơi tự do xuống dưới với gia tốc đúng bằng gia tốc trọng trường g."
+            },
+            {
+              "key": "D",
+              "text": "Lực căng dây luôn bằng đúng tổng trọng lượng của cả hai vật m1 và m2."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-21",
+          "label": "Câu 21",
+          "text": "[Bài 4a: Kéo hai vật m1, m2 trên mặt ngang với lực theo phương ngang]: Hai vật m1 và m2 được nối với nhau bằng một sợi dây nhẹ không co dãn, cùng trượt trên mặt phẳng ngang dưới tác dụng của lực kéo F đặt vào vật phía trước. Tính chất động học của hai vật là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hai vật chuyển động cùng vận tốc và cùng độ lớn gia tốc; lực căng sợi dây nối ở hai đầu dây có độ lớn bằng nhau."
+            },
+            {
+              "key": "B",
+              "text": "Vật phía trước chuyển động với gia tốc lớn hơn vật phía sau vì chịu lực kéo trực tiếp."
+            },
+            {
+              "key": "C",
+              "text": "Lực căng sợi dây nối hai vật bằng đúng độ lớn của lực kéo F."
+            },
+            {
+              "key": "D",
+              "text": "Nếu mặt ngang không có ma sát thì lực căng dây nối giữa hai vật bằng không."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-22",
+          "label": "Câu 22",
+          "text": "[Bài 4b: Kéo hai vật m1, m2 trên mặt ngang với lực lệch phương ngang góc α]: Khi kéo hệ hai vật m1, m2 nối dây trên mặt ngang có ma sát bằng lực kéo F hợp với phương ngang góc α hướng lên đặt vào vật thứ nhất, lực kéo F làm giảm áp lực đè lên mặt sàn của vật nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Làm giảm đồng đều áp lực của cả hai vật xuống mặt sàn."
+            },
+            {
+              "key": "B",
+              "text": "Chỉ làm giảm áp lực của vật phía sau còn vật phía trước không đổi."
+            },
+            {
+              "key": "C",
+              "text": "Không làm thay đổi áp lực của bất kỳ vật nào xuống mặt sàn."
+            },
+            {
+              "key": "D",
+              "text": "Chỉ làm giảm áp lực xuống mặt sàn của vật thứ nhất (vật chịu trực tiếp lực kéo xiên), còn áp lực của vật thứ hai vẫn bằng trọng lượng của nó (vì dây nối nằm ngang). Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 5 of 11 CHƯƠNG III: ĐỘNG LỰC HỌC HỆ CHẤT ĐIỂM – ĐỘNG LỰC HỌC VẬT RẮN (CÂU 23 – CÂU 37)"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037829-23",
+          "label": "Câu 23",
+          "text": "[Xác định tọa độ khối tâm G của hệ chất điểm trong hệ tọa độ Descartes]: Nhận định nào sau đây là đúng về vị trí và tính chất của khối tâm G của một hệ chất điểm hay một vật rắn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khối tâm G luôn nằm lệch về phía các chất điểm có khối lượng lớn hơn; đối với vật đồng chất có tâm đối xứng thì khối tâm trùng với tâm đối xứng (và có thể nằm ngoài phần vật chất như chiếc nhẫn)."
+            },
+            {
+              "key": "B",
+              "text": "Khối tâm G luôn là trung bình cộng tọa độ hình học, không phụ thuộc vào khối lượng của các chất điểm."
+            },
+            {
+              "key": "C",
+              "text": "Khối tâm G bắt buộc phải nằm bên trong phần vật chất đặc của vật thể."
+            },
+            {
+              "key": "D",
+              "text": "Nếu hệ cô lập chịu nội lực tương tác rất mạnh thì khối tâm G của hệ sẽ tự dịch chuyển có gia tốc."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-24",
+          "label": "Câu 24",
+          "text": "[Va chạm xuyên tâm: va chạm mềm và va chạm đàn hồi]: Khi xét bài toán hai vật nhỏ va chạm xuyên tâm trong một hệ cô lập, điểm khác biệt cơ bản giữa va chạm mềm và va chạm đàn hồi là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trong va chạm mềm chỉ bảo toàn động năng; trong va chạm đàn hồi chỉ bảo toàn động lượng."
+            },
+            {
+              "key": "B",
+              "text": "Cả hai loại va chạm đều bảo toàn tổng động lượng của hệ, nhưng va chạm mềm làm hai vật dính vào nhau (động năng giảm do chuyển hóa thành nhiệt/biến dạng), còn va chạm đàn hồi bảo toàn cả động năng."
+            },
+            {
+              "key": "C",
+              "text": "Va chạm đàn hồi chỉ bảo toàn động lượng khi hai vật có khối lượng bằng nhau."
+            },
+            {
+              "key": "D",
+              "text": "Sau va chạm mềm, hai vật luôn bật ngược trở lại với vận tốc lớn hơn lúc đầu."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-25",
+          "label": "Câu 25",
+          "text": "[Nhận ra chuyển động tịnh tiến, quay qua hiện tượng thực tế]: Trong các chuyển động thực tế dưới đây, chuyển động nào là chuyển động tịnh tiến của vật rắn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cánh quạt trần đang quay đều khi bật công tắc."
+            },
+            {
+              "key": "B",
+              "text": "Kim đồng hồ đang chạy trên mặt số."
+            },
+            {
+              "key": "C",
+              "text": "Cabin của chiếc đu quay khổng lồ (vòng quay Mặt Trời) khi đu quay đang vận hành (sàn cabin luôn giữ phương nằm ngang)."
+            },
+            {
+              "key": "D",
+              "text": "Bánh xe đạp đang lăn trên đường thẳng."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-26",
+          "label": "Câu 26",
+          "text": "[Tính mômen quán tính của hệ chất điểm theo CT định nghĩa]: Về mặt vật lý, mômen quán tính I của một vật rắn hay hệ chất điểm đối với một trục quay đặc trưng cho điều gì và phụ thuộc vào yếu tố nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đặc trưng cho mức quán tính trong chuyển động tịnh tiến, chỉ phụ thuộc vào tổng khối lượng của vật."
+            },
+            {
+              "key": "B",
+              "text": "Đặc trưng cho tốc độ quay nhanh hay chậm của vật quanh trục quay."
+            },
+            {
+              "key": "C",
+              "text": "Đặc trưng cho mức quán tính trong chuyển động quay; phụ thuộc không chỉ vào khối lượng mà còn phụ thuộc rất mạnh vào sự phân bố khối lượng (bình phương khoảng cách tới trục quay)."
+            },
+            {
+              "key": "D",
+              "text": "Mômen quán tính của một vật là hằng số duy nhất, không thay đổi khi ta đổi sang trục quay khác."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-27",
+          "label": "Câu 27",
+          "text": "[Mômen quán tính qua G: thanh AB, đĩa tròn đặc – trụ tròn đặc]: So sánh mômen quán tính đối với trục đối xứng qua khối tâm G của hai vật đồng chất có cùng khối lượng m và cùng bán kính R là đĩa tròn đặc và trụ tròn đặc (chiều cao h), ta có kết luận nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trụ tròn đặc có mômen quán tính lớn gấp đôi đĩa tròn đặc vì có thêm chiều cao h."
+            },
+            {
+              "key": "B",
+              "text": "Hai vật có mômen quán tính hoàn toàn bằng nhau, vì sự phân bố khối lượng theo khoảng cách vuông góc tới trục đối xứng là như nhau (không phụ thuộc chiều cao trục)."
+            },
+            {
+              "key": "C",
+              "text": "Đĩa tròn đặc có mômen quán tính lớn hơn vì khối lượng tập trung trên một mặt phẳng mỏng."
+            },
+            {
+              "key": "D",
+              "text": "Cả hai vật đều có mômen quán tính bằng với thanh thẳng dài R quay quanh tâm. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 6 of 11"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-28",
+          "label": "Câu 28",
+          "text": "[Mômen quán tính qua G: vành tròn – trụ rỗng, vành khăn]: Cho một đĩa tròn đặc và một vành tròn mỏng (trụ rỗng) có cùng khối lượng m và cùng bán kính ngoài R quay quanh trục đối xứng qua tâm G. Vật nào có mômen quán tính lớn hơn và vì sao?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đĩa tròn đặc lớn hơn vì bên trong đĩa chứa đầy vật chất."
+            },
+            {
+              "key": "B",
+              "text": "Hai vật có mômen quán tính bằng nhau vì có cùng khối lượng và bán kính."
+            },
+            {
+              "key": "C",
+              "text": "Mômen quán tính của vành tròn bằng một nửa mômen quán tính của đĩa tròn đặc."
+            },
+            {
+              "key": "D",
+              "text": "Vành tròn mỏng (trụ rỗng) có mômen quán tính lớn gấp đôi đĩa tròn đặc, vì toàn bộ khối lượng của vành tập trung ở rìa ngoài xa trục quay nhất."
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-29",
+          "label": "Câu 29",
+          "text": "[Mômen quán tính qua G: khối cầu đặc, khối cầu rỗng]: Tương tự, nếu có một khối cầu đặc và một khối cầu rỗng thành mỏng có cùng khối lượng m và cùng bán kính R quay quanh trục đi qua tâm G thì:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khối cầu rỗng có mômen quán tính lớn hơn khối cầu đặc, vì toàn bộ khối lượng của cầu rỗng nằm ở lớp vỏ ngoài cùng cách xa tâm quay nhất."
+            },
+            {
+              "key": "B",
+              "text": "Khối cầu đặc có mômen quán tính lớn hơn khối cầu rỗng."
+            },
+            {
+              "key": "C",
+              "text": "Hai khối cầu có mômen quán tính bằng nhau."
+            },
+            {
+              "key": "D",
+              "text": "Khối cầu rỗng có mômen quán tính bằng không vì bên trong rỗng."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-30",
+          "label": "Câu 30",
+          "text": "[Mômen quán tính qua G: khối hộp chữ nhật – khối hình lập phương]: Đối với một khối hộp chữ nhật đồng chất có ba kích thước khác nhau (dài > rộng > dày), mômen quán tính đối với trục đi qua khối tâm G sẽ đạt giá trị lớn nhất khi trục quay song song với cạnh nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Song song với cạnh dài nhất (vì khi đó hai cạnh còn lại ngắn nhất)."
+            },
+            {
+              "key": "B",
+              "text": "Song song với cạnh ngắn nhất (cạnh dày), vì khi đó phần lớn khối lượng trải rộng ra hai chiều dài và rộng ở xa trục quay nhất."
+            },
+            {
+              "key": "C",
+              "text": "Mômen quán tính đối với ba trục qua tâm G của khối hộp chữ nhật luôn bằng nhau."
+            },
+            {
+              "key": "D",
+              "text": "Chỉ phụ thuộc vào chiều dài của chính cạnh song song với trục quay."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-31",
+          "label": "Câu 31",
+          "text": "[Tính mômen quán tính quay quanh trục không đi qua khối tâm G]: Theo định lý dời trục song song (Huygens– Steiner), khi dời trục quay ra khỏi khối tâm G đến một trục mới song song với trục qua G thì mômen quán tính của vật rắn thay đổi như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Luôn giảm đi một lượng tỉ lệ thuận với khoảng cách giữa hai trục."
+            },
+            {
+              "key": "B",
+              "text": "Không thay đổi vì khối lượng và hình dạng của vật rắn giữ nguyên."
+            },
+            {
+              "key": "C",
+              "text": "Luôn tăng lên một lượng bằng tích khối lượng vật với bình phương khoảng cách giữa hai trục (do đó trục qua khối tâm G luôn cho mômen quán tính nhỏ nhất trong họ các trục song song)."
+            },
+            {
+              "key": "D",
+              "text": "Có thể tăng hoặc giảm tùy theo vật quay cùng chiều hay ngược chiều kim đồng hồ. → →"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-32",
+          "label": "Câu 32",
+          "text": "[Phương trình cơ bản động lực học vật rắn quay M= I ]β : Trong chuyển động quay của vật rắn quanh một trục cố định, đại lượng nào đóng vai trò tương tự như lực và đại lượng nào đóng vai trò tương tự như khối lượng trong Định luật II Newton?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mômen ngoại lực đối với trục quay đóng vai trò như lực; còn mômen quán tính đối với trục quay đóng vai trò như khối lượng (mức quán tính)."
+            },
+            {
+              "key": "B",
+              "text": "Gia tốc góc đóng vai trò như lực; còn vận tốc góc đóng vai trò như khối lượng."
+            },
+            {
+              "key": "C",
+              "text": "Động năng quay đóng vai trò như lực; còn bán kính vật rắn đóng vai trò như khối lượng."
+            },
+            {
+              "key": "D",
+              "text": "Áp lực lên ổ trục đóng vai trò như lực; còn góc quay đóng vai trò như khối lượng. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 7 of 11"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-33",
+          "label": "Câu 33",
+          "text": "[Bài 1: Kéo xuyên tâm các vật rắn lăn không trượt trên mặt ngang]: Khi kéo xuyên tâm (lực ngang đi qua khối tâm G) một vật rắn tròn đặt trên mặt ngang có ma sát để vật vừa tịnh tiến vừa lăn không trượt về phía trước, lực ma sát nghỉ tại điểm tiếp xúc với mặt sàn hướng về phía nào và có tác dụng gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hướng về phía trước (cùng chiều lực kéo) để đẩy vật tiến nhanh hơn."
+            },
+            {
+              "key": "B",
+              "text": "Hướng về phía sau (ngược chiều lực kéo); lực này vừa cản trở chuyển động tịnh tiến, vừa tạo ra mômen lực làm vật quay lăn không trượt về phía trước."
+            },
+            {
+              "key": "C",
+              "text": "Bằng không vì vật lăn không trượt nên không cần đến ma sát."
+            },
+            {
+              "key": "D",
+              "text": "Hướng thẳng đứng lên trên để nâng đỡ trọng lượng của vật."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-34",
+          "label": "Câu 34",
+          "text": "[Bài 1 mở rộng: So sánh đĩa tròn, trụ tròn, quả cầu đặc, quả cầu rỗng]: Nếu cùng tác dụng một lực kéo ngang xuyên tâm F như nhau lên bốn vật rắn có cùng khối lượng m và cùng bán kính R: quả cầu đặc, đĩa tròn đặc, quả cầu rỗng, vành tròn mỏng đặt trên mặt ngang lăn không trượt, vật nào sẽ có gia tốc tịnh tiến lớn nhất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quả cầu đặc (vì có mômen quán tính nhỏ nhất nên tốn ít năng lượng cho chuyển động quay nhất, phần lớn tác dụng dồn vào tịnh tiến)."
+            },
+            {
+              "key": "B",
+              "text": "Vành tròn mỏng (vì có mômen quán tính lớn nhất nên lăn khỏe nhất)."
+            },
+            {
+              "key": "C",
+              "text": "Cả bốn vật đều có gia tốc tịnh tiến bằng nhau vì có cùng khối lượng m và chịu cùng lực F."
+            },
+            {
+              "key": "D",
+              "text": "Quả cầu rỗng vì bên trong rỗng nên nhẹ hơn khi lăn."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-35",
+          "label": "Câu 35",
+          "text": "[Bài 2: Tác dụng lực theo phương tiếp tuyến đỉnh trên của vật rắn]: So sánh hai trường hợp cùng kéo một trụ tròn đặc trên mặt ngang lăn không trượt bằng cùng một lực ngang F: trường hợp 1 kéo xuyên tâm (Bài 1) và trường hợp 2 kéo tiếp tuyến ở đỉnh cao nhất (Bài 2), nhận xét nào sau đây là đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kéo xuyên tâm tạo ra gia tốc lớn gấp đôi so với kéo tiếp tuyến ở đỉnh trên."
+            },
+            {
+              "key": "B",
+              "text": "Hai cách kéo cho gia tốc hoàn toàn giống nhau vì lực kéo đều nằm ngang."
+            },
+            {
+              "key": "C",
+              "text": "Kéo tiếp tuyến ở đỉnh trên tạo ra gia tốc lớn gấp đôi so với kéo xuyên tâm (và khi kéo tiếp tuyến ở đỉnh trên, lực ma sát nghỉ lại hướng về phía trước cùng chiều lực kéo)."
+            },
+            {
+              "key": "D",
+              "text": "Khi kéo tiếp tuyến ở đỉnh trên, vật chỉ quay tại chỗ chứ không thể chuyển động tịnh tiến."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-36",
+          "label": "Câu 36",
+          "text": "[Bài 3: Quấn dây quanh đĩa tròn/trụ tròn, giữ đầu dây cố định và thả tự do]: Quấn sợi dây quanh một đĩa tròn đặc (như con quay yo-yo), giữ đầu dây cố định rồi thả cho đĩa rơi tự do xuống dưới. So với một vật rơi tự do thông thường, gia tốc rơi xuống của tâm đĩa sẽ như thế nào và vì sao?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhỏ hơn gia tốc trọng trường g (chỉ bằng 2/3 g), vì lực căng dây hướng lên làm giảm hợp lực kéo xuống đồng thời tạo mômen làm đĩa quay (một phần thế năng chuyển thành động năng quay)."
+            },
+            {
+              "key": "B",
+              "text": "Bằng đúng gia tốc trọng trường g vì đĩa đang rơi tự do trong trọng trường."
+            },
+            {
+              "key": "C",
+              "text": "Lớn hơn gia tốc trọng trường g vì đĩa vừa rơi vừa tự xoay tít làm tăng tốc độ."
+            },
+            {
+              "key": "D",
+              "text": "Bằng không vì lực căng dây luôn cân bằng hoàn toàn với trọng lực của đĩa."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-37",
+          "label": "Câu 37",
+          "text": "[Bài 4: Thả tự do hai vật m1, m2 qua ròng rọc có khối lượng m]: Trong bài toán thả tự do hai vật m1 > m2 nối dây qua ròng rọc dạng đĩa tròn/trụ tròn có khối lượng m đáng kể (dây không trượt trên ròng rọc), điều gì khác biệt so với trường hợp ròng rọc nhẹ không khối lượng (Chương II)? Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 8 of 11",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gia tốc của hệ tăng lên nhờ có thêm khối lượng của ròng rọc hỗ trợ quay."
+            },
+            {
+              "key": "B",
+              "text": "Lực căng dây ở hai nhánh vẫn bằng nhau như khi ròng rọc không khối lượng."
+            },
+            {
+              "key": "C",
+              "text": "Khối lượng của ròng rọc không ảnh hưởng gì tới gia tốc chuyển động của hai vật."
+            },
+            {
+              "key": "D",
+              "text": "Lực căng dây ở hai nhánh không còn bằng nhau (nhánh nối vật nặng m1 có lực căng lớn hơn để tạo mômen làm ròng rọc quay), và gia tốc của hệ nhỏ hơn so với khi ròng rọc nhẹ. CHƯƠNG IV + V: NGUYÊN LÝ I VÀ II NHIỆT ĐỘNG HỌC (CÂU 38 – CÂU 48)"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-38",
+          "label": "Câu 38",
+          "text": "[Đặc điểm nội năng U, nhiệt lượng Q, công A trong Nguyên lý I]: Theo Nguyên lý I nhiệt động lực học, phát biểu nào sau đây là đúng về nội năng U, công A và nhiệt lượng Q của một khối khí lý tưởng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nội năng U là hàm trạng thái, chỉ phụ thuộc vào nhiệt độ tuyệt đối T (không phụ thuộc thể tích hay áp suất); còn công A và nhiệt lượng Q là hàm quá trình, phụ thuộc vào cách thức biến đổi."
+            },
+            {
+              "key": "B",
+              "text": "Công A và nhiệt lượng Q cũng là các hàm trạng thái chỉ phụ thuộc điểm đầu và điểm cuối."
+            },
+            {
+              "key": "C",
+              "text": "Nội năng của khí lý tưởng phụ thuộc chủ yếu vào thế năng tương tác giữa các phân tử khí."
+            },
+            {
+              "key": "D",
+              "text": "Nếu một khối khí không trao đổi nhiệt với bên ngoài thì nội năng của nó chắc chắn không thay đổi."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-39",
+          "label": "Câu 39",
+          "text": "[Quá trình đẳng tích: p, V, T, t, A, Q, ΔU, ΔS]: Khi đun nóng một lượng khí lý tưởng trong bình kín có thể tích không đổi (quá trình đẳng tích), khẳng định nào sau đây là đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khí không sinh công và không nhận công (A = 0); toàn bộ nhiệt lượng khí nhận vào dùng để làm tăng nội năng (tăng nhiệt độ) và entropy của khí tăng lên."
+            },
+            {
+              "key": "B",
+              "text": "Áp suất của khí giảm tỉ lệ nghịch với nhiệt độ tuyệt đối."
+            },
+            {
+              "key": "C",
+              "text": "Khí sinh ra một công rất lớn đẩy nắp bình nên nội năng không đổi."
+            },
+            {
+              "key": "D",
+              "text": "Entropy của khí luôn bằng không trong suốt quá trình đun nóng đẳng tích."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-40",
+          "label": "Câu 40",
+          "text": "[Quá trình đẳng áp: p, V, T, t, A, Q, ΔU, ΔS]: Khi làm nóng một khối khí lý tưởng cho dãn nở đẳng áp (áp suất không đổi), nhiệt lượng Q mà khí nhận được sẽ chuyển hóa như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Toàn bộ nhiệt lượng Q chuyển hết thành công đẩy pít-tông, nội năng không đổi."
+            },
+            {
+              "key": "B",
+              "text": "Một phần nhiệt lượng Q dùng để làm tăng nội năng (tăng nhiệt độ của khí), phần còn lại biến thành công mà khí sinh ra khi dãn nở; vì thế nhiệt dung mol đẳng áp luôn lớn hơn nhiệt dung mol đẳng tích."
+            },
+            {
+              "key": "C",
+              "text": "Toàn bộ nhiệt lượng Q dùng để tăng nội năng, khí không sinh công vì áp suất giữ nguyên."
+            },
+            {
+              "key": "D",
+              "text": "Khi dãn nở đẳng áp thì nhiệt độ tuyệt đối của khối khí giảm đi."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-41",
+          "label": "Câu 41",
+          "text": "[Quá trình đẳng nhiệt: p, V, T, t, A, Q, ΔU, ΔS]: Trong quá trình đẳng nhiệt của một lượng khí lý tưởng xác định, nhận xét nào sau đây là đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khi nén khí đẳng nhiệt, áp suất tăng lên nên nội năng của khí cũng tăng lên."
+            },
+            {
+              "key": "B",
+              "text": "Khi dãn khí đẳng nhiệt, entropy của khối khí giảm đi do mật độ phân tử thưa hơn."
+            },
+            {
+              "key": "C",
+              "text": "Nội năng của khí hoàn toàn không đổi (ΔU = 0); nếu khí dãn nở sinh công thì nó phải nhận một nhiệt lượng đúng bằng công sinh ra, đồng thời entropy của khí tăng lên."
+            },
+            {
+              "key": "D",
+              "text": "Áp suất và thể tích của khí tỉ lệ thuận với nhau trong suốt quá trình. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 9 of 11"
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-42",
+          "label": "Câu 42",
+          "text": "[Quá trình đoạn nhiệt: p, V, T, t, A, Q, ΔU, ΔS]: Khi một khối khí lý tưởng dãn nở đoạn nhiệt thuận nghịch (cách nhiệt hoàn toàn với môi trường bên ngoài), các thông số của khí biến đổi như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Không trao đổi nhiệt (Q = 0); khí sinh công bằng chính nguồn nội năng của mình nên nhiệt độ giảm xuống, áp suất giảm nhanh hơn đẳng nhiệt và biến thiên entropy bằng không (ΔS = 0)."
+            },
+            {
+              "key": "B",
+              "text": "Nhiệt độ của khí giữ nguyên không đổi vì không có nhiệt truyền ra ngoài."
+            },
+            {
+              "key": "C",
+              "text": "Khi dãn nở đoạn nhiệt thì nhiệt độ của khí tăng vọt lên rất cao."
+            },
+            {
+              "key": "D",
+              "text": "Entropy của khí tăng rất mạnh trong quá trình đoạn nhiệt thuận nghịch."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-43",
+          "label": "Câu 43",
+          "text": "[Ý nghĩa vật lý và tính chất của hàm Entropy ΔS]: Về mặt vật lý, đại lượng entropy S đặc trưng cho tính chất gì và có đặc điểm biến thiên như thế nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Entropy là hàm quá trình, giá trị biến thiên phụ thuộc vào đường đi giữa hai trạng thái."
+            },
+            {
+              "key": "B",
+              "text": "Entropy là hàm trạng thái đặc trưng cho mức độ hỗn loạn của hệ; trong một hệ cô lập, entropy chỉ có thể không đổi (quá trình thuận nghịch) hoặc tăng lên (quá trình không thuận nghịch), không bao giờ giảm."
+            },
+            {
+              "key": "C",
+              "text": "Entropy luôn giảm dần về bằng không trong mọi quá trình tự nhiên xảy ra ở hệ cô lập."
+            },
+            {
+              "key": "D",
+              "text": "Entropy chỉ tồn tại đối với chất rắn kết tinh, không xác định được cho chất khí."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-44",
+          "label": "Câu 44",
+          "text": "[Động cơ nhiệt: nguyên tắc hoạt động với Q1, A', Q2']: Trong một chu trình hoạt động của động cơ nhiệt, mối quan hệ về năng lượng giữa nhiệt lượng Q1 nhận từ nguồn nóng, công có ích A' sinh ra và nhiệt lượng Q2' nhả cho nguồn lạnh là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sau một chu trình khép kín, độ biến thiên nội năng bằng không nên phần nhiệt nhận từ nguồn nóng được chia thành hai phần: một phần biến thành công có ích A', phần còn lại bắt buộc phải nhả cho nguồn lạnh Q2'."
+            },
+            {
+              "key": "B",
+              "text": "Động cơ nhiệt có thể biến toàn bộ nhiệt lượng nhận từ nguồn nóng thành công cơ học mà không cần nhả nhiệt cho nguồn lạnh."
+            },
+            {
+              "key": "C",
+              "text": "Nhiệt lượng nhả cho nguồn lạnh bao giờ cũng lớn hơn nhiệt lượng nhận từ nguồn nóng."
+            },
+            {
+              "key": "D",
+              "text": "Động cơ nhiệt chỉ cần tiếp xúc với một nguồn nhiệt duy nhất là có thể hoạt động liên tục theo chu trình."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-45",
+          "label": "Câu 45",
+          "text": "[Động cơ nhiệt: ý nghĩa của hiệu suất η]: Hiệu suất nhiệt η của một động cơ nhiệt biểu thị tỉ số nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tỉ số giữa nhiệt lượng nhả cho nguồn lạnh và nhiệt lượng nhận từ nguồn nóng."
+            },
+            {
+              "key": "B",
+              "text": "Tỉ số giữa nhiệt lượng nhận từ nguồn nóng và công có ích sinh ra."
+            },
+            {
+              "key": "C",
+              "text": "Tỉ số giữa phần công cơ học có ích mà động cơ sinh ra so với tổng nhiệt lượng mà động cơ đã nhận vào từ nguồn nóng."
+            },
+            {
+              "key": "D",
+              "text": "Tỉ số giữa công có ích sinh ra và nhiệt lượng tỏa ra nguồn lạnh."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-46",
+          "label": "Câu 46",
+          "text": "[Chu trình Carnot: cấu tạo và hiệu suất ηC]: Một chu trình Carnot thuận nghịch gồm những quá trình nào và hiệu suất của động cơ Carnot phụ thuộc vào yếu tố gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gồm hai quá trình đẳng tích và hai quá trình đẳng áp; hiệu suất phụ thuộc vào bản chất chất khí sử dụng."
+            },
+            {
+              "key": "B",
+              "text": "Gồm một quá trình đẳng nhiệt và ba quá trình đoạn nhiệt; hiệu suất luôn bằng 100%."
+            },
+            {
+              "key": "C",
+              "text": "Gồm hai quá trình đẳng áp và hai quá trình đoạn nhiệt; hiệu suất chỉ phụ thuộc vào thể tích xi-lanh."
+            },
+            {
+              "key": "D",
+              "text": "Gồm hai quá trình đẳng nhiệt và hai quá trình đoạn nhiệt xen kẽ nhau; hiệu suất chỉ phụ thuộc vào nhiệt độ tuyệt đối của nguồn nóng và nguồn lạnh, không phụ thuộc chất tác nhân. Ôn tập Lý thuyết Vật lý Đại cương – Bám sát 100% Đề cương Chương I đến Chương V Page 10 of 11"
+            }
+          ],
+          "answer": "D",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-47",
+          "label": "Câu 47",
+          "text": "[Định lý Carnot: so sánh hiệu suất động cơ thực η và Carnot ηC]: Theo Định lý Carnot (hệ quả của Nguyên lý II nhiệt động lực học), khi hoạt động giữa cùng hai nguồn nhiệt có nhiệt độ xác định thì hiệu suất của các động cơ nhiệt thỏa mãn điều kiện nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Động cơ thực tế không thuận nghịch có thể đạt hiệu suất cao hơn động cơ Carnot nếu dùng nhiên liệu tốt."
+            },
+            {
+              "key": "B",
+              "text": "Mọi động cơ thuận nghịch chạy giữa hai nguồn nhiệt đó đều có hiệu suất bằng nhau (bằng hiệu suất Carnot), còn mọi động cơ không thuận nghịch thực tế luôn có hiệu suất nhỏ hơn hiệu suất Carnot."
+            },
+            {
+              "key": "C",
+              "text": "Động cơ Carnot thuận nghịch có hiệu suất bằng 100% khi nguồn nóng có nhiệt độ đủ cao."
+            },
+            {
+              "key": "D",
+              "text": "Hiệu suất động cơ Carnot luôn nhỏ hơn hiệu suất của động cơ hơi nước thông thường."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796832037830-48",
+          "label": "Câu 48",
+          "text": "[Đơn vị và quy ước nhiệt độ t (°C) và T (K) trong Nhiệt động lực học]: Khi tính toán các thông số nhiệt động học và hiệu suất động cơ nhiệt theo các công thức của Chương IV + V, lưu ý quan trọng nhất về đơn vị nhiệt độ là gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mọi đại lượng nhiệt độ T trong phương trình trạng thái, nội năng, entropy và hiệu suất Carnot đều bắt buộc phải đổi sang nhiệt độ tuyệt đối Kelvin (K) bằng cách lấy độ Celsius (°C) cộng thêm 273."
+            },
+            {
+              "key": "B",
+              "text": "Có thể thay trực tiếp nhiệt độ độ C (°C) vào công thức tính hiệu suất Carnot mà kết quả vẫn không đổi."
+            },
+            {
+              "key": "C",
+              "text": "Chỉ cần đổi sang độ Kelvin (K) khi tính độ biến thiên nhiệt độ ΔT, còn khi tính tỉ số nhiệt độ thì dùng độ C (°C)."
+            },
+            {
+              "key": "D",
+              "text": "Muốn đổi từ độ Celsius (°C) sang độ Kelvin (K) thì lấy độ Celsius trừ đi 273."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        }
+      ]
+    },
+    {
+      "id": "exam-1796831927457",
+      "title": "Đề Thi Trắc Nghiệm Lý Thuyết Vật Lý Đại Cương",
+      "code": "779",
+      "subject": "Cơ Nhiệt",
+      "durationMinutes": 50,
+      "description": "Đề trắc nghiệm Cơ Nhiệt gồm 40 câu hỏi.",
+      "sourceType": "admin",
+      "createdAt": "2026-12-09T15:58:47.457Z",
+      "questions": [
+        {
+          "id": "q-1796831833975-1",
+          "label": "Câu 1",
+          "text": "Cho phương trình chuyển động của chất điểm dưới dạng vectơ vị trí r = x(t) + y(t) + z(t) .i j k Để xác định tọa độ của chất điểm tại một thời điểm t0 bất kỳ, ta thực hiện bước nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thay trực tiếp giá trị t = t0 vào các hàm tọa độ x(t), y(t), z(t)."
+            },
+            {
+              "key": "B",
+              "text": "Lấy đạo hàm bậc nhất của x(t), y(t), z(t) theo thời gian rồi thay t = t0."
+            },
+            {
+              "key": "C",
+              "text": "Lấy tích phân của các hàm tọa độ từ 0 đến t0."
+            },
+            {
+              "key": "D",
+              "text": "Khử tham số t giữa hai phương trình x(t) và y(t)."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833976-2",
+          "label": "Câu 2",
+          "text": "Để tìm phương trình quỹ đạo của chất điểm từ các phương trình chuyển động x = x(t) và y = y(t), phương pháp chung là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đạo hàm x(t) và y(t) theo biến t."
+            },
+            {
+              "key": "B",
+              "text": "Khử tham số thời gian t từ hệ phương trình x(t) và y(t) để tìm mối liên hệ f(x, y) = 0."
+            },
+            {
+              "key": "C",
+              "text": "Cộng đại số hai phương trình x(t) và y(t) với nhau."
+            },
+            {
+              "key": "D",
+              "text": "Cho x(t) = 0 và y(t) = 0 để giải tìm nghiệm t."
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833976-3",
+          "label": "Câu 3",
+          "text": "Phát biểu nào sau đây là đúng khi phân biệt vận tốc trung bình và vận tốc tức thời?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vận tốc trung bình luôn có độ lớn bằng tốc độ trung bình trên mọi quỹ đạo cong. → →"
+            },
+            {
+              "key": "B",
+              "text": "Vectơ vận tốc tức thời v = d /dt luôn tir ếp tuyến với quỹ đạo tại điểm đang xét và chỉ chiều chuyển động."
+            },
+            {
+              "key": "C",
+              "text": "Vận tốc tức thời là tỉ số giữa độ dời hữu hạn và khoảng thời gian lớn Δt."
+            },
+            {
+              "key": "D",
+              "text": "Khi chất điểm chuyển động khép kín về đúng vị trí ban đầu, tốc độ trung bình luôn bằng 0. → →"
+            }
+          ],
+          "answer": "B",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833976-4",
+          "label": "Câu 4",
+          "text": "Từ phương trình chuyển động r(t) đã biết, biểu thức xác định vectơ vận tốc tức thời v(t) và vectơ gia tốc → tức thời a(t) lần lượt là: → → → → → 2 2",
+          "options": [
+            {
+              "key": "A",
+              "text": "v = d /dt vàr a = d /dt = dv r/dt → → → → 2 2"
+            },
+            {
+              "key": "B",
+              "text": "v = d r/dt và a = d /dtr → → → →"
+            },
+            {
+              "key": "C",
+              "text": "v = r · t và a = v · t → → → →"
+            },
+            {
+              "key": "D",
+              "text": "v = ∫r dt và a = ∫v dt Ôn tập Trắc nghiệm Lý thuyết Vật lý Đại cương (Chương I – V) Page 1 of 10 →"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833976-5",
+          "label": "Câu 5",
+          "text": "Trong chuyển động cong của chất điểm, đặc điểm nào sau đây mô tả đúng về gia tốc tiếp tuyến at và gia → tốc pháp tuyến an?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gia tốc tiếp tuyến đặc trưng cho sự biến đổi về độ lớn của vận tốc; gia tốc pháp tuyến đặc trưng cho sự biến đổi về phương của vận tốc."
+            },
+            {
+              "key": "B",
+              "text": "Gia tốc tiếp tuyến luôn hướng vào tâm quỹ đạo cong; gia tốc pháp tuyến tiếp tuyến với quỹ đạo."
+            },
+            {
+              "key": "C",
+              "text": "Gia tốc tiếp tuyến đặc trưng cho sự thay đổi phương vận tốc; gia tốc pháp tuyến đặc trưng cho sự thay đổi độ lớn vận tốc."
+            },
+            {
+              "key": "D",
+              "text": "Trong chuyển động tròn đều, cả gia tốc tiếp tuyến và gia tốc pháp tuyến đều bằng 0."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833976-6",
+          "label": "Câu 6",
+          "text": "Hệ phương trình đặc trưng nào sau đây mô tả đúng chuyển động thẳng biến đổi đều với gia tốc a không đổi? 1 2 2 2",
+          "options": [
+            {
+              "key": "A",
+              "text": "v = v0 + at; S = v0t + at ; v − v0 = 2aS 2 1 2"
+            },
+            {
+              "key": "B",
+              "text": "v = v0 + at ; S = v0t + at; v − v0 = 2aS 2"
+            },
+            {
+              "key": "C",
+              "text": "v = v0 = hằng số; S = vt; a = 0 1 2 2 2"
+            },
+            {
+              "key": "D",
+              "text": "v = v0 + at; S = at (với mọi v0 ≠ 0); v + v0 = 2aS 2"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-7",
+          "label": "Câu 7",
+          "text": "Trong chuyển động tròn biến đổi đều với gia tốc góc β không đổi, mối liên hệ giữa góc quay φ (rad) và số vòng quay n trong khoảng thời gian t là: 1 2 φ",
+          "options": [
+            {
+              "key": "A",
+              "text": "φ = ω0t + βt và số vòng quay n = 2 2π 2"
+            },
+            {
+              "key": "B",
+              "text": "φ = ω t + βt và số vòng quay n = 2πφ 0 φ"
+            },
+            {
+              "key": "C",
+              "text": "φ = ω0 + βt và số vòng quay n = π 1 2 ω"
+            },
+            {
+              "key": "D",
+              "text": "φ = ω0t và số vòng quay n = 2 2π"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-8",
+          "label": "Câu 8",
+          "text": "Khi thả rơi tự do một vật từ độ cao h (vận tốc đầu v0 = 0, bỏ qua sức cản không khí), công thức nào sau đây xác định đúng thời gian rơi t và vận tốc chạm đất v?",
+          "options": [
+            {
+              "key": "A",
+              "text": "t = √(2h/g) và v = gt = √(2gh)"
+            },
+            {
+              "key": "B",
+              "text": "t = h/g và v = √(gh)"
+            },
+            {
+              "key": "C",
+              "text": "t = 2h/g và v = 2gt"
+            },
+            {
+              "key": "D",
+              "text": "t = √(h/g) và v = gt/2"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-9",
+          "label": "Câu 9",
+          "text": "Một vật được ném xiên từ mặt đất (h = 0) với vận tốc đầu v0 hợp với phương ngang góc α. Công thức tính độ cao cực đại hmax và thời gian vật lên tới độ cao cực đại tS là: 2 2 v sin α v0 sin α",
+          "options": [
+            {
+              "key": "A",
+              "text": "hmax = 0 và tS = 2g g 2 2 v cos α v0 cos α"
+            },
+            {
+              "key": "B",
+              "text": "hmax = 0 và tS = 2g g 2 v sin(2α) 2v0 sin α"
+            },
+            {
+              "key": "C",
+              "text": "hmax = 0 và tS = g g Ôn tập Trắc nghiệm Lý thuyết Vật lý Đại cương (Chương I – V) Page 2 of 10 v0 sin α v 2 sin α"
+            },
+            {
+              "key": "D",
+              "text": "hmax = và tS = 0 2g g"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-10",
+          "label": "Câu 10",
+          "text": "Khi ném một vật từ mặt đất với vận tốc đầu v0 không đổi, công thức tầm bay xa L = xC và điều kiện góc ném α để tầm xa đạt cực đại là: 2 v sin(2α)",
+          "options": [
+            {
+              "key": "A",
+              "text": "L = 0 ; tầm xa cực đại khi α = 45° g 2 2 v sin α"
+            },
+            {
+              "key": "B",
+              "text": "L = 0 ; tầm xa cực đại khi α = 90° g 2 v cos(2α)"
+            },
+            {
+              "key": "C",
+              "text": "L = 0 ; tầm xa cực đại khi α = 30° g 2 2v sin α"
+            },
+            {
+              "key": "D",
+              "text": "L = 0 ; tầm xa cực đại khi α = 60° g PHẦN II. CHƯƠNG II – ĐỘNG LỰC HỌC CHẤT ĐIỂM (CÂU 11 – CÂU 20)"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-11",
+          "label": "Câu 11",
+          "text": "Nội dung của Định luật I Newton khẳng định điều gì về trạng thái chuyển động của một chất điểm cô lập (hoặc khi hợp lực tác dụng lên nó bằng không)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chất điểm sẽ đứng yên mãi mãi hoặc chuyển động thẳng đều mãi mãi."
+            },
+            {
+              "key": "B",
+              "text": "Chất điểm luôn chuyển động tròn đều với tốc độ góc không đổi."
+            },
+            {
+              "key": "C",
+              "text": "Chất điểm chuyển động thẳng nhanh dần đều theo hướng của vận tốc ban đầu."
+            },
+            {
+              "key": "D",
+              "text": "Chất điểm lập tức dừng lại dù trước đó đang chuyển động với vận tốc bất kỳ."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-12",
+          "label": "Câu 12",
+          "text": "Khi hành khách đang đứng trên xe buýt chuyển động thẳng đều mà xe bất ngờ rẽ ngoặt sang trái, người hành khách có xu hướng nghiêng người về phía bên phải. Hiện tượng thực tế này được giải thích nhờ:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quán tính bảo toàn vận tốc chuyển động thẳng của phần thân trên theo Định luật I Newton."
+            },
+            {
+              "key": "B",
+              "text": "Lực hút tĩnh điện giữa hành khách và thành xe bên phải."
+            },
+            {
+              "key": "C",
+              "text": "Định luật bảo toàn cơ năng của hệ xe và người."
+            },
+            {
+              "key": "D",
+              "text": "Phản lực của mặt đường tác dụng trực tiếp lên người hành khách."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-13",
+          "label": "Câu 13",
+          "text": "Khi dùng búa đóng đinh vào gỗ, búa tác dụng lên đinh một lực và đinh cũng tác dụng lại búa một phản lực. Theo Định luật III Newton, đặc điểm nào sau đây của cặp lực – phản lực này là sai?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chúng cùng giá, cùng độ lớn nhưng ngược chiều nhau."
+            },
+            {
+              "key": "B",
+              "text": "Chúng xuất hiện và mất đi đồng thời."
+            },
+            {
+              "key": "C",
+              "text": "Chúng triệt tiêu lẫn nhau vì cùng đặt vào một vật."
+            },
+            {
+              "key": "D",
+              "text": "Chúng là hai lực cùng bản chất vật lý (cùng là lực đàn hồi)."
+            }
+          ],
+          "answer": "C",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-14",
+          "label": "Câu 14",
+          "text": "Đặc điểm nào sau đây mô tả đúng về lực đàn hồi của lò xo (trong giới hạn đàn hồi) và lực căng dây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lực đàn hồi ngược hướng với hướng biến dạng và tỉ lệ thuận với độ biến dạng (Fđh = k|Δl|); lực căng dây luôn hướng dọc theo sợi dây và có xu hướng kéo hai đầu dây lại gần nhau."
+            },
+            {
+              "key": "B",
+              "text": "Lực đàn hồi luôn cùng chiều với chiều biến dạng; lực căng dây luôn vuông góc với sợi dây."
+            },
+            {
+              "key": "C",
+              "text": "Lực đàn hồi không phụ thuộc vào độ cứng k của lò xo; lực căng dây luôn đẩy vật ra xa sợi dây."
+            },
+            {
+              "key": "D",
+              "text": "Lực đàn hồi và lực căng dây đều có độ lớn luôn bằng trọng lượng mg của vật. Ôn tập Trắc nghiệm Lý thuyết Vật lý Đại cương (Chương I – V) Page 3 of 10"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-15",
+          "label": "Câu 15",
+          "text": "Đặc điểm nào sau đây đúng với lực ma sát trượt tác dụng lên một vật đang trượt trên bề mặt tiếp xúc?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Có phương tiếp tuyến với mặt tiếp xúc, ngược chiều chuyển động tương đối và có độ lớn Fms = μN (không phụ thuộc diện tích tiếp xúc)."
+            },
+            {
+              "key": "B",
+              "text": "Có độ lớn tỉ lệ thuận với diện tích mặt tiếp xúc và vận tốc trượt của vật."
+            },
+            {
+              "key": "C",
+              "text": "Luôn hướng cùng chiều chuyển động và có độ lớn bằng μmg trong mọi trường hợp."
+            },
+            {
+              "key": "D",
+              "text": "Có phương vuông góc với mặt tiếp xúc và trùng với phương của phản lực pháp tuyến N."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-16",
+          "label": "Câu 16",
+          "text": "Trong bài toán kéo một vật nhỏ khối lượng m trượt trên mặt phẳng ngang (hệ số ma sát μ) bằng lực kéo F hợp với phương ngang góc α hướng lên trên, biểu thức gia tốc a của vật là: F cos α − μ(mg − F sin α)",
+          "options": [
+            {
+              "key": "A",
+              "text": "a = m F cos α − μmg"
+            },
+            {
+              "key": "B",
+              "text": "a = m F sin α − μ(mg − F cos α)"
+            },
+            {
+              "key": "C",
+              "text": "a = m F cos α − μ(mg + F sin α)"
+            },
+            {
+              "key": "D",
+              "text": "a = m"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-17",
+          "label": "Câu 17",
+          "text": "Trong bài toán một vật nhỏ khối lượng m trượt xuống trên mặt phẳng nghiêng góc α so với phương ngang (hệ số ma sát trượt μ), phản lực N của mặt nghiêng và gia tốc trượt a của vật lần lượt là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "N = mg cos α và a = g(sin α − μ cos α)"
+            },
+            {
+              "key": "B",
+              "text": "N = mg sin α và a = g(cos α − μ sin α)"
+            },
+            {
+              "key": "C",
+              "text": "N = mg và a = g(sin α − μ)"
+            },
+            {
+              "key": "D",
+              "text": "N = mg cos α và a = g(sin α + μ cos α)"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-18",
+          "label": "Câu 18",
+          "text": "Thả tự do cho hai vật m1 và m2 (m1 > m2) nối nhau bằng sợi dây nhẹ không co dãn vắt qua ròng rọc cố định có khối lượng không đáng kể, bỏ qua ma sát. Công thức xác định gia tốc a của hệ vật là: (m1 − m2)g",
+          "options": [
+            {
+              "key": "A",
+              "text": "a = m1 + m2 (m1 + m2)g"
+            },
+            {
+              "key": "B",
+              "text": "a = m1 − m2 m1g"
+            },
+            {
+              "key": "C",
+              "text": "a = m1 + m2 (m1 − m2)g"
+            },
+            {
+              "key": "D",
+              "text": "a = m1"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-19",
+          "label": "Câu 19",
+          "text": "Trong hệ hai vật m1 > m2 nối qua ròng rọc nhẹ không ma sát ở Câu 18, công thức tính lực căng T của sợi dây nối hai vật là: 2m1m2g",
+          "options": [
+            {
+              "key": "A",
+              "text": "T = m1 + m2 m1m2g"
+            },
+            {
+              "key": "B",
+              "text": "T = m1 + m2"
+            },
+            {
+              "key": "C",
+              "text": "T = (m1 + m2)g"
+            },
+            {
+              "key": "D",
+              "text": "T = (m1 − m2)g Ôn tập Trắc nghiệm Lý thuyết Vật lý Đại cương (Chương I – V) Page 4 of 10"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-20",
+          "label": "Câu 20",
+          "text": "Kéo hai vật m1 và m2 nối nhau bằng sợi dây nhẹ không co dãn trượt trên mặt phẳng ngang (hệ số ma sát μ) với lực kéo F tác dụng lên m2 hợp với phương ngang góc α hướng lên trên. Gia tốc a của hệ hai vật là: F cos α − μ[(m1 + m2)g − F sin α]",
+          "options": [
+            {
+              "key": "A",
+              "text": "a = m1 + m2 F cos α − μ(m1 + m2)g"
+            },
+            {
+              "key": "B",
+              "text": "a = m1 + m2 F sin α − μ[(m1 + m2)g + F cos α]"
+            },
+            {
+              "key": "C",
+              "text": "a = m1 + m2 F − μ(m1 + m2)g"
+            },
+            {
+              "key": "D",
+              "text": "a = m1 − m2 PHẦN III. CHƯƠNG III – ĐỘNG LỰC HỌC HỆ CHẤT ĐIỂM & VẬT RẮN (CÂU 21 – CÂU 30)"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-21",
+          "label": "Câu 21",
+          "text": "Trong hệ tọa độ Descartes Oxyz, công thức tổng quát xác định hoành độ khối tâm xG của một hệ gồm n chất điểm có khối lượng mi và hoành độ xi là: ∑ mixi",
+          "options": [
+            {
+              "key": "A",
+              "text": "x = G ∑ mi ∑ xi"
+            },
+            {
+              "key": "B",
+              "text": "xG = n 2 ∑ mixi"
+            },
+            {
+              "key": "C",
+              "text": "xG = ∑ mi"
+            },
+            {
+              "key": "D",
+              "text": "xG = ∑ mixi → →"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-22",
+          "label": "Câu 22",
+          "text": "Hai vật nhỏ khối lượng m1, m2 chuyển động trên cùng một đường thẳng với vận tốc v1, v2 đến va → chạm mềm xuyên tâm với nhau trong hệ cô lập. Vận tốc chung v của hai vật ngay sau va chạm là: → → → m1 1v + m2 2v",
+          "options": [
+            {
+              "key": "A",
+              "text": "v = m1 + m2 → → → m1 1v − m2 2v"
+            },
+            {
+              "key": "B",
+              "text": "v = m1 − m2 → → → v1 + v2"
+            },
+            {
+              "key": "C",
+              "text": "v = 2 → → 2 →2 m1 1v + m2 2v"
+            },
+            {
+              "key": "D",
+              "text": "v = m1 + m2"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-23",
+          "label": "Câu 23",
+          "text": "Trong bài toán va chạm đàn hồi xuyên tâm giữa hai vật nhỏ trong hệ cô lập, những đại lượng vật lý nào của hệ được bảo toàn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cả tổng động lượng và tổng động năng của hệ đều được bảo toàn."
+            },
+            {
+              "key": "B",
+              "text": "Chỉ tổng động lượng được bảo toàn, động năng của hệ luôn giảm."
+            },
+            {
+              "key": "C",
+              "text": "Chỉ tổng động năng được bảo toàn, động lượng luôn triệt tiêu."
+            },
+            {
+              "key": "D",
+              "text": "Không có đại lượng nào được bảo toàn vì hai vật bị biến dạng vĩnh viễn. Ôn tập Trắc nghiệm Lý thuyết Vật lý Đại cương (Chương I – V) Page 5 of 10"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833977-24",
+          "label": "Câu 24",
+          "text": "Quan sát các hiện tượng chuyển động trong thực tế, trường hợp nào sau đây là chuyển động tịnh tiến của vật rắn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chuyển động của cabin cáp treo trên đoạn dây cáp thẳng (cabin không đung đưa)."
+            },
+            {
+              "key": "B",
+              "text": "Chuyển động của cánh quạt trần đang quay quanh trục cố định."
+            },
+            {
+              "key": "C",
+              "text": "Chuyển động của bánh xe ô tô đang lăn trên mặt đường phẳng."
+            },
+            {
+              "key": "D",
+              "text": "Chuyển động của kim đồng hồ treo tường."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-25",
+          "label": "Câu 25",
+          "text": "Công thức định nghĩa mômen quán tính I của một hệ gồm n chất điểm khối lượng mi cách trục quay Δ những khoảng ri là: 2",
+          "options": [
+            {
+              "key": "A",
+              "text": "I = ∑ m r i i"
+            },
+            {
+              "key": "B",
+              "text": "I = ∑ miri 1 2"
+            },
+            {
+              "key": "C",
+              "text": "I = ∑ miri 2 mi"
+            },
+            {
+              "key": "D",
+              "text": "I = ∑ 2 ri"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-26",
+          "label": "Câu 26",
+          "text": "Công thức nào sau đây đúng về mômen quán tính IG của các vật rắn đồng chất khối lượng m đối với trục quay đi qua khối tâm G? 2 2 2 2",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khối cầu đặc bán kính R: IG = mR ; Khối cầu rỗng thành mỏng bán kính R: IG = mR 5 3 2 1 2"
+            },
+            {
+              "key": "B",
+              "text": "Đĩa tròn đặc bán kính R: IG = mR ; Vành tròn mỏng bán kính R: IG = mR 2 1 2 1 2"
+            },
+            {
+              "key": "C",
+              "text": "Thanh thẳng mảnh AB dài L: IG = mL ; Khối cầu đặc bán kính R: IG = mR 3 2 1 2 2"
+            },
+            {
+              "key": "D",
+              "text": "Vành khăn bán kính trong R1, ngoài R2: IG = m(R2 − R1 ) 2"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-27",
+          "label": "Câu 27",
+          "text": "Theo định lý Huygens–Steiner (định lý dời trục song song), mômen quán tính I của vật rắn đối với trục Δ song song với trục qua khối tâm G và cách G một khoảng d được tính bằng: 2",
+          "options": [
+            {
+              "key": "A",
+              "text": "I = IG + md 2"
+            },
+            {
+              "key": "B",
+              "text": "I = IG − md 1 2"
+            },
+            {
+              "key": "C",
+              "text": "I = IG + md 2"
+            },
+            {
+              "key": "D",
+              "text": "I = IG + md"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-28",
+          "label": "Câu 28",
+          "text": "Kéo xuyên tâm bằng lực ngang F đi qua khối tâm của một vật rắn tròn (khối lượng m, bán kính R, mômen quán tính IG) đặt trên mặt phẳng ngang có ma sát sao cho vật vừa tịnh tiến vừa lăn không trượt. Công thức tổng quát tính gia tốc khối tâm a là: F",
+          "options": [
+            {
+              "key": "A",
+              "text": "a = 2 m + IG/R 2F"
+            },
+            {
+              "key": "B",
+              "text": "a = 2 m + IG/R F"
+            },
+            {
+              "key": "C",
+              "text": "a = 2 m − IG/R Ôn tập Trắc nghiệm Lý thuyết Vật lý Đại cương (Chương I – V) Page 6 of 10 2 F · R"
+            },
+            {
+              "key": "D",
+              "text": "a = IG"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-29",
+          "label": "Câu 29",
+          "text": "Tác dụng lực kéo F theo phương ngang tiếp tuyến với điểm cao nhất của vật rắn tròn (khối lượng m, bán kính R, mômen quán tính IG) đặt trên mặt phẳng ngang có ma sát để vật lăn không trượt. Gia tốc khối tâm a được tính bởi: 2F",
+          "options": [
+            {
+              "key": "A",
+              "text": "a = 2 m + IG/R F"
+            },
+            {
+              "key": "B",
+              "text": "a = 2 m + IG/R F"
+            },
+            {
+              "key": "C",
+              "text": "a = 2 2(m + IG/R ) F"
+            },
+            {
+              "key": "D",
+              "text": "a = m"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-30",
+          "label": "Câu 30",
+          "text": "So sánh hai bài toán: (1) Quấn sợi dây quanh đĩa tròn/trụ tròn (khối lượng m, bán kính R), giữ cố định đầu dây và thả vật rắn rơi tự do thẳng đứng; (2) Thả tự do hai vật m1 > m2 nối dây vắt qua ròng rọc dạng đĩa tròn/trụ tròn khối lượng m. Công thức gia tốc lần lượt là: g (m1 − m2)g",
+          "options": [
+            {
+              "key": "A",
+              "text": "(1) a = và (2) a = 2 1 + IG/(mR ) m + m + I /R2 1 2 G (m1 − m2)g"
+            },
+            {
+              "key": "B",
+              "text": "(1) a = g và (2) a = m1 + m2 g (m1 + m2)g"
+            },
+            {
+              "key": "C",
+              "text": "(1) a = và (2) a = 2 1 − IG/(mR ) m + m + I /R2 1 2 G 2g (m − m )g 1 2"
+            },
+            {
+              "key": "D",
+              "text": "(1) a = và (2) a = 2 1 + IG/(mR ) m1 + m2 + m PHẦN IV. CHƯƠNG IV + V – NGUYÊN LÝ I & II NHIỆT ĐỘNG LỰC HỌC (CÂU 31 – CÂU 40)"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-31",
+          "label": "Câu 31",
+          "text": "Theo quy ước dấu chuẩn trong Nguyên lý I nhiệt động lực học (ΔU = Q + A, với A là công hệ nhận được và A' = −A là công hệ sinh ra), phát biểu nào sau đây đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hệ nhận nhiệt thì Q > 0; hệ tỏa nhiệt thì Q < 0; hệ nhận công thì A > 0; hệ sinh công thì A < 0 (tức A' > 0)."
+            },
+            {
+              "key": "B",
+              "text": "Hệ nhận nhiệt thì Q < 0; hệ tỏa nhiệt thì Q > 0; hệ sinh công thì A > 0."
+            },
+            {
+              "key": "C",
+              "text": "Độ biến thiên nội năng ΔU phụ thuộc vào đường đi của quá trình biến đổi trạng thái."
+            },
+            {
+              "key": "D",
+              "text": "Trong mọi quá trình biến đổi của khí lý tưởng, nhiệt lượng Q luôn bằng 0."
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-32",
+          "label": "Câu 32",
+          "text": "Đối với một lượng khí lý tưởng gồm n mol có bậc tự do i, biểu thức xác định độ biến thiên nội năng ΔU khi nhiệt độ thay đổi một lượng ΔT = T2 − T1 là: Ôn tập Trắc nghiệm Lý thuyết Vật lý Đại cương (Chương I – V) Page 7 of 10 i",
+          "options": [
+            {
+              "key": "A",
+              "text": "ΔU = nCVΔT = n RΔT (đúng cho mọi quá trình của khí lý tưởng) 2 i + 2"
+            },
+            {
+              "key": "B",
+              "text": "ΔU = nCpΔT = n RΔT 2"
+            },
+            {
+              "key": "C",
+              "text": "ΔU = nRT ln(V2/V1)"
+            },
+            {
+              "key": "D",
+              "text": "ΔU = 0 trong mọi quá trình biến đổi nhiệt độ"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-33",
+          "label": "Câu 33",
+          "text": "Trong quá trình đẳng tích (V = hằng số) của n mol khí lý tưởng, các thông số A, Q, ΔU và ΔS được xác định bởi bộ công thức nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A = 0; Q = ΔU = nCVΔT; ΔS = nCV ln(T2/T1)"
+            },
+            {
+              "key": "B",
+              "text": "A = −pΔV; Q = nCpΔT; ΔS = nCp ln(T2/T1)"
+            },
+            {
+              "key": "C",
+              "text": "ΔU = 0; Q = −A = nRT ln(V2/V1); ΔS = nR ln(V2/V1)"
+            },
+            {
+              "key": "D",
+              "text": "Q = 0; ΔU = A = nCVΔT; ΔS = 0"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-34",
+          "label": "Câu 34",
+          "text": "Trong quá trình đẳng áp (p = hằng số) của n mol khí lý tưởng, công A' khí sinh ra, nhiệt lượng Q khí nhận và độ biến thiên entropy ΔS lần lượt là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "A' = p(V2 − V1) = nRΔT; Q = nCpΔT; ΔS = nCp ln(T2/T1)"
+            },
+            {
+              "key": "B",
+              "text": "A' = 0; Q = nCVΔT; ΔS = nCV ln(T2/T1)"
+            },
+            {
+              "key": "C",
+              "text": "A' = nRT ln(V2/V1); Q = 0; ΔS = 0"
+            },
+            {
+              "key": "D",
+              "text": "A' = p(V1 − V2); Q = ΔU; ΔS = nR ln(p2/p1)"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-35",
+          "label": "Câu 35",
+          "text": "Trong quá trình đẳng nhiệt (T = hằng số) của n mol khí lý tưởng biến đổi thuận nghịch từ trạng thái 1 sang trạng thái 2, kết luận nào sau đây là đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "ΔU = 0; Q = A' = nRT ln(V2/V1) = nRT ln(p1/p2); ΔS = nR ln(V2/V1)"
+            },
+            {
+              "key": "B",
+              "text": "Q = 0; ΔU = A; ΔS = 0"
+            },
+            {
+              "key": "C",
+              "text": "A' = 0; Q = ΔU = nCVΔT; ΔS = nCV ln(V2/V1)"
+            },
+            {
+              "key": "D",
+              "text": "ΔU = nCpΔT; Q = nRT ln(p2/p1); ΔS = 0"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-36",
+          "label": "Câu 36",
+          "text": "Trong quá trình đoạn nhiệt thuận nghịch của khí lý tưởng (hệ số đoạn nhiệt γ = Cp/CV), phương trình Poisson và các thông số Q, ΔS thỏa mãn: γ γ−1",
+          "options": [
+            {
+              "key": "A",
+              "text": "pV = hằng số (hoặc TV = hằng số); Q = 0; ΔU = A; ΔS = 0"
+            },
+            {
+              "key": "B",
+              "text": "pV = hằng số; Q = ΔU; ΔS = nR ln(V2/V1)"
+            },
+            {
+              "key": "C",
+              "text": "V/T = hằng số; Q = 0; ΔU = 0; ΔS > 0"
+            },
+            {
+              "key": "D",
+              "text": "p/T = hằng số; A = 0; Q = ΔU; ΔS = 0"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-37",
+          "label": "Câu 37",
+          "text": "Đối với một động cơ nhiệt hoạt động theo chu trình bất kỳ, nhận nhiệt lượng Q1 từ nguồn nóng, nhả nhiệt lượng có độ lớn Q2' cho nguồn lạnh và sinh công có ích A', công thức tính hiệu suất nhiệt η là: Ôn tập Trắc nghiệm Lý thuyết Vật lý Đại cương (Chương I – V) Page 8 of 10 A' Q1 − Q2' Q2'",
+          "options": [
+            {
+              "key": "A",
+              "text": "η = = = 1 − Q1 Q Q 1 1 A' Q1 − Q2'"
+            },
+            {
+              "key": "B",
+              "text": "η = = Q2' Q ' 2 Q1 Q1"
+            },
+            {
+              "key": "C",
+              "text": "η = = A' Q1 − Q2' Q2'"
+            },
+            {
+              "key": "D",
+              "text": "η = 1 + Q1"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-38",
+          "label": "Câu 38",
+          "text": "Một động cơ nhiệt hoạt động theo chu trình Carnot thuận nghịch giữa hai nguồn nhiệt có nhiệt độ tuyệt đối Th (nguồn nóng) và Tc (nguồn lạnh). Hiệu suất nhiệt động ηC của động cơ Carnot được tính bằng: Tc Th − Tc",
+          "options": [
+            {
+              "key": "A",
+              "text": "ηC = 1 − = Th Th Th"
+            },
+            {
+              "key": "B",
+              "text": "ηC = 1 − Tc tc"
+            },
+            {
+              "key": "C",
+              "text": "ηC = 1 − (với tc, th tính bằng độ Celsius °C) th Th − Tc"
+            },
+            {
+              "key": "D",
+              "text": "ηC = Tc"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-39",
+          "label": "Câu 39",
+          "text": "Theo Nguyên lý II nhiệt động lực học (định lý Carnot), khi so sánh hiệu suất η của một động cơ nhiệt thực tế (không thuận nghịch) với hiệu suất ηC của động cơ Carnot thuận nghịch hoạt động giữa cùng hai nguồn nhiệt Th và Tc, hệ thức nào sau đây luôn đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "η < ηC < 1 (không thể chế tạo động cơ vĩnh cửu loại II có hiệu suất 100%)"
+            },
+            {
+              "key": "B",
+              "text": "η > ηC trong mọi chu trình khép kín"
+            },
+            {
+              "key": "C",
+              "text": "η = 100% nếu nguồn lạnh có nhiệt độ Tc = 300 K"
+            },
+            {
+              "key": "D",
+              "text": "ηC phụ thuộc hoàn toàn vào bản chất của tác nhân khí trong động cơ"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1796831833978-40",
+          "label": "Câu 40",
+          "text": "Khi làm bài tập nhiệt động lực học với các thông số nhiệt độ nguồn nóng th, nguồn lạnh tc cho ở đơn vị độ Celsius (°C), quy tắc đổi sang nhiệt độ tuyệt đối Th, Tc (đơn vị Kelvin) là:",
+          "options": [
+            {
+              "key": "A",
+              "text": "T (K) = t (°C) + 273 (hoặc + 273,15)"
+            },
+            {
+              "key": "B",
+              "text": "T (K) = t (°C) − 273"
+            },
+            {
+              "key": "C",
+              "text": "T (K) = 273 − t (°C)"
+            },
+            {
+              "key": "D",
+              "text": "T (K) = t (°C) · 273"
+            }
+          ],
+          "answer": "A",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
         }
       ]
     }
