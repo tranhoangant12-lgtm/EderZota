@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T13:14:03.020Z",
+  "updatedAt": "2026-12-19T13:42:07.901Z",
   "exams": [
     {
       "id": "exam-1797686041771",
       "title": "ĐỀ CƯƠNG MÔN HÓA HỌC 1 GỬI SINH VIÊN",
       "code": "740",
       "subject": "Tổng hợp",
-      "durationMinutes": 20,
+      "durationMinutes": 60,
       "description": "Đề trắc nghiệm Tổng hợp gồm 250 câu hỏi.",
       "sourceType": "admin",
       "createdAt": "2026-12-19T13:14:01.771Z",
@@ -6762,7 +6762,8 @@
           "explanation": "",
           "solvedByAI": false
         }
-      ]
+      ],
+      "updatedAt": "2026-12-19T13:42:05.578Z"
     },
     {
       "id": "exam-1797685559377",
