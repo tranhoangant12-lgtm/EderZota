@@ -1,7 +1,132 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:20:37.377Z",
+  "updatedAt": "2026-12-19T14:23:21.302Z",
   "exams": [
+    {
+      "id": "exam-1797685559377",
+      "title": "ĐỀ CƯƠNG MÔN GPSL",
+      "code": "511",
+      "subject": "Tổng hợp",
+      "durationMinutes": 20,
+      "description": "Đề trắc nghiệm Tổng hợp gồm 4 câu hỏi.",
+      "sourceType": "admin",
+      "createdAt": "2026-12-19T13:05:59.377Z",
+      "questions": [
+        {
+          "id": "q-1797685540863-1",
+          "label": "Câu 7",
+          "text": "Hệ Sinh dục (30 câu) Cấu trúc bao bọc bên ngoài 2 tinh hoàn ở nam giới?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bìu"
+            },
+            {
+              "key": "B",
+              "text": "Dương vật"
+            },
+            {
+              "key": "C",
+              "text": "Tiền liệt tuyến"
+            },
+            {
+              "key": "D",
+              "text": "Mào tinh Ống nối túi tinh với niệu đạo tiền liệt?"
+            }
+          ],
+          "answer": "A",
+          "standard": "Giải phẫu hệ sinh dục nam",
+          "explanation": "Trong giải phẫu học, tinh hoàn của nam giới nằm bên ngoài khoang bụng và được bao bọc bởi một túi da gọi là bìu (scrotum). Bìu có chức năng bảo vệ tinh hoàn và điều hòa nhiệt độ để quá trình sinh tinh diễn ra thuận lợi. Các phương án khác như dương vật, tiền liệt tuyến, mào tinh đều là các bộ phận khác trong hệ sinh dục nam.",
+          "solvedByAI": true,
+          "aiModelName": "Gemini 3.1 Flash Lite"
+        },
+        {
+          "id": "q-1797685540864-2",
+          "label": "Câu 8",
+          "text": "Hệ nội tiết (20 câu) [Vùng dưới đồi] Tên hormon giải phóng và ức chế GH?",
+          "options": [
+            {
+              "key": "A",
+              "text": "GHRH & GHIH"
+            },
+            {
+              "key": "B",
+              "text": "GHRF & GHIH"
+            },
+            {
+              "key": "C",
+              "text": "GHSH & GHIF"
+            },
+            {
+              "key": "D",
+              "text": "GHSH & GHIH [Vùng dưới đồi] Tên hormone giải phóng ACTH?"
+            }
+          ],
+          "answer": "A",
+          "standard": "Hormone vùng dưới đồi",
+          "explanation": "Vùng dưới đồi tiết ra các hormone giải phóng và ức chế để điều khiển tuyến yên. Đối với hormone tăng trưởng (GH - Growth Hormone), hormone giải phóng là GHRH (Growth Hormone-Releasing Hormone) và hormone ức chế là GHIH (Growth Hormone-Inhibiting Hormone, còn gọi là Somatostatin). Do đó, cặp tên gọi chính xác là GHRH & GHIH.",
+          "solvedByAI": true,
+          "aiModelName": "Gemini 3.1 Flash Lite"
+        },
+        {
+          "id": "q-1797685540864-3",
+          "label": "Câu 9",
+          "text": "Hệ vận động (20 câu) Người trưởng thành có khoảng bao nhiêu xương?",
+          "options": [
+            {
+              "key": "A",
+              "text": "202"
+            },
+            {
+              "key": "B",
+              "text": "206"
+            },
+            {
+              "key": "C",
+              "text": "210"
+            },
+            {
+              "key": "D",
+              "text": "214 Trẻ em có khoảng bao nhiêu xương?"
+            }
+          ],
+          "answer": "B",
+          "standard": "Giải phẫu hệ vận động",
+          "explanation": "Theo kiến thức giải phẫu học chuẩn, bộ xương người trưởng thành bao gồm 206 xương. Trong quá trình phát triển từ trẻ sơ sinh đến trưởng thành, một số xương sẽ hợp nhất lại với nhau (ví dụ như xương cùng, xương chậu), làm giảm tổng số lượng xương từ khoảng 270-300 ở trẻ sơ sinh xuống còn 206 ở người trưởng thành.",
+          "solvedByAI": true,
+          "aiModelName": "Gemini 3.1 Flash Lite"
+        },
+        {
+          "id": "q-1797685540864-4",
+          "label": "Câu 10",
+          "text": "Hệ Thần kinh (10 câu) Vỏ tiểu não cấu tạo từ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chất trắng"
+            },
+            {
+              "key": "B",
+              "text": "Chất xám"
+            },
+            {
+              "key": "C",
+              "text": "Nhân xám"
+            },
+            {
+              "key": "D",
+              "text": "Thùy nhung Vùng tủy cổ có mấy đôi dây thần kinh?"
+            }
+          ],
+          "answer": "B",
+          "standard": "Giải phẫu hệ thần kinh",
+          "explanation": "Vỏ tiểu não (cerebellar cortex) là lớp bề mặt của tiểu não, được cấu tạo chủ yếu bởi chất xám (nơi tập trung thân các tế bào thần kinh). Bên dưới lớp vỏ chất xám này là chất trắng (các sợi trục thần kinh) và các nhân xám nằm sâu bên trong. Do đó, vỏ tiểu não được cấu tạo từ chất xám.",
+          "solvedByAI": true,
+          "aiModelName": "Gemini 3.1 Flash Lite"
+        }
+      ],
+      "syncedFromCloud": true
+    },
     {
       "id": "exam-1797690014669",
       "title": "Dap An De Cuong Giai Phau Sinh Ly",
