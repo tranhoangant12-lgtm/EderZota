@@ -1,7 +1,6796 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T13:45:05.650Z",
+  "updatedAt": "2026-12-19T14:20:16.744Z",
   "exams": [
+    {
+      "id": "exam-1797690014669",
+      "title": "Dap An De Cuong Giai Phau Sinh Ly",
+      "code": "554",
+      "subject": "Tổng hợp",
+      "durationMinutes": 60,
+      "description": "Đề trắc nghiệm Tổng hợp gồm 251 câu hỏi.",
+      "sourceType": "admin",
+      "createdAt": "2026-12-19T14:20:14.669Z",
+      "questions": [
+        {
+          "id": "q-1797689989438-1",
+          "label": "Câu 1",
+          "text": "Giải phẫu học là môn khoa học nghiên cứu về?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hình thái cơ thể"
+            },
+            {
+              "key": "B",
+              "text": "Cấu trúc cơ thể"
+            },
+            {
+              "key": "C",
+              "text": "Tương quan các bộ phận"
+            },
+            {
+              "key": "D",
+              "text": "Tất cả các đáp án trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-2",
+          "label": "Câu 2",
+          "text": "Sinh lý học là môn khoa học chuyên nghiên cứu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chức năng cơ thể"
+            },
+            {
+              "key": "B",
+              "text": "Hoạt động của các bộ phận cơ thể"
+            },
+            {
+              "key": "C",
+              "text": "A và B đều đúng"
+            },
+            {
+              "key": "D",
+              "text": "A + B + tương quan các bộ phận"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-3",
+          "label": "Câu 3",
+          "text": "Phân môn giải phẫu “phục vụ các môn cơ sở, lâm sàng của y học, đào tạo thầy thuốc trong trường y”?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giải phẫu cơ sở"
+            },
+            {
+              "key": "B",
+              "text": "Giải phẫu y học"
+            },
+            {
+              "key": "C",
+              "text": "Giải phẫu đại cương"
+            },
+            {
+              "key": "D",
+              "text": "Giải phẫu vi thể"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-4",
+          "label": "Câu 4",
+          "text": "Đâu không phải một nguyên tắc đặt tên giải phẫu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đặt tên theo dạng hình học"
+            },
+            {
+              "key": "B",
+              "text": "Đặt tên theo dân gian"
+            },
+            {
+              "key": "C",
+              "text": "Đặt tên theo nguyên tắc nông sâu"
+            },
+            {
+              "key": "D",
+              "text": "Đặt tên theo chức năng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-5",
+          "label": "Câu 5",
+          "text": "Xương thuyền, xương ghe, cây phế quản, xương bướm, sụn nhẫn… là các chi tiết giải phẫu đặt tên theo nguyên tắc?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đặt tên theo sự vật trong tự nhiên"
+            },
+            {
+              "key": "B",
+              "text": "Đặt tên theo dạng hình học"
+            },
+            {
+              "key": "C",
+              "text": "Đặt tên theo nguyên tắc nông sâu"
+            },
+            {
+              "key": "D",
+              "text": "Đặt tên theo chức năng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-6",
+          "label": "Câu 6",
+          "text": "Cơ chỏm, cơ thang, cơ tháp, cơ tam đầu, cơ nhị đầu … là các chi tiết giải phẫu đặt tên theo nguyên tắc?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đặt tên theo sự vật trong tự nhiên"
+            },
+            {
+              "key": "B",
+              "text": "Đặt tên theo dạng hình học"
+            },
+            {
+              "key": "C",
+              "text": "Đặt tên theo nguyên tắc nông sâu"
+            },
+            {
+              "key": "D",
+              "text": "Đặt tên theo chức năng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-7",
+          "label": "Câu 7",
+          "text": "Cơ dạng, cơ khép, cơ sấp, cơ ngửa, cơ gấp, cơ duỗi… là các chi tiết giải phẫu đặt tên theo nguyên tắc?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đặt tên theo sự vật trong tự nhiên"
+            },
+            {
+              "key": "B",
+              "text": "Đặt tên theo dạng hình học"
+            },
+            {
+              "key": "C",
+              "text": "Đặt tên theo nguyên tắc nông sâu"
+            },
+            {
+              "key": "D",
+              "text": "Đặt tên theo chức năng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-8",
+          "label": "Câu 8",
+          "text": "Theo mặt phẳng đứng dọc chia cơ thể thành 2 nửa là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trái - Phải"
+            },
+            {
+              "key": "B",
+              "text": "Trước - Sau"
+            },
+            {
+              "key": "C",
+              "text": "Trong - Ngoài"
+            },
+            {
+              "key": "D",
+              "text": "Trên - Dưới"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-9",
+          "label": "Câu 9",
+          "text": "Theo mặt phẳng đứng ngang chia cơ thể thành 2 nửa là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trái - Phải"
+            },
+            {
+              "key": "B",
+              "text": "Trước - Sau"
+            },
+            {
+              "key": "C",
+              "text": "Trong - Ngoài"
+            },
+            {
+              "key": "D",
+              "text": "Trên - Dưới"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-10",
+          "label": "Câu 10",
+          "text": "Theo mặt phẳng ngang chia cơ thể thành 2 nửa là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trái - Phải"
+            },
+            {
+              "key": "B",
+              "text": "Trước - Sau"
+            },
+            {
+              "key": "C",
+              "text": "Trong - Ngoài"
+            },
+            {
+              "key": "D",
+              "text": "Trên - Dưới"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-11",
+          "label": "Câu 11",
+          "text": "Thành phần nào không thuộc về hệ tuần hoàn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tim"
+            },
+            {
+              "key": "B",
+              "text": "Phổi"
+            },
+            {
+              "key": "C",
+              "text": "Mạch máu"
+            },
+            {
+              "key": "D",
+              "text": "Bạch huyết"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Phổi thuộc hệ hô hấp.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-12",
+          "label": "Câu 12",
+          "text": "Đường đi của vòng đại tuần hoàn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tâm thất trái -> ĐM chủ -> Cơ quan -> TM chủ ->"
+            },
+            {
+              "key": "B",
+              "text": "Tâm thất trái -> ĐM phổi -> Phổi -> TM phổi -> Tâm Tâm nhĩ phải nhĩ phải"
+            },
+            {
+              "key": "C",
+              "text": "Tâm thất phải -> ĐM chủ -> Cơ quan -> TM chủ ->"
+            },
+            {
+              "key": "D",
+              "text": "Tâm thất phải -> ĐM phổi -> Phổi -> TM phổi -> Tâm nhĩ trái Tâm nhĩ trái"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-13",
+          "label": "Câu 13",
+          "text": "Đường đi của vòng tiểu tuần hoàn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tâm thất trái -> ĐM chủ -> Cơ quan -> TM chủ ->"
+            },
+            {
+              "key": "B",
+              "text": "Tâm thất trái -> ĐM phổi -> Phổi -> TM phổi -> Tâm Tâm nhĩ phải nhĩ phải"
+            },
+            {
+              "key": "C",
+              "text": "Tâm thất phải -> ĐM chủ -> Cơ quan -> TM chủ ->"
+            },
+            {
+              "key": "D",
+              "text": "Tâm thất phải -> ĐM phổi -> Phổi -> TM phổi -> Tâm nhĩ trái Tâm nhĩ trái"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-14",
+          "label": "Câu 14",
+          "text": "Sơ đồ nào sau đây là đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tim -> Động mạch -> Mao mạch -> Tĩnh mạch ->"
+            },
+            {
+              "key": "B",
+              "text": "Tim -> Động mạch -> Mao mạch -> Bạch huyết -> Tim Tĩnh Mạch"
+            },
+            {
+              "key": "C",
+              "text": "Tim -> Mao mạch nuôi tim -> Động mạch -> Mao"
+            },
+            {
+              "key": "D",
+              "text": "Tim -> Động mạch chủ -> Tĩnh mạch chủ -> Cơ quan mạch -> Tim"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989438-15",
+          "label": "Câu 15",
+          "text": "Chức năng của hệ tuần hoàn không bao gồm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cung cấp dinh dưỡng"
+            },
+            {
+              "key": "B",
+              "text": "Trao đổi khí"
+            },
+            {
+              "key": "C",
+              "text": "Đào thải chất độc"
+            },
+            {
+              "key": "D",
+              "text": "Điều hòa cân bằng nước"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Trao đổi khí trực tiếp tại phế nang là chức năng của hệ hô hấp (hệ tuần hoàn vận chuyển khí).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-16",
+          "label": "Câu 16",
+          "text": "Kích thước trung bình của tim?",
+          "options": [
+            {
+              "key": "A",
+              "text": "8cm * 12 cm"
+            },
+            {
+              "key": "B",
+              "text": "8cm * 10 cm"
+            },
+            {
+              "key": "C",
+              "text": "10cm * 12 cm"
+            },
+            {
+              "key": "D",
+              "text": "8,4cm * 10,8 cm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-17",
+          "label": "Câu 17",
+          "text": "Trọng lượng trung bình của tim?",
+          "options": [
+            {
+              "key": "A",
+              "text": "270 gr ở nam, 260 gr ở nữ"
+            },
+            {
+              "key": "B",
+              "text": "260 gr ở nam, 250 gr ở nữ"
+            },
+            {
+              "key": "C",
+              "text": "280 gr ở nam, 270g ở nữ"
+            },
+            {
+              "key": "D",
+              "text": "285 gr ở nam, 280g ở nữ"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-18",
+          "label": "Câu 18",
+          "text": "Tim là một khối cơ rỗng, màu hồng, có hình…?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hình tháp 3 mặt, 1 đỉnh, 1 đáy"
+            },
+            {
+              "key": "B",
+              "text": "Hình trụ 3 mặt, 1 đỉnh, 1 đáy"
+            },
+            {
+              "key": "C",
+              "text": "Hình tháp 3 mặt, 1 đỉnh, 1 nền"
+            },
+            {
+              "key": "D",
+              "text": "Hình trụ 4 mặt, 1 đỉnh, 1 nền"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-19",
+          "label": "Câu 19",
+          "text": "Van nhĩ – thất trái là van?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Van hai lá"
+            },
+            {
+              "key": "B",
+              "text": "Van ba lá"
+            },
+            {
+              "key": "C",
+              "text": "Van tổ chim"
+            },
+            {
+              "key": "D",
+              "text": "Van hai chiều"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-20",
+          "label": "Câu 20",
+          "text": "Van nhĩ – thất phải là van?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Van hai lá"
+            },
+            {
+              "key": "B",
+              "text": "Van ba lá"
+            },
+            {
+              "key": "C",
+              "text": "Van tổ chim"
+            },
+            {
+              "key": "D",
+              "text": "Van hai chiều"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-21",
+          "label": "Câu 21",
+          "text": "Mỏm tim nằm tại vị trí nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "KLS 5, đường giữa đòn trái"
+            },
+            {
+              "key": "B",
+              "text": "KLS 6, đường giữa đòn trái"
+            },
+            {
+              "key": "C",
+              "text": "KLS 4, đường giữa đòn trái"
+            },
+            {
+              "key": "D",
+              "text": "Trung thất (sau xương ức, lệch trái)"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-22",
+          "label": "Câu 22",
+          "text": "“Quay ra sau ứng với mặt sau 2 tâm nhĩ, chính giữa có rãnh gian nhĩ” là miêu tả về?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mặt đáy tim"
+            },
+            {
+              "key": "B",
+              "text": "Mặt ức - sườn"
+            },
+            {
+              "key": "C",
+              "text": "Mặt hoành"
+            },
+            {
+              "key": "D",
+              "text": "Mặt phổi"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-23",
+          "label": "Câu 23",
+          "text": "“Hai rãnh vành chạy ngang phía trên, chia tâm nhĩ ở trên, tâm thất ở dưới. Rãnh gian thất trước chia thất trái - thất phải” là miêu tả về?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mặt đáy tim"
+            },
+            {
+              "key": "B",
+              "text": "Mặt ức - sườn"
+            },
+            {
+              "key": "C",
+              "text": "Mặt hoành"
+            },
+            {
+              "key": "D",
+              "text": "Mặt phổi"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-24",
+          "label": "Câu 24",
+          "text": "“Liên quan tới thùy trái của gan, đáy vị. Có rãnh vành chia tim thành hai phần: phần sau là tâm nhĩ, phần trước là tâm thất.” là miêu tả về?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mặt đáy tim"
+            },
+            {
+              "key": "B",
+              "text": "Mặt ức - sườn"
+            },
+            {
+              "key": "C",
+              "text": "Mặt hoành"
+            },
+            {
+              "key": "D",
+              "text": "Mặt phổi"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-25",
+          "label": "Câu 25",
+          "text": "Mặt nào của tim còn gọi là mặt trái?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mặt đáy tim"
+            },
+            {
+              "key": "B",
+              "text": "Mặt ức - sườn"
+            },
+            {
+              "key": "C",
+              "text": "Mặt hoành"
+            },
+            {
+              "key": "D",
+              "text": "Mặt phổi"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-26",
+          "label": "Câu 26",
+          "text": "Lỗ thông trên vách gian nhĩ trong giai đoạn bào thai, sau khi đóng kín tạo nên?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lỗ bầu dục"
+            },
+            {
+              "key": "B",
+              "text": "Hố bầu dục"
+            },
+            {
+              "key": "C",
+              "text": "Lỗ liên nhĩ"
+            },
+            {
+              "key": "D",
+              "text": "Hố liên nhĩ"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-27",
+          "label": "Câu 27",
+          "text": "Hai tâm nằm ở phần sau của đáy tim, nhận máu từ các tĩnh mạch?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hai tâm nhĩ trái - phải"
+            },
+            {
+              "key": "B",
+              "text": "Hai tâm thất trái - phải"
+            },
+            {
+              "key": "C",
+              "text": "Tâm nhĩ trái & Tâm thất trái"
+            },
+            {
+              "key": "D",
+              "text": "Tâm nhĩ phải & Tâm thất phải"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-28",
+          "label": "Câu 28",
+          "text": "Tĩnh mạch chủ trên, tĩnh mạch chủ dưới, xoang tĩnh mạch vành đổ vào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tâm nhĩ phải"
+            },
+            {
+              "key": "B",
+              "text": "Tâm nhĩ trái"
+            },
+            {
+              "key": "C",
+              "text": "Tâm thất phải"
+            },
+            {
+              "key": "D",
+              "text": "Tâm thất trái"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-29",
+          "label": "Câu 29",
+          "text": "Tâm nào nằm trên van hai lá, có 4 lỗ mạch đổ vào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tâm nhĩ phải"
+            },
+            {
+              "key": "B",
+              "text": "Tâm nhĩ trái"
+            },
+            {
+              "key": "C",
+              "text": "Tâm thất phải"
+            },
+            {
+              "key": "D",
+              "text": "Tâm thất trái"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-30",
+          "label": "Câu 30",
+          "text": "Tâm nào có vách cơ dày nhất trong tim?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tâm nhĩ phải"
+            },
+            {
+              "key": "B",
+              "text": "Tâm nhĩ trái"
+            },
+            {
+              "key": "C",
+              "text": "Tâm thất phải"
+            },
+            {
+              "key": "D",
+              "text": "Tâm thất trái"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-31",
+          "label": "Câu 31",
+          "text": "Nếu lỗ Botal không đóng kín tạo nên dị tật?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thông liên thất"
+            },
+            {
+              "key": "B",
+              "text": "Thông liên nhĩ"
+            },
+            {
+              "key": "C",
+              "text": "Hẹp van hai lá"
+            },
+            {
+              "key": "D",
+              "text": "Hở van ba lá"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-32",
+          "label": "Câu 32",
+          "text": "Trong hệ dẫn truyền tự động của tim, khi hoạt động tự động, nút xoang phát xung điện với tần số?",
+          "options": [
+            {
+              "key": "A",
+              "text": "50 - 60 lần/ phút"
+            },
+            {
+              "key": "B",
+              "text": "60 - 80 lần/ phút"
+            },
+            {
+              "key": "C",
+              "text": "100 lần/ phút"
+            },
+            {
+              "key": "D",
+              "text": "80 lần/ phút"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-33",
+          "label": "Câu 33",
+          "text": "Trong hệ dẫn truyền tự động của tim, khi hoạt động tự động, nút nhĩ thất phát xung điện với tần số?",
+          "options": [
+            {
+              "key": "A",
+              "text": "50 - 60 lần/ phút"
+            },
+            {
+              "key": "B",
+              "text": "60 - 80 lần/ phút"
+            },
+            {
+              "key": "C",
+              "text": "100 lần/ phút"
+            },
+            {
+              "key": "D",
+              "text": "80 lần/ phút"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Nút xoang ~60-80 (hoặc 70-80) lần/phút; nút nhĩ thất ~40-60 lần/phút (chọn 50-60 lần/phút).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-34",
+          "label": "Câu 34",
+          "text": "Chu kỳ hoạt động của tim là 0,8s (0,1s Nhĩ thu: 0,3s Thất thu : 0,4s Giãn chung). Vậy trong 1 chu kỳ, van hai lá mở bao lâu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "0,1"
+            },
+            {
+              "key": "B",
+              "text": "0,3"
+            },
+            {
+              "key": "C",
+              "text": "0,4"
+            },
+            {
+              "key": "D",
+              "text": "0,5"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Van nhĩ-thất (van 2 lá, 3 lá) mở khi tâm nhĩ thu (0,1s) và tâm thất giãn/giãn chung (0,4s) → tổng 0,5s.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-35",
+          "label": "Câu 35",
+          "text": "Chu kỳ hoạt động của tim là 0,8s (0,1s Nhĩ thu: 0,3s Thất thu : 0,4s Giãn chung). Vậy trong 1 chu kỳ, van tổ chim động mạch chủ đóng bao lâu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "0,1"
+            },
+            {
+              "key": "B",
+              "text": "0,3"
+            },
+            {
+              "key": "C",
+              "text": "0,4"
+            },
+            {
+              "key": "D",
+              "text": "0,5"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Van tổ chim mở trong pha tống máu của thất thu (khoảng 0,2-0,3s) và đóng trong phần còn lại của chu kỳ (~0,5s).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-36",
+          "label": "Câu 36",
+          "text": "Chu kỳ hoạt động của tim là 0,8s (0,1s Nhĩ thu: 0,3s Thất thu : 0,4s Giãn chung). Vậy trong 1 chu kỳ, thời gian đổ đầy máu chiếm bao lâu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "0,1"
+            },
+            {
+              "key": "B",
+              "text": "0,3"
+            },
+            {
+              "key": "C",
+              "text": "0,4"
+            },
+            {
+              "key": "D",
+              "text": "0,5"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-37",
+          "label": "Câu 37",
+          "text": "Chu kỳ hoạt động của tim là 0,8s (0,1s Nhĩ thu: 0,3s Thất thu : 0,4s Giãn chung). Vậy trong 1 chu kỳ, van tổ chim động mạch phổi mở bao lâu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "0,1"
+            },
+            {
+              "key": "B",
+              "text": "0,3"
+            },
+            {
+              "key": "C",
+              "text": "0,4"
+            },
+            {
+              "key": "D",
+              "text": "0,5"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Van tổ chim mở trong thì tâm thất thu (0,3s).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-38",
+          "label": "Câu 38",
+          "text": "Thành phần của hệ dẫn truyền tự động của tim?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mạng Purkinje"
+            },
+            {
+              "key": "B",
+              "text": "Mạng Pourkine"
+            },
+            {
+              "key": "C",
+              "text": "Mạng Purkine"
+            },
+            {
+              "key": "D",
+              "text": "Mạng Porkinje"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-39",
+          "label": "Câu 39",
+          "text": "Thành phần của hệ dẫn truyền tự động của tim?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bó His"
+            },
+            {
+              "key": "B",
+              "text": "Bó Hiss"
+            },
+            {
+              "key": "C",
+              "text": "Bó Hits"
+            },
+            {
+              "key": "D",
+              "text": "Bó Hist"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-40",
+          "label": "Câu 40",
+          "text": "Thể tích tâm thu trung bình?",
+          "options": [
+            {
+              "key": "A",
+              "text": "70 - 90 ml"
+            },
+            {
+              "key": "B",
+              "text": "60 - 80 ml"
+            },
+            {
+              "key": "C",
+              "text": "90 - 110 ml"
+            },
+            {
+              "key": "D",
+              "text": "80 - 100 ml"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-41",
+          "label": "Câu 41",
+          "text": "Điền vào chỗ trống “Máu là ________ lưu thông khắp cơ thể”?",
+          "options": [
+            {
+              "key": "A",
+              "text": "một chất dịch"
+            },
+            {
+              "key": "B",
+              "text": "nước và tế bào máu"
+            },
+            {
+              "key": "C",
+              "text": "chất tan và tế bào máu"
+            },
+            {
+              "key": "D",
+              "text": "nước và chất tan"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-42",
+          "label": "Câu 42",
+          "text": "Thành phần của huyết tương (chọn đáp án sai)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lipid"
+            },
+            {
+              "key": "B",
+              "text": "Hormone, men"
+            },
+            {
+              "key": "C",
+              "text": "Na+, K+, Ca2+, Cl-.."
+            },
+            {
+              "key": "D",
+              "text": "Không có đáp án sai"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-43",
+          "label": "Câu 43",
+          "text": "Huyết tương chiếm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "~55% thể tích máu"
+            },
+            {
+              "key": "B",
+              "text": "~45% thể tích máu"
+            },
+            {
+              "key": "C",
+              "text": "~45% trọng lượng máu"
+            },
+            {
+              "key": "D",
+              "text": "~55% trọng lượng máu"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-44",
+          "label": "Câu 44",
+          "text": "Hồng cầu chiếm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "~55% thể tích máu"
+            },
+            {
+              "key": "B",
+              "text": "~45% thể tích máu"
+            },
+            {
+              "key": "C",
+              "text": "~45% trọng lượng máu"
+            },
+            {
+              "key": "D",
+              "text": "~55% trọng lượng máu"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-45",
+          "label": "Câu 45",
+          "text": "Bạch cầu và tiểu cầu chiếm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "~1% thể tích máu"
+            },
+            {
+              "key": "B",
+              "text": "~1% trọng lượng máu"
+            },
+            {
+              "key": "C",
+              "text": "~1% số lượng tế bào máu"
+            },
+            {
+              "key": "D",
+              "text": "~1% thành phần hữu hình"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-46",
+          "label": "Câu 46",
+          "text": "Chức năng hô hấp của máu đến từ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hemoglobin trong hồng cầu"
+            },
+            {
+              "key": "B",
+              "text": "Các chất kiềm của huyết tương"
+            },
+            {
+              "key": "C",
+              "text": "A và B đúng"
+            },
+            {
+              "key": "D",
+              "text": "Hô hấp là chức năng của hệ khác (hệ hô hấp)"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-47",
+          "label": "Câu 47",
+          "text": "Đâu không phải chức năng của máu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Điều hòa hoạt động cơ quan"
+            },
+            {
+              "key": "B",
+              "text": "Điều hòa nhiệt độ cơ thể"
+            },
+            {
+              "key": "C",
+              "text": "Điều hòa nước - điện giải"
+            },
+            {
+              "key": "D",
+              "text": "Ba đáp án trên đều đúng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-48",
+          "label": "Câu 48",
+          "text": "Mô tả đúng hoàn toàn về hồng cầu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Màu đỏ tươi"
+            },
+            {
+              "key": "B",
+              "text": "Màu đỏ thẫm"
+            },
+            {
+              "key": "C",
+              "text": "Hình đĩa lõm 2 mặt"
+            },
+            {
+              "key": "D",
+              "text": "Vận chuyển tất cả các khí"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-49",
+          "label": "Câu 49",
+          "text": "Nhóm máu chiếm tỷ lệ 20%, có kháng thể anti B, kháng nguyên A?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhóm máu A"
+            },
+            {
+              "key": "B",
+              "text": "Nhóm máu B"
+            },
+            {
+              "key": "C",
+              "text": "Nhóm máu AB"
+            },
+            {
+              "key": "D",
+              "text": "Nhóm máu O"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-50",
+          "label": "Câu 50",
+          "text": "Nhóm máu chiếm tỷ lệ 28%, có kháng thể anti A, kháng nguyên B?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhóm máu A"
+            },
+            {
+              "key": "B",
+              "text": "Nhóm máu B"
+            },
+            {
+              "key": "C",
+              "text": "Nhóm máu AB"
+            },
+            {
+              "key": "D",
+              "text": "Nhóm máu O"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-51",
+          "label": "Câu 51",
+          "text": "Nhóm máu chiếm tỷ lệ 4%, không có kháng thể?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhóm máu A"
+            },
+            {
+              "key": "B",
+              "text": "Nhóm máu B"
+            },
+            {
+              "key": "C",
+              "text": "Nhóm máu AB"
+            },
+            {
+              "key": "D",
+              "text": "Nhóm máu O"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-52",
+          "label": "Câu 52",
+          "text": "Nhóm máu chiếm tỷ lệ 48%, không có kháng nguyên?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhóm máu A"
+            },
+            {
+              "key": "B",
+              "text": "Nhóm máu B"
+            },
+            {
+              "key": "C",
+              "text": "Nhóm máu AB"
+            },
+            {
+              "key": "D",
+              "text": "Nhóm máu O"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-53",
+          "label": "Câu 53",
+          "text": "Nhóm máu Rh+ chiếm tỷ lệ bao nhiêu tại Việt Nam?",
+          "options": [
+            {
+              "key": "A",
+              "text": "99,6%"
+            },
+            {
+              "key": "B",
+              "text": "96,9%"
+            },
+            {
+              "key": "C",
+              "text": "96,6%"
+            },
+            {
+              "key": "D",
+              "text": "99,96% Ghi chú: Theo giáo trình/tài liệu tham khảo, tỷ lệ Rh+ tại Việt Nam thường ghi ~99,96% (hoặc >99,9%)."
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-54",
+          "label": "Câu 54",
+          "text": "Nhóm máu mà bề mặt hồng cầu có yếu tố Rh là nhóm máu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhóm máu Rh+"
+            },
+            {
+              "key": "B",
+              "text": "Nhóm máu Rh-"
+            },
+            {
+              "key": "C",
+              "text": "Cả hai nhóm máu trên"
+            },
+            {
+              "key": "D",
+              "text": "Các nhóm O-, A-, B-, AB-"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-55",
+          "label": "Câu 55",
+          "text": "Nhóm máu Rh- có đặc điểm nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Có yếu tố Rh (kháng nguyên Rh)"
+            },
+            {
+              "key": "B",
+              "text": "Không có kháng thể Rh"
+            },
+            {
+              "key": "C",
+              "text": "Luôn có kháng thể Rh"
+            },
+            {
+              "key": "D",
+              "text": "Có kháng thể Rh"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Người Rh- không có kháng nguyên Rh trên hồng cầu; ban đầu không có sẵn kháng thể anti-Rh (chỉ sinh ra khi tiếp xúc máu Rh+).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-56",
+          "label": "Câu 56",
+          "text": "Nguyên tắc truyền máu “Không cho kháng nguyên và kháng thể tương ứng gặp nhau” là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nguyên tắc truyền máu cơ bản"
+            },
+            {
+              "key": "B",
+              "text": "Nguyên tắc truyền máu tối thiểu"
+            },
+            {
+              "key": "C",
+              "text": "Nguyên tắc truyền máu hệ ABO"
+            },
+            {
+              "key": "D",
+              "text": "Nguyên tắc truyền máu hệ Rh+/-"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-57",
+          "label": "Câu 57",
+          "text": "Nguyên tắc truyền máu “Không cho kháng nguyên trên hồng cầu người cho gặp kháng thể tương ứng trong máu người nhận” là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nguyên tắc truyền máu cơ bản"
+            },
+            {
+              "key": "B",
+              "text": "Nguyên tắc truyền máu tối thiểu"
+            },
+            {
+              "key": "C",
+              "text": "Nguyên tắc truyền máu hệ ABO"
+            },
+            {
+              "key": "D",
+              "text": "Nguyên tắc truyền máu hệ Rh+/-"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-58",
+          "label": "Câu 58",
+          "text": "Công thức huyết áp trung bình?",
+          "options": [
+            {
+              "key": "A",
+              "text": "(HA max + HA min) / 2"
+            },
+            {
+              "key": "B",
+              "text": "(HA max + 2 * HA min) / 3"
+            },
+            {
+              "key": "C",
+              "text": "(2 * HA max + HA min) / 3"
+            },
+            {
+              "key": "D",
+              "text": "(HA max + HA min) * 2/3"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-59",
+          "label": "Câu 59",
+          "text": "(HA max – HA min) là cách tính chỉ số?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Huyết áp hiệu số"
+            },
+            {
+              "key": "B",
+              "text": "Huyết áp thương số"
+            },
+            {
+              "key": "C",
+              "text": "Huyết áp trung bình"
+            },
+            {
+              "key": "D",
+              "text": "Huyết áp tụt kẹt"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-60",
+          "label": "Câu 60",
+          "text": "Huyết áp tối đa tương ứng với pha?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thất thu"
+            },
+            {
+              "key": "B",
+              "text": "Nhĩ thu"
+            },
+            {
+              "key": "C",
+              "text": "Giãn chung"
+            },
+            {
+              "key": "D",
+              "text": "Không tương ứng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-61",
+          "label": "Câu 61",
+          "text": "Huyết áp tối thiểu tương ứng với pha?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thất thu"
+            },
+            {
+              "key": "B",
+              "text": "Nhĩ thu"
+            },
+            {
+              "key": "C",
+              "text": "Giãn chung"
+            },
+            {
+              "key": "D",
+              "text": "Không có đáp án đúng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Huyết áp tối thiểu (huyết áp tâm trương) ghi nhận vào cuối kỳ tâm trương / giãn chung.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-62",
+          "label": "Câu 62",
+          "text": "Huyết áp trung bình thể hiện?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trung bình của HA max và HA min"
+            },
+            {
+              "key": "B",
+              "text": "Áp suất tạo ra với dòng máu chảy liên tục"
+            },
+            {
+              "key": "C",
+              "text": "Trung bình của 1 HA max và 2 HA min"
+            },
+            {
+              "key": "D",
+              "text": "Áp suất mà thành mạch chịu trong thì tâm thu"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-63",
+          "label": "Câu 63",
+          "text": "Tiền gánh tăng, thể tích tâm thu tăng là do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thể tích máu tăng"
+            },
+            {
+              "key": "B",
+              "text": "Áp lực máu tăng"
+            },
+            {
+              "key": "C",
+              "text": "Lòng mạch tăng co thắt"
+            },
+            {
+              "key": "D",
+              "text": "Tần số tim tăng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-64",
+          "label": "Câu 64",
+          "text": "Tần số tim bị ảnh hưởng bởi?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chất kích thích"
+            },
+            {
+              "key": "B",
+              "text": "Thần kinh"
+            },
+            {
+              "key": "C",
+              "text": "Thể dịch"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 đáp án trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-65",
+          "label": "Câu 65",
+          "text": "Nút nhầy tiểu cầu tham gia vào quá trình?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đông máu"
+            },
+            {
+              "key": "B",
+              "text": "Cầm máu"
+            },
+            {
+              "key": "C",
+              "text": "Tái tạo mạch máu"
+            },
+            {
+              "key": "D",
+              "text": "Tạo cục máu đông nội mạch"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-66",
+          "label": "Câu 66",
+          "text": "Quá trình trao đổi chất diễn ra ở?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Động mạch"
+            },
+            {
+              "key": "B",
+              "text": "Mao mạch"
+            },
+            {
+              "key": "C",
+              "text": "Tĩnh mạch"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 loại mạch"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-67",
+          "label": "Câu 67",
+          "text": "Độ nhớt của máu so với nước cất vào khoảng bao nhiêu lần?",
+          "options": [
+            {
+              "key": "A",
+              "text": "3,8-4,5"
+            },
+            {
+              "key": "B",
+              "text": "3,5-4,8"
+            },
+            {
+              "key": "C",
+              "text": "3,6-4,8"
+            },
+            {
+              "key": "D",
+              "text": "3,8-4,6"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-68",
+          "label": "Câu 68",
+          "text": "Độ pH của máu duy trì ổn định trong khoảng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "7,35-7,45"
+            },
+            {
+              "key": "B",
+              "text": "7,30-7,40"
+            },
+            {
+              "key": "C",
+              "text": "7,25-7,35"
+            },
+            {
+              "key": "D",
+              "text": "7,20-7,35"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-69",
+          "label": "Câu 69",
+          "text": "Chức năng nào không phải chức năng của protein huyết tương?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tạo áp suất keo"
+            },
+            {
+              "key": "B",
+              "text": "Vận chuyển"
+            },
+            {
+              "key": "C",
+              "text": "Duy trì huyết áp"
+            },
+            {
+              "key": "D",
+              "text": "Đông máu"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Duy trì huyết áp chủ yếu liên quan lưu lượng tim, sức cản ngoại vi và áp suất thủy tĩnh/keo; fibrinogen/prothrombin tham gia đông máu.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-70",
+          "label": "Câu 70",
+          "text": "Lipid trong máu tồn tại chủ yếu ở dạng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Triglyceride"
+            },
+            {
+              "key": "B",
+              "text": "Phospho-lipid"
+            },
+            {
+              "key": "C",
+              "text": "Glycerol và acid béo"
+            },
+            {
+              "key": "D",
+              "text": "Lipo-protein"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-71",
+          "label": "Câu 71",
+          "text": "Loại bạch cầu chiếm tỉ trọng lớn nhất trong công thức bạch cầu người bình thường?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Neutrophile"
+            },
+            {
+              "key": "B",
+              "text": "Eosinophile & Basophile"
+            },
+            {
+              "key": "C",
+              "text": "Lymphocyte"
+            },
+            {
+              "key": "D",
+              "text": "Monocyte"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-72",
+          "label": "Câu 72",
+          "text": "Phổi trái có?",
+          "options": [
+            {
+              "key": "A",
+              "text": "2 thùy"
+            },
+            {
+              "key": "B",
+              "text": "3 thùy"
+            },
+            {
+              "key": "C",
+              "text": "4 thùy"
+            },
+            {
+              "key": "D",
+              "text": "1 thùy"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-73",
+          "label": "Câu 73",
+          "text": "Phổi phải có?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1 thùy"
+            },
+            {
+              "key": "B",
+              "text": "3 thùy"
+            },
+            {
+              "key": "C",
+              "text": "4 thùy"
+            },
+            {
+              "key": "D",
+              "text": "2 thùy"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-74",
+          "label": "Câu 74",
+          "text": "Hệ thống ống dẫn khí không bao gồm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mũi"
+            },
+            {
+              "key": "B",
+              "text": "Thanh quản"
+            },
+            {
+              "key": "C",
+              "text": "Phổi"
+            },
+            {
+              "key": "D",
+              "text": "Không có đáp án sai"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-75",
+          "label": "Câu 75",
+          "text": "Hệ thống trao đổi khí bao gồm (chọn đáp án sai)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thanh quản"
+            },
+            {
+              "key": "B",
+              "text": "Khí quản"
+            },
+            {
+              "key": "C",
+              "text": "Phế quản"
+            },
+            {
+              "key": "D",
+              "text": "Phế nang"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-76",
+          "label": "Câu 76",
+          "text": "Giữa mũi và thanh quản là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hầu"
+            },
+            {
+              "key": "B",
+              "text": "Thực quản"
+            },
+            {
+              "key": "C",
+              "text": "Lưỡi gà"
+            },
+            {
+              "key": "D",
+              "text": "Dây thanh"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-77",
+          "label": "Câu 77",
+          "text": "Giữa thanh quản và phế quản là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hầu"
+            },
+            {
+              "key": "B",
+              "text": "Họng"
+            },
+            {
+              "key": "C",
+              "text": "Thực quản"
+            },
+            {
+              "key": "D",
+              "text": "Khí quản"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-78",
+          "label": "Câu 78",
+          "text": "Hệ thống lông mũi có chức năng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lọc bụi từ không khí"
+            },
+            {
+              "key": "B",
+              "text": "Làm ấm không khí"
+            },
+            {
+              "key": "C",
+              "text": "Làm ẩm không khí"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 chức năng trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-79",
+          "label": "Câu 79",
+          "text": "Nắp thanh quản khi nuốt thức ăn sẽ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đóng xuống"
+            },
+            {
+              "key": "B",
+              "text": "Đóng ra sau"
+            },
+            {
+              "key": "C",
+              "text": "Mở lên trên"
+            },
+            {
+              "key": "D",
+              "text": "Mở ra sau"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-80",
+          "label": "Câu 80",
+          "text": "Phổi nào lớn hơn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phổi phải"
+            },
+            {
+              "key": "B",
+              "text": "Phổi trái"
+            },
+            {
+              "key": "C",
+              "text": "Hai lá phổi bằng nhau"
+            },
+            {
+              "key": "D",
+              "text": "Tùy theo giới tính"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Phổi phải lớn và nặng hơn phổi trái (dù ngắn và rộng hơn do vòm hoành phải cao hơn và tim lệch trái).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-81",
+          "label": "Câu 81",
+          "text": "Giai đoạn đưa khí vào phế nang?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Giai đoạn thông khí"
+            },
+            {
+              "key": "B",
+              "text": "Giai đoạn hít vào"
+            },
+            {
+              "key": "C",
+              "text": "Giai đoạn thở ra"
+            },
+            {
+              "key": "D",
+              "text": "Giai đoạn khuếch tán khí - máu"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-82",
+          "label": "Câu 82",
+          "text": "Khí quản cấu tạo từ bao nhiêu vòng sụn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "10-15"
+            },
+            {
+              "key": "B",
+              "text": "15-20"
+            },
+            {
+              "key": "C",
+              "text": "20-25"
+            },
+            {
+              "key": "D",
+              "text": "25-30"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-83",
+          "label": "Câu 83",
+          "text": "Chức năng nào không phải của hệ hô hấp?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thông khí"
+            },
+            {
+              "key": "B",
+              "text": "Trao đổi khí"
+            },
+            {
+              "key": "C",
+              "text": "Vận chuyển O2 tới tế bào"
+            },
+            {
+              "key": "D",
+              "text": "Đem CO2 thải ra ngoài khí trời"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Vận chuyển O2 tới tế bào là chức năng của hệ tuần hoàn.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-84",
+          "label": "Câu 84",
+          "text": "Phát biểu nào không đúng về lồng ngực?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Là 1 khoang kín"
+            },
+            {
+              "key": "B",
+              "text": "Đáy là cơ hoành"
+            },
+            {
+              "key": "C",
+              "text": "Bộ phận cố định là xương sườn"
+            },
+            {
+              "key": "D",
+              "text": "Có 2 cử động: hít vào và thở ra"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Xương sườn di động khi hô hấp; cột sống và xương ức là khung vững chắc hơn.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-85",
+          "label": "Câu 85",
+          "text": "Lồng ngực nâng lên?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thì hít vào"
+            },
+            {
+              "key": "B",
+              "text": "Thì thở ra"
+            },
+            {
+              "key": "C",
+              "text": "Cả 2 thì"
+            },
+            {
+              "key": "D",
+              "text": "Lồng ngực chỉ hạ xuống"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-86",
+          "label": "Câu 86",
+          "text": "Lồng ngực hạ xuống?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thì hít vào"
+            },
+            {
+              "key": "B",
+              "text": "Thì thở ra"
+            },
+            {
+              "key": "C",
+              "text": "Cả 2 thì"
+            },
+            {
+              "key": "D",
+              "text": "Lồng ngực chỉ nâng lên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-87",
+          "label": "Câu 87",
+          "text": "Cơ liên sườn [co] thì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lồng ngực nâng lên"
+            },
+            {
+              "key": "B",
+              "text": "Lồng ngực hạ xuống"
+            },
+            {
+              "key": "C",
+              "text": "Cơ hoành giãn ra"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 đáp án đều sai Ghi chú: Đề gốc bị mất chữ 'co' ('Cơ liên sườn cơ thì?'). Khi cơ liên sườn ngoài co, lồng ngực nâng lên."
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-88",
+          "label": "Câu 88",
+          "text": "Cấu trúc là nếp gồ lên của niêm mạc không có xương bên dưới?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Xoăn mũi trên"
+            },
+            {
+              "key": "B",
+              "text": "Xoăn mũi giữa"
+            },
+            {
+              "key": "C",
+              "text": "Xoăn mũi dưới"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 cấu trúc trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Xoăn mũi (trên, giữa, dưới) thực chất là các nếp gồ lên của niêm mạc mũi phủ trên xương xoăn (xương sàng và xương xoăn mũi dưới).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-89",
+          "label": "Câu 89",
+          "text": "Các thụ thể khứu giác nằm ở?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ngách mũi trên"
+            },
+            {
+              "key": "B",
+              "text": "Ngách mũi giữa"
+            },
+            {
+              "key": "C",
+              "text": "Ngách mũi dưới"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 đáp án trên đều sai"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-90",
+          "label": "Câu 90",
+          "text": "Chức năng của xoang trán?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bảo vệ vùng trán"
+            },
+            {
+              "key": "B",
+              "text": "Buồng cộng hưởng âm thanh"
+            },
+            {
+              "key": "C",
+              "text": "Giảm trọng lượng hộp sọ"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 chức năng trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-91",
+          "label": "Câu 91",
+          "text": "Đôi dây thần kinh sọ số I đi xuyên qua xương nào xuống khoang mũi?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Xương sàng"
+            },
+            {
+              "key": "B",
+              "text": "Xương sàn"
+            },
+            {
+              "key": "C",
+              "text": "Xương xàn"
+            },
+            {
+              "key": "D",
+              "text": "Xương xàng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-92",
+          "label": "Câu 92",
+          "text": "Nằm dưới sụn giáp là ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sụn nắp"
+            },
+            {
+              "key": "B",
+              "text": "Sụn móng"
+            },
+            {
+              "key": "C",
+              "text": "Sụn nhẫn"
+            },
+            {
+              "key": "D",
+              "text": "Sụn cận giáp"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-93",
+          "label": "Câu 93",
+          "text": "Âm thanh tạo ra do sự rung động của?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dây thanh âm"
+            },
+            {
+              "key": "B",
+              "text": "Dây thanh môn"
+            },
+            {
+              "key": "C",
+              "text": "Dây âm quản"
+            },
+            {
+              "key": "D",
+              "text": "Dây âm thanh"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-94",
+          "label": "Câu 94",
+          "text": "Phát biểu nào đúng khi so sánh phế quản gốc phải (PQG phải) và phế quản gốc trái (PQG trái)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "PQG phải to hơn"
+            },
+            {
+              "key": "B",
+              "text": "PQG trái dài hơn"
+            },
+            {
+              "key": "C",
+              "text": "PQG trái nằm ngang hơn"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 đáp án trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-95",
+          "label": "Câu 95",
+          "text": "Phế quản thùy giữa là nhánh của?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phế quản gốc trái"
+            },
+            {
+              "key": "B",
+              "text": "Phế quản gốc phải"
+            },
+            {
+              "key": "C",
+              "text": "Khí quản"
+            },
+            {
+              "key": "D",
+              "text": "Phế quản phân thùy giữa"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Phổi phải có 3 thùy (trên, giữa, dưới) nên PQG phải tách ra phế quản thùy giữa.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-96",
+          "label": "Câu 96",
+          "text": "Khí quản có kích thước khoảng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dài 12 cm, rộng 1 cm"
+            },
+            {
+              "key": "B",
+              "text": "Dài 10 cm, rộng 1 cm"
+            },
+            {
+              "key": "C",
+              "text": "Dài 11 cm, rộng 1 cm"
+            },
+            {
+              "key": "D",
+              "text": "Dài 11 cm, rộng 2 cm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-97",
+          "label": "Câu 97",
+          "text": "Phổi có trọng lượng khoảng ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "600-700 gr"
+            },
+            {
+              "key": "B",
+              "text": "700-800 gr"
+            },
+            {
+              "key": "C",
+              "text": "500-600 gr"
+            },
+            {
+              "key": "D",
+              "text": "500-700 gr"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-98",
+          "label": "Câu 98",
+          "text": "Màng phổi gồm 2 lá, lá nằm sát xương sườn và cơ liên sườn là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lá tạng"
+            },
+            {
+              "key": "B",
+              "text": "Lá thành"
+            },
+            {
+              "key": "C",
+              "text": "Lá ức - sườn"
+            },
+            {
+              "key": "D",
+              "text": "Lá ngoài"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-99",
+          "label": "Câu 99",
+          "text": "Áp suất khoang màng phổi có đặc điểm gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "áp suất âm"
+            },
+            {
+              "key": "B",
+              "text": "áp suất dương"
+            },
+            {
+              "key": "C",
+              "text": "áp suất ảo"
+            },
+            {
+              "key": "D",
+              "text": "thay đổi theo nhịp hô hấp"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-100",
+          "label": "Câu 100",
+          "text": "Động tác hít thở nào có sự tham gia của các cơ thành bụng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hít vào"
+            },
+            {
+              "key": "B",
+              "text": "Thở ra"
+            },
+            {
+              "key": "C",
+              "text": "Hít vào gắng sức"
+            },
+            {
+              "key": "D",
+              "text": "Thở ra gắng sức"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-101",
+          "label": "Câu 101",
+          "text": "Phát biểu nào về “ý nghĩa của áp suất âm màng phổi” không đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Làm phổi di chuyển theo sự di động của lồng ngực"
+            },
+            {
+              "key": "B",
+              "text": "Làm tăng hiệu suất trao đổi khí đạt tối đa"
+            },
+            {
+              "key": "C",
+              "text": "Làm máu về tim dễ dàng, máu lên phổi dễ dàng"
+            },
+            {
+              "key": "D",
+              "text": "Không có đáp án sai"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-102",
+          "label": "Câu 102",
+          "text": "Giới hạn trên của khoang miệng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khẩu cái cứng"
+            },
+            {
+              "key": "B",
+              "text": "Khẩu cái mềm"
+            },
+            {
+              "key": "C",
+              "text": "Khẩu cái cứng + mềm"
+            },
+            {
+              "key": "D",
+              "text": "Lưỡi gà"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-103",
+          "label": "Câu 103",
+          "text": "Giới hạn dưới của khoang miệng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lưỡi"
+            },
+            {
+              "key": "B",
+              "text": "Vùng dưới lưỡi"
+            },
+            {
+              "key": "C",
+              "text": "Lưỡi + vùng dưới lưỡi"
+            },
+            {
+              "key": "D",
+              "text": "Xương móng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-104",
+          "label": "Câu 104",
+          "text": "Phát biểu nào đúng về vị trí của thực quản?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nằm sau khí quản"
+            },
+            {
+              "key": "B",
+              "text": "Nằm trước khí quản"
+            },
+            {
+              "key": "C",
+              "text": "Nằm trên khí quản"
+            },
+            {
+              "key": "D",
+              "text": "Nằm dưới khí quản"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-105",
+          "label": "Câu 105",
+          "text": "Răng số 3 là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Răng cửa"
+            },
+            {
+              "key": "B",
+              "text": "Răng cạnh cửa"
+            },
+            {
+              "key": "C",
+              "text": "Răng nanh"
+            },
+            {
+              "key": "D",
+              "text": "Răng hàm nhỏ (tiền cối)"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-106",
+          "label": "Câu 106",
+          "text": "Răng số 7 là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Răng cửa"
+            },
+            {
+              "key": "B",
+              "text": "Răng nanh"
+            },
+            {
+              "key": "C",
+              "text": "Răng hàm nhỏ (tiền cối)"
+            },
+            {
+              "key": "D",
+              "text": "Răng hàm lớn (cối)"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-107",
+          "label": "Câu 107",
+          "text": "Chức năng của răng cửa?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cắn thức ăn"
+            },
+            {
+              "key": "B",
+              "text": "Xé thức ăn"
+            },
+            {
+              "key": "C",
+              "text": "Nhai thức ăn"
+            },
+            {
+              "key": "D",
+              "text": "Nghiền thức ăn"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-108",
+          "label": "Câu 108",
+          "text": "Chức năng của răng hàm (răng cối)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cắn thức ăn"
+            },
+            {
+              "key": "B",
+              "text": "Xé thức ăn"
+            },
+            {
+              "key": "C",
+              "text": "Nghiền thức ăn"
+            },
+            {
+              "key": "D",
+              "text": "Giữ thức ăn"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-109",
+          "label": "Câu 109",
+          "text": "Có mấy tuyến nước bọt?",
+          "options": [
+            {
+              "key": "A",
+              "text": "3"
+            },
+            {
+              "key": "B",
+              "text": "4"
+            },
+            {
+              "key": "C",
+              "text": "5"
+            },
+            {
+              "key": "D",
+              "text": "6"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Gồm 3 đôi tuyến chính (mang tai, dưới hàm, dưới lưỡi).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-110",
+          "label": "Câu 110",
+          "text": "Đoạn nào sau đây không thuộc về “ruột non”?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tá tràng"
+            },
+            {
+              "key": "B",
+              "text": "Hỗng tràng"
+            },
+            {
+              "key": "C",
+              "text": "Manh tràng"
+            },
+            {
+              "key": "D",
+              "text": "Hồi tràng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Manh tràng là đoạn đầu của ruột già.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989439-111",
+          "label": "Câu 111",
+          "text": "Tác dụng của lưỡi (chọn câu sai)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nếm mùi vị"
+            },
+            {
+              "key": "B",
+              "text": "Nhai thức ăn"
+            },
+            {
+              "key": "C",
+              "text": "Nuốt thức ăn"
+            },
+            {
+              "key": "D",
+              "text": "Tiết nước bọt"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-112",
+          "label": "Câu 112",
+          "text": "Vị trí cao nhất của dạ dày tên là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đỉnh vị"
+            },
+            {
+              "key": "B",
+              "text": "Đáy vị"
+            },
+            {
+              "key": "C",
+              "text": "Thân vị"
+            },
+            {
+              "key": "D",
+              "text": "Hang vị"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-113",
+          "label": "Câu 113",
+          "text": "Khuyết góc nằm ở?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bờ cong lớn"
+            },
+            {
+              "key": "B",
+              "text": "Bờ cong nhỏ"
+            },
+            {
+              "key": "C",
+              "text": "Đáy vị"
+            },
+            {
+              "key": "D",
+              "text": "Hang vị"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-114",
+          "label": "Câu 114",
+          "text": "Nằm ở cuối của ruột non là van?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Van tá - hỗng tràng"
+            },
+            {
+              "key": "B",
+              "text": "Van hồi - manh tràng"
+            },
+            {
+              "key": "C",
+              "text": "Van tá - kết tràng"
+            },
+            {
+              "key": "D",
+              "text": "Không có van tại vị trí này"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-115",
+          "label": "Câu 115",
+          "text": "Dạ dày có mấy lớp cơ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1"
+            },
+            {
+              "key": "B",
+              "text": "2"
+            },
+            {
+              "key": "C",
+              "text": "3"
+            },
+            {
+              "key": "D",
+              "text": "4"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Dạ dày có 3 lớp cơ trơn (dọc, vòng, chéo).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-116",
+          "label": "Câu 116",
+          "text": "Tá tràng có mấy lớp cơ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1"
+            },
+            {
+              "key": "B",
+              "text": "2"
+            },
+            {
+              "key": "C",
+              "text": "3"
+            },
+            {
+              "key": "D",
+              "text": "4"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-117",
+          "label": "Câu 117",
+          "text": "Ruột non là đoạn dài nhất ống tiêu hóa với chiều dài?",
+          "options": [
+            {
+              "key": "A",
+              "text": "5,5-9,0m"
+            },
+            {
+              "key": "B",
+              "text": "6,0-9,5m"
+            },
+            {
+              "key": "C",
+              "text": "6,0-9,0m"
+            },
+            {
+              "key": "D",
+              "text": "5,5-9,5m"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-118",
+          "label": "Câu 118",
+          "text": "Tuyến tụy là tuyến?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tuyến nội tiết"
+            },
+            {
+              "key": "B",
+              "text": "Tuyến ngoại tiết"
+            },
+            {
+              "key": "C",
+              "text": "Tuyến nội+ngoại tiết"
+            },
+            {
+              "key": "D",
+              "text": "Là 1 phần ống tiêu hóa"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-119",
+          "label": "Câu 119",
+          "text": "Từ môn vị tới góc treitz là tá tràng có hình?",
+          "options": [
+            {
+              "key": "A",
+              "text": "U"
+            },
+            {
+              "key": "B",
+              "text": "L"
+            },
+            {
+              "key": "C",
+              "text": "C"
+            },
+            {
+              "key": "D",
+              "text": "V"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-120",
+          "label": "Câu 120",
+          "text": "Tá tràng ôm lấy cơ quan nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ruột non"
+            },
+            {
+              "key": "B",
+              "text": "Dạ dày"
+            },
+            {
+              "key": "C",
+              "text": "Tuyến tụy"
+            },
+            {
+              "key": "D",
+              "text": "Túi mật"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-121",
+          "label": "Câu 121",
+          "text": "Ruột thừa có chức năng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chứa các mô bạch huyết đặc biệt"
+            },
+            {
+              "key": "B",
+              "text": "Không có chức năng"
+            },
+            {
+              "key": "C",
+              "text": "Di tích manh tràng (tiêu hóa Cellulose)"
+            },
+            {
+              "key": "D",
+              "text": "Di tích manh tràng (không còn chức năng)"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-122",
+          "label": "Câu 122",
+          "text": "Hỗng tràng nằm tại vị trí nào so với khối hỗng - hồi tràng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trên trái"
+            },
+            {
+              "key": "B",
+              "text": "Dưới trái"
+            },
+            {
+              "key": "C",
+              "text": "Trên phải"
+            },
+            {
+              "key": "D",
+              "text": "Dưới phải"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-123",
+          "label": "Câu 123",
+          "text": "Đoạn kế tiếp của đại tràng xuống?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đại tràng alpha"
+            },
+            {
+              "key": "B",
+              "text": "Đại tràng beta"
+            },
+            {
+              "key": "C",
+              "text": "Đại tràng gamma"
+            },
+            {
+              "key": "D",
+              "text": "Đại tràng sigma"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-124",
+          "label": "Câu 124",
+          "text": "Trực tràng nằm tại vị trí nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sau khớp mu"
+            },
+            {
+              "key": "B",
+              "text": "Sau xương chậu"
+            },
+            {
+              "key": "C",
+              "text": "Trước xương cùng"
+            },
+            {
+              "key": "D",
+              "text": "Sau xương mu"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-125",
+          "label": "Câu 125",
+          "text": "Đoạn ruột nào tạo nên ấn đại tràng (ấn kết tràng) trên gan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Góc kết tràng phải"
+            },
+            {
+              "key": "B",
+              "text": "Góc kết tràng trái"
+            },
+            {
+              "key": "C",
+              "text": "Đại tràng lên"
+            },
+            {
+              "key": "D",
+              "text": "Đại tràng ngang"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-126",
+          "label": "Câu 126",
+          "text": "Hình thể ngoài của tụy không bao gồm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đuôi tụy"
+            },
+            {
+              "key": "B",
+              "text": "Ống tụy"
+            },
+            {
+              "key": "C",
+              "text": "Đầu tụy"
+            },
+            {
+              "key": "D",
+              "text": "Cổ tụy"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-127",
+          "label": "Câu 127",
+          "text": "Dây chằng chia mặt hoành gan thành hai nửa: gan trái, gan phải?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dây chằng vành"
+            },
+            {
+              "key": "B",
+              "text": "Dây chằng liềm"
+            },
+            {
+              "key": "C",
+              "text": "Dây chằng tròn"
+            },
+            {
+              "key": "D",
+              "text": "Dây chằng tam giác"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-128",
+          "label": "Câu 128",
+          "text": "Thùy / ấn nào của gan nằm bên trái tĩnh mạch chủ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thùy đuôi"
+            },
+            {
+              "key": "B",
+              "text": "Thùy vuông"
+            },
+            {
+              "key": "C",
+              "text": "Ấn dạ dày"
+            },
+            {
+              "key": "D",
+              "text": "Ấn tá tràng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-129",
+          "label": "Câu 129",
+          "text": "Tĩnh mạch đi vào gan tên là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tĩnh mạch gan"
+            },
+            {
+              "key": "B",
+              "text": "Tĩnh mạch thân tạng"
+            },
+            {
+              "key": "C",
+              "text": "Tĩnh mạch cửa"
+            },
+            {
+              "key": "D",
+              "text": "Tĩnh mạch chủ dưới"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-130",
+          "label": "Câu 130",
+          "text": "Túi mật có hình?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quả táo"
+            },
+            {
+              "key": "B",
+              "text": "Quả lê"
+            },
+            {
+              "key": "C",
+              "text": "Quả quất"
+            },
+            {
+              "key": "D",
+              "text": "Hình trụ"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-131",
+          "label": "Câu 131",
+          "text": "Amylase xúc tác cho phản ứng nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Polysaccharide => Maltose & Disaccharide"
+            },
+            {
+              "key": "B",
+              "text": "Tinh bột => Glucose"
+            },
+            {
+              "key": "C",
+              "text": "Polysaccharide => Glucose"
+            },
+            {
+              "key": "D",
+              "text": "Tinh bột => Maltose và Glucose"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-132",
+          "label": "Câu 132",
+          "text": "Thành phần nào đem lại tính chất kháng khuẩn cho tuyến nước bọt?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lysozyme"
+            },
+            {
+              "key": "B",
+              "text": "Amylase"
+            },
+            {
+              "key": "C",
+              "text": "Coenzyme"
+            },
+            {
+              "key": "D",
+              "text": "Diastase"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-133",
+          "label": "Câu 133",
+          "text": "Dịch dạ dày không có enzyme nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Pepsin"
+            },
+            {
+              "key": "B",
+              "text": "Lipase"
+            },
+            {
+              "key": "C",
+              "text": "Gelatinase"
+            },
+            {
+              "key": "D",
+              "text": "Gastrine"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Gastrin là hormone kích thích tiết dịch vị, không phải enzyme.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-134",
+          "label": "Câu 134",
+          "text": "Men có trong dịch ruột?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lipase"
+            },
+            {
+              "key": "B",
+              "text": "Lactase"
+            },
+            {
+              "key": "C",
+              "text": "Trypsin"
+            },
+            {
+              "key": "D",
+              "text": "Gelatinase"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-135",
+          "label": "Câu 135",
+          "text": "Men nào không có trong dịch ruột?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Maltase"
+            },
+            {
+              "key": "B",
+              "text": "Saccarase"
+            },
+            {
+              "key": "C",
+              "text": "Lipase"
+            },
+            {
+              "key": "D",
+              "text": "Lactase"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Lipase tiêu hóa lipid chủ yếu có trong dịch tụy (và một phần nhỏ ở dịch vị).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-136",
+          "label": "Câu 136",
+          "text": "Men tiêu hóa protid trong dịch tụy không bao gồm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Trypsin"
+            },
+            {
+              "key": "B",
+              "text": "Carboxypolypeptidase"
+            },
+            {
+              "key": "C",
+              "text": "Chymotrypsin"
+            },
+            {
+              "key": "D",
+              "text": "Phospholipase"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Phospholipase là enzyme tiêu hóa lipid.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-137",
+          "label": "Câu 137",
+          "text": "Dịch tụy không có thành phần nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "NaHCO3"
+            },
+            {
+              "key": "B",
+              "text": "Amylase"
+            },
+            {
+              "key": "C",
+              "text": "H2O"
+            },
+            {
+              "key": "D",
+              "text": "Na2CO3"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-138",
+          "label": "Câu 138",
+          "text": "Sắc tố mật được tạo thành từ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Muối mật"
+            },
+            {
+              "key": "B",
+              "text": "Bilirubin"
+            },
+            {
+              "key": "C",
+              "text": "Biliverdin"
+            },
+            {
+              "key": "D",
+              "text": "Enterokinase"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-139",
+          "label": "Câu 139",
+          "text": "Dịch ruột có tính chất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dịch toan"
+            },
+            {
+              "key": "B",
+              "text": "Dịch kiềm"
+            },
+            {
+              "key": "C",
+              "text": "Dịch trung tính"
+            },
+            {
+              "key": "D",
+              "text": "Thay đổi theo sức khỏe"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-140",
+          "label": "Câu 140",
+          "text": "Chức năng không phải của ruột già?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nhu động"
+            },
+            {
+              "key": "B",
+              "text": "Cử động phân đoạn"
+            },
+            {
+              "key": "C",
+              "text": "Cử động liên tục"
+            },
+            {
+              "key": "D",
+              "text": "Tống phân"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-141",
+          "label": "Câu 141",
+          "text": "Vi khuẩn trong ruột già sản xuất ra loại vitamin nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A & K"
+            },
+            {
+              "key": "B",
+              "text": "B & K"
+            },
+            {
+              "key": "C",
+              "text": "C & K"
+            },
+            {
+              "key": "D",
+              "text": "A & C"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-142",
+          "label": "Câu 142",
+          "text": "Thận có hình gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hạt đậu"
+            },
+            {
+              "key": "B",
+              "text": "Hạt mè"
+            },
+            {
+              "key": "C",
+              "text": "Hạt tiêu"
+            },
+            {
+              "key": "D",
+              "text": "Hạt điều"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-143",
+          "label": "Câu 143",
+          "text": "Tương quan giữa 2 thận?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thận phải thấp hơn thận trái 2 cm"
+            },
+            {
+              "key": "B",
+              "text": "Thận phải cao hơn thận trái 2 cm"
+            },
+            {
+              "key": "C",
+              "text": "Thận phải thấp hơn thận trái 1 cm"
+            },
+            {
+              "key": "D",
+              "text": "Thận phải cao hơn thận trái 1 cm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-144",
+          "label": "Câu 144",
+          "text": "Kích thước của thận?",
+          "options": [
+            {
+              "key": "A",
+              "text": "3*6*12 cm"
+            },
+            {
+              "key": "B",
+              "text": "3*6*9 cm"
+            },
+            {
+              "key": "C",
+              "text": "3*5*12 cm"
+            },
+            {
+              "key": "D",
+              "text": "3*5*9 cm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-145",
+          "label": "Câu 145",
+          "text": "Phát biểu nào sau đây đúng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "2 cực trên của thận gần nhau hơn 2 cực dưới"
+            },
+            {
+              "key": "B",
+              "text": "2 cực trên của thận xa nhau hơn 2 cực dưới"
+            },
+            {
+              "key": "C",
+              "text": "2 cực trên và 2 cực dưới của thận nằm đều nhau"
+            },
+            {
+              "key": "D",
+              "text": "Không có phát biểu nào sai, tùy cơ địa mỗi người"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-146",
+          "label": "Câu 146",
+          "text": "Cấu trúc là nơi có động mạch thận, tĩnh mạch thận và niệu quản đi vào thận là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Rốn thận"
+            },
+            {
+              "key": "B",
+              "text": "Đài thận"
+            },
+            {
+              "key": "C",
+              "text": "Đáy thận"
+            },
+            {
+              "key": "D",
+              "text": "Bao thận"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-147",
+          "label": "Câu 147",
+          "text": "Tuyến thượng thận nằm ở?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cực trên thận"
+            },
+            {
+              "key": "B",
+              "text": "Cực dưới thận"
+            },
+            {
+              "key": "C",
+              "text": "Rốn thận"
+            },
+            {
+              "key": "D",
+              "text": "Bờ ngoài thận"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-148",
+          "label": "Câu 148",
+          "text": "Thận nằm ở vị trí?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sau phúc mạc"
+            },
+            {
+              "key": "B",
+              "text": "Trước phúc mạc"
+            },
+            {
+              "key": "C",
+              "text": "Trong phúc mạc"
+            },
+            {
+              "key": "D",
+              "text": "Không có đáp án đúng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-149",
+          "label": "Câu 149",
+          "text": "Phần nào của thận nối tiếp với đài thận nhỏ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bể thận"
+            },
+            {
+              "key": "B",
+              "text": "Vỏ thận"
+            },
+            {
+              "key": "C",
+              "text": "Tủy thận"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 cấu trúc trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-150",
+          "label": "Câu 150",
+          "text": "Đơn vị chức năng của thận tên là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Nephron"
+            },
+            {
+              "key": "B",
+              "text": "Nephrone"
+            },
+            {
+              "key": "C",
+              "text": "Nephone"
+            },
+            {
+              "key": "D",
+              "text": "Nơphron"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-151",
+          "label": "Câu 151",
+          "text": "Thận có khoảng bao nhiêu nephrone?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1 triệu"
+            },
+            {
+              "key": "B",
+              "text": "2 triệu"
+            },
+            {
+              "key": "C",
+              "text": "3 triệu"
+            },
+            {
+              "key": "D",
+              "text": "4 triệu"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Mỗi thận có khoảng 1 triệu nephron (hai thận khoảng 2 triệu).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-152",
+          "label": "Câu 152",
+          "text": "Cấu trúc nằm giữa ống lượn gần và ống lượn xa?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Quai Henle"
+            },
+            {
+              "key": "B",
+              "text": "Ống thu thập"
+            },
+            {
+              "key": "C",
+              "text": "Ống góp"
+            },
+            {
+              "key": "D",
+              "text": "Cầu thận"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-153",
+          "label": "Câu 153",
+          "text": "Niệu quản có kích thước?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dài 23-25cm, đường kính 3-5mm"
+            },
+            {
+              "key": "B",
+              "text": "Dài 25-28cm, đường kính 3-5mm"
+            },
+            {
+              "key": "C",
+              "text": "Dài 23-28cm, đường kính 4-6mm"
+            },
+            {
+              "key": "D",
+              "text": "Dài 25-28cm, đường kính 4-6mm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-154",
+          "label": "Câu 154",
+          "text": "Niệu quản có mấy điểm hẹp?",
+          "options": [
+            {
+              "key": "A",
+              "text": "5 điểm hẹp"
+            },
+            {
+              "key": "B",
+              "text": "2 điểm hẹp"
+            },
+            {
+              "key": "C",
+              "text": "3 điểm hẹp"
+            },
+            {
+              "key": "D",
+              "text": "4 điểm hẹp"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-155",
+          "label": "Câu 155",
+          "text": "Niệu quản bắt ngang qua động mạch chậu là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Điểm hẹp niệu quản trên"
+            },
+            {
+              "key": "B",
+              "text": "Điểm hẹp niệu quản giữa"
+            },
+            {
+              "key": "C",
+              "text": "Điểm hẹp niệu quản dưới"
+            },
+            {
+              "key": "D",
+              "text": "Điểm hẹp niệu quản trên cùng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-156",
+          "label": "Câu 156",
+          "text": "Niệu quản đoạn bụng dài 10-12cm, đoạn chậu hông dài bao nhiêu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "12-14 cm"
+            },
+            {
+              "key": "B",
+              "text": "13-15 cm"
+            },
+            {
+              "key": "C",
+              "text": "14-16 cm"
+            },
+            {
+              "key": "D",
+              "text": "15-17 cm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-157",
+          "label": "Câu 157",
+          "text": "Bàng quang có hình dạng nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tam diện"
+            },
+            {
+              "key": "B",
+              "text": "Tứ diện"
+            },
+            {
+              "key": "C",
+              "text": "Tứ giác"
+            },
+            {
+              "key": "D",
+              "text": "Tam giác"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-158",
+          "label": "Câu 158",
+          "text": "Vòm bàng quang xuất hiện khi bàng quang đầy, phần sờ thấy ở trên khớp mu tạo thành từ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mặt trên bàng quang"
+            },
+            {
+              "key": "B",
+              "text": "Mặt dưới bên bàng quang"
+            },
+            {
+              "key": "C",
+              "text": "Mặt sau bàng quang"
+            },
+            {
+              "key": "D",
+              "text": "Đáy bàng quang"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-159",
+          "label": "Câu 159",
+          "text": "Đoạn niệu đạo nào mà nam giới không có?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Niệu đạo tiền liệt"
+            },
+            {
+              "key": "B",
+              "text": "Niệu đạo xốp"
+            },
+            {
+              "key": "C",
+              "text": "Niệu đạo màng"
+            },
+            {
+              "key": "D",
+              "text": "Niệu đạo chậu hông"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-160",
+          "label": "Câu 160",
+          "text": "Đoạn niệu đạo nào mà nữ giới không có?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Niệu đạo chậu hông"
+            },
+            {
+              "key": "B",
+              "text": "Niệu đạo đáy chậu"
+            },
+            {
+              "key": "C",
+              "text": "Niệu đạo màng"
+            },
+            {
+              "key": "D",
+              "text": "Nữ giới có cả 3 đoạn"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-161",
+          "label": "Câu 161",
+          "text": "Niệu đạo nữ có chiều dài khoảng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "2-3 cm"
+            },
+            {
+              "key": "B",
+              "text": "3-4 cm"
+            },
+            {
+              "key": "C",
+              "text": "4-5 cm"
+            },
+            {
+              "key": "D",
+              "text": "6 cm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-162",
+          "label": "Câu 162",
+          "text": "Niệu đạo màng có chiều dài?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1,0 cm"
+            },
+            {
+              "key": "B",
+              "text": "1,5 cm"
+            },
+            {
+              "key": "C",
+              "text": "2,0 cm"
+            },
+            {
+              "key": "D",
+              "text": "2,5 cm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-163",
+          "label": "Câu 163",
+          "text": "Đoạn niệu đạo nào dài nhất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Niệu đạo tiền liệt"
+            },
+            {
+              "key": "B",
+              "text": "Niệu đạo màng"
+            },
+            {
+              "key": "C",
+              "text": "Niệu đạo xốp"
+            },
+            {
+              "key": "D",
+              "text": "Niệu đạo dương vật"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-164",
+          "label": "Câu 164",
+          "text": "Ở người bình thường, mỗi ngày thận lọc được bao nhiêu lít nước tiểu đầu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "170-180 L"
+            },
+            {
+              "key": "B",
+              "text": "150-160 L"
+            },
+            {
+              "key": "C",
+              "text": "160-170 L"
+            },
+            {
+              "key": "D",
+              "text": "180-190 L"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-165",
+          "label": "Câu 165",
+          "text": "Quá trình lọc ở cầu thận theo cơ chế?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khuếch tán"
+            },
+            {
+              "key": "B",
+              "text": "Vận chuyển tích cực"
+            },
+            {
+              "key": "C",
+              "text": "Ẩm bào - thực bào"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 cơ chế trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Lọc qua màng lọc cầu thận dựa trên chênh lệch áp suất (áp suất lọc) và khuếch tán thụ động các chất hòa tan nhỏ.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-166",
+          "label": "Câu 166",
+          "text": "Ống lượn gần hấp thu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "50% lượng nước"
+            },
+            {
+              "key": "B",
+              "text": "55% lượng nước"
+            },
+            {
+              "key": "C",
+              "text": "60% lượng nước"
+            },
+            {
+              "key": "D",
+              "text": "65% lượng nước"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-167",
+          "label": "Câu 167",
+          "text": "Quai Henle có chức năng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hấp thu Na, hấp thu nước"
+            },
+            {
+              "key": "B",
+              "text": "Hấp thu K, hấp thu nước"
+            },
+            {
+              "key": "C",
+              "text": "Hấp thu Ca, hấp thu nước"
+            },
+            {
+              "key": "D",
+              "text": "Đào thải 15% lượng nước"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-168",
+          "label": "Câu 168",
+          "text": "Ống lượn xa bài tiết?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ion Natri"
+            },
+            {
+              "key": "B",
+              "text": "Ion Kali"
+            },
+            {
+              "key": "C",
+              "text": "H2O"
+            },
+            {
+              "key": "D",
+              "text": "Ống lượn xa hấp thu cả 3 chất trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-169",
+          "label": "Câu 169",
+          "text": "Chất có nguồn gốc từ thận, có tác dụng kích thích tủy xương sinh hồng cầu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Renin"
+            },
+            {
+              "key": "B",
+              "text": "Erythropoietin"
+            },
+            {
+              "key": "C",
+              "text": "Hydroxycalciferol"
+            },
+            {
+              "key": "D",
+              "text": "Angiotensin"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-170",
+          "label": "Câu 170",
+          "text": "Ống lượn gần không tái hấp thu chất nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Glucose"
+            },
+            {
+              "key": "B",
+              "text": "Bicarbonat"
+            },
+            {
+              "key": "C",
+              "text": "Acid amin"
+            },
+            {
+              "key": "D",
+              "text": "Creatinine"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-171",
+          "label": "Câu 171",
+          "text": "Hệ thống mao mạch tiểu cầu thận tên là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tiểu thể Bowman"
+            },
+            {
+              "key": "B",
+              "text": "Tiểu thể Malpigi"
+            },
+            {
+              "key": "C",
+              "text": "Tiểu thể Renin"
+            },
+            {
+              "key": "D",
+              "text": "Tiểu thể Nephron"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-172",
+          "label": "Câu 172",
+          "text": "Cấu trúc bao bọc bên ngoài 2 tinh hoàn ở nam giới?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bìu"
+            },
+            {
+              "key": "B",
+              "text": "Dương vật"
+            },
+            {
+              "key": "C",
+              "text": "Tiền liệt tuyến"
+            },
+            {
+              "key": "D",
+              "text": "Mào tinh"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-173",
+          "label": "Câu 173",
+          "text": "Ống nối túi tinh với niệu đạo tiền liệt?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ống dẫn tinh"
+            },
+            {
+              "key": "B",
+              "text": "Ống phóng tinh"
+            },
+            {
+              "key": "C",
+              "text": "Mào tinh"
+            },
+            {
+              "key": "D",
+              "text": "Niệu đạo màng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-174",
+          "label": "Câu 174",
+          "text": "Chức năng nào không phải là chức năng của túi tinh?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dự trữ tinh dịch"
+            },
+            {
+              "key": "B",
+              "text": "Tạo tinh tương"
+            },
+            {
+              "key": "C",
+              "text": "Tạo testosterol"
+            },
+            {
+              "key": "D",
+              "text": "Không có đáp án"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Testosteron do tế bào kẽ (Leydig) ở tinh hoàn tiết ra.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-175",
+          "label": "Câu 175",
+          "text": "Điền vào chỗ trống: “Tinh hoàn trái nằm ____ tinh hoàn phải”?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cao"
+            },
+            {
+              "key": "B",
+              "text": "Thấp"
+            },
+            {
+              "key": "C",
+              "text": "Dưới"
+            },
+            {
+              "key": "D",
+              "text": "Ngang bằng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-176",
+          "label": "Câu 176",
+          "text": "Nhiệt độ tinh hoàn so với nhiệt độ cơ thể?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thấp hơn 1-2°C"
+            },
+            {
+              "key": "B",
+              "text": "Ấm hơn 1-2°C"
+            },
+            {
+              "key": "C",
+              "text": "Thấp hơn 2-3°C"
+            },
+            {
+              "key": "D",
+              "text": "Ấm hơn 2-3°C"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-177",
+          "label": "Câu 177",
+          "text": "Cấu trúc bao bọc ống dẫn tinh, động mạch tinh hoàn, đám rối tĩnh mạch, động mạch ống dẫn tinh?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thừng tinh"
+            },
+            {
+              "key": "B",
+              "text": "Mào tinh"
+            },
+            {
+              "key": "C",
+              "text": "Bìu"
+            },
+            {
+              "key": "D",
+              "text": "Dây dẫn tinh"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-178",
+          "label": "Câu 178",
+          "text": "Nam giới có mấy tuyến tiền liệt?",
+          "options": [
+            {
+              "key": "A",
+              "text": "0"
+            },
+            {
+              "key": "B",
+              "text": "1"
+            },
+            {
+              "key": "C",
+              "text": "2"
+            },
+            {
+              "key": "D",
+              "text": "3"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-179",
+          "label": "Câu 179",
+          "text": "Tuyến tiền liệt sản xuất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "15% tinh dịch"
+            },
+            {
+              "key": "B",
+              "text": "25% tinh dịch"
+            },
+            {
+              "key": "C",
+              "text": "35% tinh dịch"
+            },
+            {
+              "key": "D",
+              "text": "45% tinh dịch"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-180",
+          "label": "Câu 180",
+          "text": "Thân dương vật có hình?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hình trụ"
+            },
+            {
+              "key": "B",
+              "text": "Hình trứng"
+            },
+            {
+              "key": "C",
+              "text": "Hình dưa"
+            },
+            {
+              "key": "D",
+              "text": "Hình chuối"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-181",
+          "label": "Câu 181",
+          "text": "Cấu trúc không thuộc về âm hộ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gò mu"
+            },
+            {
+              "key": "B",
+              "text": "Môi lớn"
+            },
+            {
+              "key": "C",
+              "text": "Môi bé"
+            },
+            {
+              "key": "D",
+              "text": "Âm vật Ghi chú: Theo phân loại giải phẫu cơ quan sinh dục ngoài nữ (âm hộ gồm gò mu, môi lớn, môi bé, tiền đình âm đạo, âm vật...; nếu đề coi âm vật tách riêng hoặc thuộc âm hộ, hãy đối chiếu slide bài giảng)."
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-182",
+          "label": "Câu 182",
+          "text": "Kích thước vú quyết định bởi?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Da"
+            },
+            {
+              "key": "B",
+              "text": "Mỡ"
+            },
+            {
+              "key": "C",
+              "text": "Các tuyến sữa"
+            },
+            {
+              "key": "D",
+              "text": "Nồng độ estrogen"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-183",
+          "label": "Câu 183",
+          "text": "Trứng đã thụ tinh sẽ làm tổ ở vị trí nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Âm đạo"
+            },
+            {
+              "key": "B",
+              "text": "Tử cung"
+            },
+            {
+              "key": "C",
+              "text": "Buồng trứng"
+            },
+            {
+              "key": "D",
+              "text": "Vòi trứng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-184",
+          "label": "Câu 184",
+          "text": "Loại nào không phải estrogen ở người?",
+          "options": [
+            {
+              "key": "A",
+              "text": "17 ß estradiol"
+            },
+            {
+              "key": "B",
+              "text": "estron"
+            },
+            {
+              "key": "C",
+              "text": "estriol"
+            },
+            {
+              "key": "D",
+              "text": "estradol"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Viết sai chính tả 'estradol' (đúng là estradiol).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-185",
+          "label": "Câu 185",
+          "text": "Ống dẫn tinh dài khoảng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "10cm"
+            },
+            {
+              "key": "B",
+              "text": "20cm"
+            },
+            {
+              "key": "C",
+              "text": "30cm"
+            },
+            {
+              "key": "D",
+              "text": "40cm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Ống dẫn tinh dài khoảng 30-40 cm.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-186",
+          "label": "Câu 186",
+          "text": "Túi tinh sản xuất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Khoảng 60% tinh dịch"
+            },
+            {
+              "key": "B",
+              "text": "Khoảng 50% tinh dịch"
+            },
+            {
+              "key": "C",
+              "text": "Khoảng 40% tinh dịch"
+            },
+            {
+              "key": "D",
+              "text": "Khoảng 30% tinh dịch"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-187",
+          "label": "Câu 187",
+          "text": "Hormone nào có nguồn gốc từ buồng trứng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "FSH"
+            },
+            {
+              "key": "B",
+              "text": "Prolactin"
+            },
+            {
+              "key": "C",
+              "text": "Relaxin"
+            },
+            {
+              "key": "D",
+              "text": "LH"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-188",
+          "label": "Câu 188",
+          "text": "Cấu tạo tinh hoàn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "80% ống sinh tinh : 20% mô liên kết"
+            },
+            {
+              "key": "B",
+              "text": "75% ống sinh tinh : 25% mô liên kết"
+            },
+            {
+              "key": "C",
+              "text": "85% ống sinh tinh : 15% mô liên kết"
+            },
+            {
+              "key": "D",
+              "text": "90% ống sinh tinh : 10% mô liên kết"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-189",
+          "label": "Câu 189",
+          "text": "Tế bào kẽ tiết ra những hormon nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Testosteron"
+            },
+            {
+              "key": "B",
+              "text": "Estrogen"
+            },
+            {
+              "key": "C",
+              "text": "Progesterone"
+            },
+            {
+              "key": "D",
+              "text": "Relaxin"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-190",
+          "label": "Câu 190",
+          "text": "Cấu trúc nào [mào] tinh có hình?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chữ C"
+            },
+            {
+              "key": "B",
+              "text": "Chữ I"
+            },
+            {
+              "key": "C",
+              "text": "Chữ U"
+            },
+            {
+              "key": "D",
+              "text": "Chữ Z Ghi chú: Đề gốc thiếu từ 'mào' ('Cấu trúc nào tinh có hình?'). Mào tinh có hình chữ C ôm lấy mặt sau-trên tinh hoàn."
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-191",
+          "label": "Câu 191",
+          "text": "Hiện tượng cương dương do bộ phận nào gây nên?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vật hang"
+            },
+            {
+              "key": "B",
+              "text": "Vật xốp"
+            },
+            {
+              "key": "C",
+              "text": "Quy đầu"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 bộ phận trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-192",
+          "label": "Câu 192",
+          "text": "Kích thước tiền liệt tuyến ở người trưởng thành khoảng 4*3*2.5cm, nặng khoảng bao nhiêu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "10-15gr"
+            },
+            {
+              "key": "B",
+              "text": "15-20gr"
+            },
+            {
+              "key": "C",
+              "text": "20-25gr"
+            },
+            {
+              "key": "D",
+              "text": "25-30gr"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-193",
+          "label": "Câu 193",
+          "text": "Ở nam giới, FSH tác dụng lên?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tinh hoàn"
+            },
+            {
+              "key": "B",
+              "text": "Mào tinh"
+            },
+            {
+              "key": "C",
+              "text": "Ống sinh tinh"
+            },
+            {
+              "key": "D",
+              "text": "FSH chỉ có tác dụng ở nữ giới"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-194",
+          "label": "Câu 194",
+          "text": "Ty thể nằm ở vùng nào của tinh trùng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Phần đầu"
+            },
+            {
+              "key": "B",
+              "text": "Phần giữa (thân)"
+            },
+            {
+              "key": "C",
+              "text": "Phần cuối (đuôi)"
+            },
+            {
+              "key": "D",
+              "text": "Tinh trùng không có ty thể"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-195",
+          "label": "Câu 195",
+          "text": "Bình thường có trung bình bao nhiêu tinh trùng trong 1 ml tinh dịch?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1 triệu"
+            },
+            {
+              "key": "B",
+              "text": "10 triệu"
+            },
+            {
+              "key": "C",
+              "text": "100 triệu"
+            },
+            {
+              "key": "D",
+              "text": ">2 tỷ"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-196",
+          "label": "Câu 196",
+          "text": "Dương vật cấu trúc từ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "2 vật hang, 1 vật xốp"
+            },
+            {
+              "key": "B",
+              "text": "2 vật hang, 2 vật xốp"
+            },
+            {
+              "key": "C",
+              "text": "1 vật hang, 2 vật xốp"
+            },
+            {
+              "key": "D",
+              "text": "1 vật hang, 1 vật xốp"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-197",
+          "label": "Câu 197",
+          "text": "Quá trình phóng noãn xảy ra vào ngày bao nhiêu của chu kỳ kinh nguyệt?",
+          "options": [
+            {
+              "key": "A",
+              "text": "4"
+            },
+            {
+              "key": "B",
+              "text": "14"
+            },
+            {
+              "key": "C",
+              "text": "7"
+            },
+            {
+              "key": "D",
+              "text": "17"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-198",
+          "label": "Câu 198",
+          "text": "Hành kinh bắt đầu vào ngày bao nhiêu của chu kỳ kinh nguyệt?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1"
+            },
+            {
+              "key": "B",
+              "text": "5"
+            },
+            {
+              "key": "C",
+              "text": "11"
+            },
+            {
+              "key": "D",
+              "text": "15"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-199",
+          "label": "Câu 199",
+          "text": "Vị trí tinh trùng gặp trứng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1/3 ngoài vòi trứng"
+            },
+            {
+              "key": "B",
+              "text": "1/3 trong vòi trứng"
+            },
+            {
+              "key": "C",
+              "text": "1/2 giữa vòi trứng"
+            },
+            {
+              "key": "D",
+              "text": "Trong buồng tử cung"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-200",
+          "label": "Câu 200",
+          "text": "Sau khi thụ tinh, noãn phân chia với tốc độ trung bình?",
+          "options": [
+            {
+              "key": "A",
+              "text": "10h / lần phân chia"
+            },
+            {
+              "key": "B",
+              "text": "8h / lần phân chia"
+            },
+            {
+              "key": "C",
+              "text": "12h / lần phân chia"
+            },
+            {
+              "key": "D",
+              "text": "6h / lần phân chia"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-201",
+          "label": "Câu 201",
+          "text": "Buồng trứng có hình hạt đậu, kích thước?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1*2*3 cm"
+            },
+            {
+              "key": "B",
+              "text": "2*2*3 cm"
+            },
+            {
+              "key": "C",
+              "text": "2*2*2 cm"
+            },
+            {
+              "key": "D",
+              "text": "1*3*3 cm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-202",
+          "label": "Câu 202",
+          "text": "[Vùng dưới đồi] Tên hormon giải phóng và ức chế GH?",
+          "options": [
+            {
+              "key": "A",
+              "text": "GHRH & GHIH"
+            },
+            {
+              "key": "B",
+              "text": "GHRF & GHIH"
+            },
+            {
+              "key": "C",
+              "text": "GHSH & GHIF"
+            },
+            {
+              "key": "D",
+              "text": "GHSH & GHIH"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-203",
+          "label": "Câu 203",
+          "text": "[Vùng dưới đồi] Tên hormone giải phóng ACTH?",
+          "options": [
+            {
+              "key": "A",
+              "text": "CRH"
+            },
+            {
+              "key": "B",
+              "text": "CTH"
+            },
+            {
+              "key": "C",
+              "text": "CPH"
+            },
+            {
+              "key": "D",
+              "text": "CIH"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-204",
+          "label": "Câu 204",
+          "text": "[Vùng dưới đồi] Tên hormone giải phóng FSH và LH?",
+          "options": [
+            {
+              "key": "A",
+              "text": "GnRH"
+            },
+            {
+              "key": "B",
+              "text": "GhRH"
+            },
+            {
+              "key": "C",
+              "text": "GRH"
+            },
+            {
+              "key": "D",
+              "text": "CRH"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-205",
+          "label": "Câu 205",
+          "text": "[Thùy trước tuyến yên] TSH có chức năng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kích thích tuyến giáp"
+            },
+            {
+              "key": "B",
+              "text": "Kích thích vỏ thượng thận"
+            },
+            {
+              "key": "C",
+              "text": "Kích thích nang trứng"
+            },
+            {
+              "key": "D",
+              "text": "Kích thích hoàng thể"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-206",
+          "label": "Câu 206",
+          "text": "[Thùy sau tuyến yên] dự trữ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "ADH"
+            },
+            {
+              "key": "B",
+              "text": "PIH"
+            },
+            {
+              "key": "C",
+              "text": "PRL"
+            },
+            {
+              "key": "D",
+              "text": "ACTH"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-207",
+          "label": "Câu 207",
+          "text": "[Thùy trước tuyến yên] Hormone kích thích nang trứng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "FSH"
+            },
+            {
+              "key": "B",
+              "text": "LH"
+            },
+            {
+              "key": "C",
+              "text": "PRL"
+            },
+            {
+              "key": "D",
+              "text": "Hormone này không do tuyến yên tiết"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-208",
+          "label": "Câu 208",
+          "text": "[Tuyến giáp] Hormone chiếm tỉ lệ cao nhất do tuyến giáp sản xuất?",
+          "options": [
+            {
+              "key": "A",
+              "text": "T3"
+            },
+            {
+              "key": "B",
+              "text": "T4"
+            },
+            {
+              "key": "C",
+              "text": "Calcitonin"
+            },
+            {
+              "key": "D",
+              "text": "Tùy nhu cầu hormone của cá thể"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-209",
+          "label": "Câu 209",
+          "text": "[Tuyến giáp] Hormone Calcitonin có tác dụng gì?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hạ Calci huyết"
+            },
+            {
+              "key": "B",
+              "text": "Tăng Calci huyết"
+            },
+            {
+              "key": "C",
+              "text": "Tăng hủy xương"
+            },
+            {
+              "key": "D",
+              "text": "Tăng xây dựng cơ"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-210",
+          "label": "Câu 210",
+          "text": "[Tuyến cận giáp] tiết ra hormone nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "PTH"
+            },
+            {
+              "key": "B",
+              "text": "PIH"
+            },
+            {
+              "key": "C",
+              "text": "PRH"
+            },
+            {
+              "key": "D",
+              "text": "PPH"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-211",
+          "label": "Câu 211",
+          "text": "[Tuyến thượng thận] Hormone nào do vỏ thượng thận tiết?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Adrenalin"
+            },
+            {
+              "key": "B",
+              "text": "Acetylcholine"
+            },
+            {
+              "key": "C",
+              "text": "Aldosterone"
+            },
+            {
+              "key": "D",
+              "text": "Cortisol"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Cả Aldosterone (lớp cầu) và Cortisol (lớp bó) đều do vỏ thượng thận tiết; đề gốc thường nhắm tới Aldosterone hoặc C (Aldosterone).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-212",
+          "label": "Câu 212",
+          "text": "[Tuyến thượng thận] Hormon Aldosteron có tác dụng nào ở ống góp?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tăng tái hấp thu Na+, tăng bài tiết K+"
+            },
+            {
+              "key": "B",
+              "text": "Tăng tái hấp thu K+, tăng bài tiết Na+"
+            },
+            {
+              "key": "C",
+              "text": "Tăng tái hấp thu K+, tăng tái hấp thu Na+"
+            },
+            {
+              "key": "D",
+              "text": "Tăng bài tiết Na+, tăng bài tiết K+"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-213",
+          "label": "Câu 213",
+          "text": "[Tuyến thượng thận] Cortisol không có tác dụng nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tăng đường huyết"
+            },
+            {
+              "key": "B",
+              "text": "Chống stress"
+            },
+            {
+              "key": "C",
+              "text": "Giảm hồng cầu"
+            },
+            {
+              "key": "D",
+              "text": "Chống viêm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-214",
+          "label": "Câu 214",
+          "text": "[Tuyến tụy] Phần nào của tuyến tụy đảm nhận chức năng nội tiết?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vỏ tụy"
+            },
+            {
+              "key": "B",
+              "text": "Đảo tụy"
+            },
+            {
+              "key": "C",
+              "text": "Tủy tụy"
+            },
+            {
+              "key": "D",
+              "text": "Mô acini"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-215",
+          "label": "Câu 215",
+          "text": "[Tuyến tụy] Loại tế bào nào của đảo Langerhans tiết ra somatostatin?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tế bào alpha"
+            },
+            {
+              "key": "B",
+              "text": "Tế bào beta"
+            },
+            {
+              "key": "C",
+              "text": "Tế bào delta"
+            },
+            {
+              "key": "D",
+              "text": "Tế bào gamma"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-216",
+          "label": "Câu 216",
+          "text": "[Tuyến tụy] Chức năng nào sau đây là của hormone insulin?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tăng tổng hợp acid béo"
+            },
+            {
+              "key": "B",
+              "text": "Tăng tổng hợp đường"
+            },
+            {
+              "key": "C",
+              "text": "Tăng sinh niêm mạc"
+            },
+            {
+              "key": "D",
+              "text": "Không có chức năng nào"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Insulin hạ đường huyết, tăng tổng hợp glycogen, lipid (acid béo) và protein.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-217",
+          "label": "Câu 217",
+          "text": "Hormone có tác dụng kích thích co thắt tuyến tiền liệt và ống dẫn tinh trong kích thích tình dục?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Oxytocin"
+            },
+            {
+              "key": "B",
+              "text": "Androgen"
+            },
+            {
+              "key": "C",
+              "text": "Antidiuretic hormone"
+            },
+            {
+              "key": "D",
+              "text": "Adrenocorticotropic"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-218",
+          "label": "Câu 218",
+          "text": "Hormone nào gây ra cảm giác khát, giảm sự bài niệu?",
+          "options": [
+            {
+              "key": "A",
+              "text": "ADH"
+            },
+            {
+              "key": "B",
+              "text": "Renin"
+            },
+            {
+              "key": "C",
+              "text": "Angiotensin"
+            },
+            {
+              "key": "D",
+              "text": "Không có hormone nào, khát là cảm giác từ hệ thần kinh"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-219",
+          "label": "Câu 219",
+          "text": "Bệnh “người khổng lồ” là do rối loạn hoạt động tuyến nội tiết nào?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vùng dưới đồi"
+            },
+            {
+              "key": "B",
+              "text": "Tuyến yên"
+            },
+            {
+              "key": "C",
+              "text": "Tuyến giáp"
+            },
+            {
+              "key": "D",
+              "text": "Tuyến thượng thận"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-220",
+          "label": "Câu 220",
+          "text": "“T3 và T4 tăng, bướu ở cổ” là đặc điểm trong bệnh lý nào sau đây?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bệnh Basedow"
+            },
+            {
+              "key": "B",
+              "text": "Bướu giáp đơn thuần"
+            },
+            {
+              "key": "C",
+              "text": "Bướu cổ do thiếu Iod"
+            },
+            {
+              "key": "D",
+              "text": "Bệnh đần độn bẩm sinh"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-221",
+          "label": "Câu 221",
+          "text": "Bệnh lý “nhược năng tuyến cận giáp” gây ra hội chứng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "HC hạ calci huyết"
+            },
+            {
+              "key": "B",
+              "text": "HC tăng calci huyết"
+            },
+            {
+              "key": "C",
+              "text": "HC loãng xương"
+            },
+            {
+              "key": "D",
+              "text": "HC bướu giáp"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-222",
+          "label": "Câu 222",
+          "text": "Người trưởng thành có khoảng bao nhiêu xương?",
+          "options": [
+            {
+              "key": "A",
+              "text": "202"
+            },
+            {
+              "key": "B",
+              "text": "206"
+            },
+            {
+              "key": "C",
+              "text": "210"
+            },
+            {
+              "key": "D",
+              "text": "214"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-223",
+          "label": "Câu 223",
+          "text": "Trẻ em có khoảng bao nhiêu xương?",
+          "options": [
+            {
+              "key": "A",
+              "text": "225"
+            },
+            {
+              "key": "B",
+              "text": "250"
+            },
+            {
+              "key": "C",
+              "text": "275"
+            },
+            {
+              "key": "D",
+              "text": "300"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-224",
+          "label": "Câu 224",
+          "text": "Khối xương sọ có bao nhiêu xương?",
+          "options": [
+            {
+              "key": "A",
+              "text": "6"
+            },
+            {
+              "key": "B",
+              "text": "7"
+            },
+            {
+              "key": "C",
+              "text": "8"
+            },
+            {
+              "key": "D",
+              "text": "9"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-225",
+          "label": "Câu 225",
+          "text": "Nếu có 5 đốt xương cụt thì có bao nhiêu đốt sống?",
+          "options": [
+            {
+              "key": "A",
+              "text": "33"
+            },
+            {
+              "key": "B",
+              "text": "34"
+            },
+            {
+              "key": "C",
+              "text": "35"
+            },
+            {
+              "key": "D",
+              "text": "36"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Thông thường cột sống có 33 đốt sống (7 cổ + 12 ngực + 5 thắt lưng + 5 cùng + 4 cụt); nếu có 5 đốt xương cụt thì tổng là 34 đốt sống.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-226",
+          "label": "Câu 226",
+          "text": "Có bao nhiêu xương sườn nối với xương ức qua sụn sườn?",
+          "options": [
+            {
+              "key": "A",
+              "text": "10"
+            },
+            {
+              "key": "B",
+              "text": "14"
+            },
+            {
+              "key": "C",
+              "text": "16"
+            },
+            {
+              "key": "D",
+              "text": "20"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "7 đôi xương sườn thật nối trực tiếp với xương ức qua sụn sườn (tổng cộng 14 xương sườn).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-227",
+          "label": "Câu 227",
+          "text": "8 xương cổ tay không bao gồm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Xương thuyền"
+            },
+            {
+              "key": "B",
+              "text": "Xương đậu"
+            },
+            {
+              "key": "C",
+              "text": "Xương thác"
+            },
+            {
+              "key": "D",
+              "text": "Xương thê"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "8 xương cổ tay gồm thuyền, nguyệt, tháp, đậu, thang, thê, cả, móc (không có xương thác).",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-228",
+          "label": "Câu 228",
+          "text": "Các xương cổ chân không bao gồm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Xương ghe"
+            },
+            {
+              "key": "B",
+              "text": "Xương hộp"
+            },
+            {
+              "key": "C",
+              "text": "Xương châm"
+            },
+            {
+              "key": "D",
+              "text": "Xương gót"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-229",
+          "label": "Câu 229",
+          "text": "Có bao nhiêu xương đốt ngón tay?",
+          "options": [
+            {
+              "key": "A",
+              "text": "10"
+            },
+            {
+              "key": "B",
+              "text": "20"
+            },
+            {
+              "key": "C",
+              "text": "14"
+            },
+            {
+              "key": "D",
+              "text": "28"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Mỗi bàn tay có 14 đốt ngón tay (ngón cái 2 đốt, 4 ngón còn lại mỗi ngón 3 đốt); hai tay có 28 đốt.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-230",
+          "label": "Câu 230",
+          "text": "Tủy đỏ có trong?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Xương dẹt"
+            },
+            {
+              "key": "B",
+              "text": "Xương dài"
+            },
+            {
+              "key": "C",
+              "text": "Xương ngắn"
+            },
+            {
+              "key": "D",
+              "text": "Xương bất định hình"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-231",
+          "label": "Câu 231",
+          "text": "Hai đặc tính cơ bản của xương là mềm dẻo và bền chắc. Sự bền chắc đến từ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tạo cốt bào"
+            },
+            {
+              "key": "B",
+              "text": "Hủy cốt bào"
+            },
+            {
+              "key": "C",
+              "text": "Cốt giao"
+            },
+            {
+              "key": "D",
+              "text": "Muối canxi"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-232",
+          "label": "Câu 232",
+          "text": "Hai đặc tính cơ bản của xương là mềm dẻo và bền chắc. Sự mềm dẻo đến từ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tạo cốt bào"
+            },
+            {
+              "key": "B",
+              "text": "Hủy cốt bào"
+            },
+            {
+              "key": "C",
+              "text": "Cốt giao"
+            },
+            {
+              "key": "D",
+              "text": "Muối canxi"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-233",
+          "label": "Câu 233",
+          "text": "Cốt giao có cấu tạo từ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chất vô cơ"
+            },
+            {
+              "key": "B",
+              "text": "Chất hữu cơ"
+            },
+            {
+              "key": "C",
+              "text": "Cả chất vô cơ và chất hữu cơ"
+            },
+            {
+              "key": "D",
+              "text": "Cốt giao không có thành phần cố định"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-234",
+          "label": "Câu 234",
+          "text": "Cơ bám xương được gọi là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cơ tim"
+            },
+            {
+              "key": "B",
+              "text": "Cơ vân"
+            },
+            {
+              "key": "C",
+              "text": "Cơ trơn"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 loại trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-235",
+          "label": "Câu 235",
+          "text": "Loại tế bào cơ có nhân đơn, nằm ở trung tâm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cơ tim"
+            },
+            {
+              "key": "B",
+              "text": "Cơ vân"
+            },
+            {
+              "key": "C",
+              "text": "Cơ trơn"
+            },
+            {
+              "key": "D",
+              "text": "Cả 3 loại trên"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-236",
+          "label": "Câu 236",
+          "text": "Chiều dài 1 tế bào cơ vân xương vào khoảng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "100 μm - 500 μm"
+            },
+            {
+              "key": "B",
+              "text": "15 μm - 200μm"
+            },
+            {
+              "key": "C",
+              "text": "1mm - 4cm"
+            },
+            {
+              "key": "D",
+              "text": "500 μm - 4mm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-237",
+          "label": "Câu 237",
+          "text": "Dưới yên ngựa xương bướm là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cánh lớn xương bướm"
+            },
+            {
+              "key": "B",
+              "text": "Cánh nhỏ xương bướm"
+            },
+            {
+              "key": "C",
+              "text": "Xoang bướm"
+            },
+            {
+              "key": "D",
+              "text": "Không miệng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-238",
+          "label": "Câu 238",
+          "text": "Xương nào lớn nhất trong 4 xương?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Xương trụ"
+            },
+            {
+              "key": "B",
+              "text": "Xương chày"
+            },
+            {
+              "key": "C",
+              "text": "Xương móng"
+            },
+            {
+              "key": "D",
+              "text": "Xương mác"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-239",
+          "label": "Câu 239",
+          "text": "Cột sống có hình?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chữ S"
+            },
+            {
+              "key": "B",
+              "text": "Chữ S ngược"
+            },
+            {
+              "key": "C",
+              "text": "2 chữ S"
+            },
+            {
+              "key": "D",
+              "text": "Thẳng"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-240",
+          "label": "Câu 240",
+          "text": "Vị trí tiếp xúc trực tiếp của 2 xương chậu gọi là?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Diện khớp chậu cùng"
+            },
+            {
+              "key": "B",
+              "text": "Diện khớp mu"
+            },
+            {
+              "key": "C",
+              "text": "Khớp mu"
+            },
+            {
+              "key": "D",
+              "text": "Không tồn tại"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-241",
+          "label": "Câu 241",
+          "text": "Xương trục không bao gồm?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Xương trán"
+            },
+            {
+              "key": "B",
+              "text": "Xương cùng"
+            },
+            {
+              "key": "C",
+              "text": "Xương sườn"
+            },
+            {
+              "key": "D",
+              "text": "Xương vai"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "Xương vai thuộc hệ xương chi trên (xương phụ), không thuộc xương trục.",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-242",
+          "label": "Câu 242",
+          "text": "Vỏ tiểu não cấu tạo từ?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chất trắng"
+            },
+            {
+              "key": "B",
+              "text": "Chất xám"
+            },
+            {
+              "key": "C",
+              "text": "Nhân xám"
+            },
+            {
+              "key": "D",
+              "text": "Thùy nhung"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-243",
+          "label": "Câu 243",
+          "text": "Vùng tủy cổ có mấy đôi dây thần kinh?",
+          "options": [
+            {
+              "key": "A",
+              "text": "6"
+            },
+            {
+              "key": "B",
+              "text": "7"
+            },
+            {
+              "key": "C",
+              "text": "8"
+            },
+            {
+              "key": "D",
+              "text": "9"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-244",
+          "label": "Câu 244",
+          "text": "Bên dưới phình thắt lưng của tủy sống là cấu trúc?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Đám rối cánh tay"
+            },
+            {
+              "key": "B",
+              "text": "Đám rối đuôi ngựa"
+            },
+            {
+              "key": "C",
+              "text": "Đám rối bắp chân"
+            },
+            {
+              "key": "D",
+              "text": "Không còn cấu trúc nào"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-245",
+          "label": "Câu 245",
+          "text": "Rễ thần kinh tủy nào có hạch?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Rễ trước"
+            },
+            {
+              "key": "B",
+              "text": "Rễ bên"
+            },
+            {
+              "key": "C",
+              "text": "Rễ sau"
+            },
+            {
+              "key": "D",
+              "text": "Rễ trước và rễ sau"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-246",
+          "label": "Câu 246",
+          "text": "Dây thần kinh số XII điều khiển?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cử động co đồng tử, mở mí mắt"
+            },
+            {
+              "key": "B",
+              "text": "Cử động của lưỡi khi nói"
+            },
+            {
+              "key": "C",
+              "text": "Cử động của cơ vùng vai và cổ"
+            },
+            {
+              "key": "D",
+              "text": "Cử động của các cơ vùng mặt"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-247",
+          "label": "Câu 247",
+          "text": "Kích thước trung bình của tiểu não?",
+          "options": [
+            {
+              "key": "A",
+              "text": "6*10*5 cm"
+            },
+            {
+              "key": "B",
+              "text": "6*12*7 cm"
+            },
+            {
+              "key": "C",
+              "text": "5*12*7 cm"
+            },
+            {
+              "key": "D",
+              "text": "5*10*12 cm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-248",
+          "label": "Câu 248",
+          "text": "Phần nào của não bộ có chức năng điều hòa trương lực cơ, giữ thăng bằng cơ thể?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thùy viền"
+            },
+            {
+              "key": "B",
+              "text": "Cầu não"
+            },
+            {
+              "key": "C",
+              "text": "Hành não"
+            },
+            {
+              "key": "D",
+              "text": "Tiểu não"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-249",
+          "label": "Câu 249",
+          "text": "Não bộ nặng khoảng 2% trọng lượng cơ thể, là khoảng?",
+          "options": [
+            {
+              "key": "A",
+              "text": "1,1-1,2 kg"
+            },
+            {
+              "key": "B",
+              "text": "1,2-1,3 kg"
+            },
+            {
+              "key": "C",
+              "text": "1,3-1,4 kg"
+            },
+            {
+              "key": "D",
+              "text": "1,4-1,5 kg"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-250",
+          "label": "Câu 250",
+          "text": "Thùy nào tham gia vào bộ nhớ thị giác?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thùy trán"
+            },
+            {
+              "key": "B",
+              "text": "Thùy đỉnh"
+            },
+            {
+              "key": "C",
+              "text": "Thùy thái dương"
+            },
+            {
+              "key": "D",
+              "text": "Thùy chẩm"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        },
+        {
+          "id": "q-1797689989440-251",
+          "label": "Câu 251",
+          "text": "Thùy nào tổng hợp đưa ra các thông tin, cảm nhận, ý nghĩa mới của sự vật, sự việc?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thùy trán"
+            },
+            {
+              "key": "B",
+              "text": "Thùy đỉnh"
+            },
+            {
+              "key": "C",
+              "text": "Thùy chẩm"
+            },
+            {
+              "key": "D",
+              "text": "Thùy viền"
+            }
+          ],
+          "answer": "",
+          "standard": "",
+          "explanation": "",
+          "solvedByAI": false
+        }
+      ]
+    },
     {
       "id": "exam-1797686041771",
       "title": "ĐỀ CƯƠNG MÔN HÓA HỌC 1 GỬI SINH VIÊN",
